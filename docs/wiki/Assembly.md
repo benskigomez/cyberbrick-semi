@@ -85,3 +85,17 @@ handle the diff as a unit until it is in the housing.
 5. Replace each housing's four tube-flange screws with M2.5 × 12 through a hanger's pads (left hangers on the left, web to the outside).
 6. Put the spiders on the hub jaws. Set the axles and motor plate between the rails, pushing the couplers together, and screw through the rails (M2.5 × 10).
 7. **Check:** turn the motor shaft by hand (or run it slowly). All four wheel ends turn with no tight spots, and each coupler has a little end play.
+
+## Frame
+
+**Parts:**
+- 6 rail pieces (front, middle, rear for each side)
+- 4 crossmembers (front, splice 1, splice 2, rear) + the motor mount plate
+- M2.5 × 10 BHCS: 24 for the frame (plus 12 for the hangers and motor plate)
+
+1. Lay out each side: front, middle and rear piece, outer face (the one with the rivets) outward. At each joint the front piece's upper tongue sits on the rear piece's lower tongue.
+2. Hold a splice crossmember's flange against the inner face across a joint and drive the 4 screws from outside: 2 through each tongue into the flange. Do both sides of both splices.
+3. Screw the front crossmember at the frame horns and the rear crossmember at the frame end (2 screws each side).
+4. Put the driveline in (see [Driveline](#driveline-couplers-motor-axles-into-the-frame)): the motor plate tabs and axle hangers screw through the rails the same way.
+5. **Check:** the frame sits flat on a table with all four corners down, and the rails are parallel (measure across at the front and rear: 62 inside).
+

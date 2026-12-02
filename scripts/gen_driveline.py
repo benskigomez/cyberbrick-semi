@@ -253,8 +253,8 @@ def to_x(x0, sense):
     return H.to_x(x0, YP, ZP, sense)
 
 
-def assembly():
-    """Vehicle frame: rails, both axle housings, motor stand-in, mount, hangers, couplers, prop tube."""
+def assembly(rails=True):
+    """Vehicle frame: (placeholder) rails, both axle housings, motor stand-in, mount, hangers, couplers, prop tube."""
     a = H.housing()
     a.append({"command": "solid.move", "params": {"bodies": ["AxleHsgUpper", "AxleHsgLower"], "translate": [X_R1, 0, AXZ],
                                                   "name": "HsgToR1"}})
@@ -262,7 +262,7 @@ def assembly():
                                                   "copy": True, "body_names": ["AxleHsgUpperR2", "AxleHsgLowerR2"],
                                                   "name": "HsgCopyR2"}})
     x_rear = -(P["WHEELBASE"] + P["TANDEM_SPACING"] / 2 + 64)
-    for s, y0 in (("L", RAIL_IN), ("R", -RAIL_IN - P["FRAME_RAIL_T"])):
+    for s, y0 in ((("L", RAIL_IN), ("R", -RAIL_IN - P["FRAME_RAIL_T"])) if rails else ()):
         a.append(box(f"Rail{s}", x_rear, -100, y0, y0 + P["FRAME_RAIL_T"], Z_RAIL0, Z_RAIL1, op="new"))
     a.append(cyl("MotorGB", [XM, YP, Z_MC], X, P["MOTOR_GB_D"], P["MOTOR_L"], op="new"))
     s, _ = motor_plate(); a += s

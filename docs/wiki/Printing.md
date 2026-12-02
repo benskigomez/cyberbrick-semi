@@ -17,6 +17,8 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Axle internals](#axle-internals-spur-gears-and-sleeves) | `axle_internals.3mf` | PETG | Ready once the D-shaft is measured |
 | [Driveline parts](#driveline-parts-couplers-prop-tube-motor-mount-axle-hangers) | `driveline_parts.3mf` | PETG | Wait for the motor measurements (shaft, holes, offset) |
 | [Coupler spiders](#coupler-spiders-tpu) | `coupler_spiders.3mf` | TPU | Ready |
+| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the front axle, battery box and fifth wheel add their holes |
+| [Frame crossmembers](#frame-crossmembers) | `frame_crossmembers.3mf` | PETG | Ready |
 
 ## Printer and general settings
 
@@ -175,5 +177,42 @@ Measure the bought D-shaft's across-flat size first (`SHAFT_FLAT`, now 4.5) and 
 
 **Check after printing:** the spider fits between two hub jaws with a light push. If it binds, print again
 with `COUPLER_CLR` 0.15.
+
+### Frame rails
+
+| | |
+|---|---|
+| File | `export/print/frame_rails.3mf` (generator `scripts/gen_frame.py`) |
+| Plate holds | All 6 rail pieces: front, middle and rear for each side (183, 190 and 241 long), 20 × 4 section |
+| Quantity per truck | 1 plate |
+| Material | PETG |
+| Layer height | 0.2 mm |
+| Walls / infill | **4 walls**, 40 % gyroid (≈ 110 g for the plate) |
+| Orientation | As exported: inner face on the bed, outer face and rivets up, so the layers run the whole length of each rail |
+| Supports | None |
+| Plate settings | Brim 3 mm (long thin parts), or glue stick on the textured plate |
+
+**Hold this print** until the front axle, battery box and fifth wheel are designed: they add their own
+holes to the rails. The generator puts them in automatically.
+
+**Check after printing:**
+- Each piece is straight (lay it on the glass or a flat table).
+- At each joint the two half-height tongues stack with the ends against the shoulders, and the outer faces are flush.
+- An M2.5 screw passes through every hole freely (`SCREW_CLEAR` 2.7).
+
+### Frame crossmembers
+
+| | |
+|---|---|
+| File | `export/print/frame_crossmembers.3mf` (generator `scripts/gen_frame.py`) |
+| Plate holds | 4 crossmembers: front, splice 1, splice 2, rear (the motor mount plate is the fifth, on the driveline plate) |
+| Quantity per truck | 1 plate |
+| Material | PETG |
+| Layer height | 0.2 mm |
+| Walls / infill | **5 walls**, 40 % gyroid |
+| Orientation | As exported: standing on the bottom face (the driveline cutout is an arch from the bed up) |
+| Supports | None. The arch (Ø20) top bridges |
+
+**Check after printing:** M2.5 × 10 BHCS thread into the flange pilots (`SCREW_PILOT`) without splitting the flange.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

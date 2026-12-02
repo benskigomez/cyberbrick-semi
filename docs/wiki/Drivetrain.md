@@ -116,5 +116,5 @@ hangers, 3 couplers and the prop tube have no interference.
 
 ## Still to design
 
-Frame rails and crossmembers (with the hanger and motor-plate holes), wheel hubs (set the axle shaft
-length), TPU tires and rims.
+Wheel hubs (set the axle shaft length), TPU tires and rims. The frame is done (`scripts/gen_frame.py`):
+the hangers and motor plate screw to it, and `cad/solidcraft/frame_assembly.sc` checks the whole driveline in it.

@@ -13,8 +13,8 @@ Print details are on [Printing](Printing.md).
 | Axle internals (spur gears, bearing sleeves) | 1 | `scripts/gen_axle_housing.py` | `cad/solidcraft/parts/axle_internals.sc` | `export/print/axle_internals.3mf` | Designed; D-bores wait on `SHAFT_FLAT` |
 | Couplers (hubs), prop tube, motor mount, axle hangers | 1 | `scripts/gen_driveline.py` | `cad/solidcraft/parts/driveline_parts.sc`; vehicle fit check `cad/solidcraft/driveline_assembly.sc` | `export/print/driveline_parts.3mf` | Designed, interference-checked in the frame; motor dims VERIFY |
 | Coupler spiders (TPU) | 1 | `scripts/gen_driveline.py` | `cad/solidcraft/parts/coupler_spiders.sc` | `export/print/coupler_spiders.3mf` | Designed |
-| Frame rails + crossmembers | 1 | — | — | — | **Next.** Rails need M2.5 clearance holes for the hangers (x = axle ± 8, z 72) and the motor plate (x −183, z 67 / 77) |
-| TPU tires + rims | 1 | — | — | — | Planned |
+| Frame rails (3 pieces per side) + 4 crossmembers | 1 | `scripts/gen_frame.py` | `cad/solidcraft/parts/frame_rails.sc`, `parts/frame_crossmembers.sc`; frame + driveline fit check `cad/solidcraft/frame_assembly.sc` | `export/print/frame_rails.3mf`, `frame_crossmembers.3mf` | Designed, interference-checked with the driveline; rails get more holes from later parts |
+| TPU tires + rims | 1 | — | — | — | **Next** |
 | Battery box | 1 | — | — | — | Planned |
 | Front axle + steering | 2 | — | — | — | Planned |
 | Electronics mounts | 3 | — | — | — | Planned |

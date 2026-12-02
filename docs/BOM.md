@@ -42,7 +42,7 @@ contents list before ordering extras.
 | Printed axle housing upper + lower (`axle_housing.3mf`) and spur gears + sleeves (`axle_internals.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
 | M2.5×8 BHCS (axle housings: 4 each) | 8 | 16 | 0 | **1 pack** | common |
 | M2.5×12 BHCS (axle housing tube flanges through the hangers: 4 each) | 8 | 16 | 0 | **1 pack** | common |
-| M2.5×10 BHCS (hangers and motor plate through the rails) | 12 | 24 | 0 | **1 pack** | common |
+| M2.5×10 BHCS (frame: 24 for the rail splices and end crossmembers, 12 for the hangers and motor plate) | 36 | 72 | 0 | **1 pack (100)** | common |
 | M3×6 screws (motor to mount plate; VERIFY thread depth) | 6 | 12 | 0 | **1 pack** | common |
 | M3×5 set screws (grub, cup point) for the coupler hubs | 6 | 12 | 0 | **1 pack** | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
