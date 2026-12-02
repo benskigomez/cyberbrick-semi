@@ -1,0 +1,6 @@
+reference/*
+!reference/README.md
+export/
+__pycache__/
+*.SLDPRT.bak
+~$*
