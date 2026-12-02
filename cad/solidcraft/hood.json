@@ -1,0 +1,2410 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_M",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "28",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_T",
+    "expression": "15",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_FACE_W",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_T",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_FACE_W",
+    "expression": "3.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_CLR",
+    "expression": "0.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_AXLE_HOLE",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_R",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_END_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_THRUST_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_SWEEP_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_SWEEP_CLR",
+    "expression": "0.35 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_W",
+    "expression": "7.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_DROP",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_PASS",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_RACE_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_END_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CAV_CLR",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "52 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_BELL_D",
+    "expression": "21 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_DN",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_UP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "39.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPUR_FACE_W",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_FLANGE_T",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_HUB_GAP",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "119 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_PINION_OFFSET",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_SEAT_D",
+    "expression": "41 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DUAL_GAP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_STRETCH",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_SHOULDER_R",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TREAD_DEPTH",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_DEPTH",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_W",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_L",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_COUNT",
+    "expression": "30",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_FLANGE_D",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_DISC_T",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_RIDGE_H",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HAND_HOLE_D",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_PCD",
+    "expression": "24 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_LUGS",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_FLANGE_D",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_FLANGE_T",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_CAP",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_PILOT",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_FRONT",
+    "expression": "146 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEELBASE",
+    "expression": "375 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_HOLE_Z",
+    "expression": "72 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "STEER_LOCK_DEG",
+    "expression": "30 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KINGPIN_INSET",
+    "expression": "8.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "STEER_ARM_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRAG_ARM_DY",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_BOSS_D",
+    "expression": "9 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_BOSS_H",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_HOLE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_GAP",
+    "expression": "0.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KNUCKLE_FORK_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KNUCKLE_WEB_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEAM_W",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEAM_H",
+    "expression": "7.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LINK_W",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LINK_EYE_D",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIE_ROD_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRAG_LINK_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LINK_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_L",
+    "expression": "23.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_W",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_L",
+    "expression": "32.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_PITCH",
+    "expression": "27.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_H",
+    "expression": "16.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_T",
+    "expression": "2.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TOWER_H",
+    "expression": "27.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_SPLINE_OFF",
+    "expression": "5.34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_PILOT",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HORN_R",
+    "expression": "10.75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HORN_HUB_H",
+    "expression": "4.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M2_PILOT",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_HUB_CAP",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_BRACKET_L",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HANGER_WEB_T",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_H",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_T",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_X0",
+    "expression": "-278 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_X1",
+    "expression": "-172 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_L",
+    "expression": "29.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_W",
+    "expression": "30.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_H",
+    "expression": "22.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_HOLE_L",
+    "expression": "23.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_HOLE_W",
+    "expression": "24.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_X",
+    "expression": "-215 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_STANDOFF",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_WIRE_SLOT_W",
+    "expression": "28 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_SPLIT_1",
+    "expression": "-100 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_SPLIT_2",
+    "expression": "-260 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_D",
+    "expression": "4.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_DEPTH",
+    "expression": "2.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_Y",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_X_REAR",
+    "expression": "-270 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_L",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_W",
+    "expression": "185 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_OVERHANG",
+    "expression": "71 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BBC",
+    "expression": "230 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_L",
+    "expression": "96 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEPER_L",
+    "expression": "131 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_ROOF_H",
+    "expression": "285 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_WALL",
+    "expression": "2.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_EDGE_R",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_Z0",
+    "expression": "160 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_Z1",
+    "expression": "232 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_LEAN_DEG",
+    "expression": "21 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_ROOF_CAP_L",
+    "expression": "39 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_COL",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_GROOVE_W",
+    "expression": "0.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_GROOVE_D",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_RECESS_D",
+    "expression": "0.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_W",
+    "expression": "142 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_H",
+    "expression": "156 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_X1",
+    "expression": "60 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_H_FRONT",
+    "expression": "146 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_NOSE",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_Z0",
+    "expression": "84.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_Z0",
+    "expression": "70 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_H_REAR",
+    "expression": "124 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_X_MID",
+    "expression": "25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_H_MID",
+    "expression": "116 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_H_FRONT",
+    "expression": "98 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_ARCH_R",
+    "expression": "46 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_EDGE_R",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GRILLE_W",
+    "expression": "80 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GRILLE_Z0",
+    "expression": "92 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GRILLE_SLOTS",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GRILLE_PITCH",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GRILLE_D",
+    "expression": "1.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HEADLIGHT_W",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HEADLIGHT_H",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HEADLIGHT_Y",
+    "expression": "79.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HEADLIGHT_Z",
+    "expression": "86 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HEADLIGHT_WIN",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_MAG_Y",
+    "expression": "33 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_PAD_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_PAD_Y1",
+    "expression": "38 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "0.000000 mm",
+    "name": "HoodCentreSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -62.5,
+      -84.5
+     ],
+     [
+      -62.5,
+      -156
+     ],
+     [
+      52,
+      -146
+     ],
+     [
+      60,
+      -138
+     ],
+     [
+      60,
+      -84.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodCentreSk",
+    "distance": "142.000000 mm",
+    "direction": "symmetric",
+    "operation": "new",
+    "name": "HoodCentre",
+    "body_name": "Hood"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "81.745000 mm",
+    "name": "HoodFenderLSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -62.5,
+      -70
+     ],
+     [
+      -62.5,
+      -124
+     ],
+     [
+      25,
+      -116
+     ],
+     [
+      60,
+      -98
+     ],
+     [
+      60,
+      -70
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodFenderLSk",
+    "distance": "21.510000 mm",
+    "direction": "symmetric",
+    "operation": "join",
+    "name": "HoodFenderL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "-81.745000 mm",
+    "name": "HoodFenderRSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -62.5,
+      -70
+     ],
+     [
+      -62.5,
+      -124
+     ],
+     [
+      25,
+      -116
+     ],
+     [
+      60,
+      -98
+     ],
+     [
+      60,
+      -70
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodFenderRSk",
+    "distance": "21.510000 mm",
+    "direction": "symmetric",
+    "operation": "join",
+    "name": "HoodFenderR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      -5.25,
+      71.0,
+      151.0
+     ],
+     [
+      56.0,
+      71.0,
+      142.0
+     ],
+     [
+      60,
+      71.0,
+      118.0
+     ],
+     [
+      -18.75,
+      92.5,
+      120.0
+     ],
+     [
+      42.5,
+      92.5,
+      107.0
+     ],
+     [
+      60,
+      92.5,
+      84.0
+     ],
+     [
+      25,
+      81.75,
+      116
+     ],
+     [
+      60,
+      81.75,
+      98
+     ],
+     [
+      -5.25,
+      -71.0,
+      151.0
+     ],
+     [
+      56.0,
+      -71.0,
+      142.0
+     ],
+     [
+      60,
+      -71.0,
+      118.0
+     ],
+     [
+      -18.75,
+      -92.5,
+      120.0
+     ],
+     [
+      42.5,
+      -92.5,
+      107.0
+     ],
+     [
+      60,
+      -92.5,
+      84.0
+     ],
+     [
+      25,
+      -81.75,
+      116
+     ],
+     [
+      60,
+      -81.75,
+      98
+     ],
+     [
+      52,
+      0.0,
+      146
+     ],
+     [
+      60,
+      0.0,
+      138
+     ]
+    ],
+    "radius": "5.000000 mm",
+    "body": "Hood",
+    "fit": "reduce",
+    "name": "HoodRound"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "92.000000 mm",
+    "height": "187.000000 mm",
+    "base": [
+     0,
+     -93.5,
+     37.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HoodArch",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.shell",
+   "params": {
+    "faces": [
+     [
+      0.0,
+      0.0,
+      84.5
+     ],
+     [
+      46.27690081065803,
+      81.75,
+      70
+     ],
+     [
+      46.27690081065803,
+      -81.75,
+      70
+     ],
+     [
+      -47.52690081065803,
+      81.75,
+      70
+     ],
+     [
+      -47.52690081065803,
+      -81.75,
+      70
+     ]
+    ],
+    "thickness": "2.000000 mm",
+    "direction": "inside",
+    "body": "Hood",
+    "name": "HoodShell"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     92
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille0",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     96
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille1",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     100
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille2",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     104
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille3",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     108
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille4",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     112
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille5",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     116
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille6",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     120
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille7",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     124
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille8",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     58.8,
+     -40.0,
+     128
+    ],
+    "length": "2.200000 mm",
+    "width": "80.000000 mm",
+    "height": "2.800000 mm",
+    "operation": "cut",
+    "name": "HoodGrille9",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     59.2,
+     72.5,
+     81.0
+    ],
+    "length": "1.800000 mm",
+    "width": "14.000000 mm",
+    "height": "10.000000 mm",
+    "operation": "cut",
+    "name": "HoodLampL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     57.0,
+     77.0,
+     83.5
+    ],
+    "length": "3.000000 mm",
+    "width": "5.000000 mm",
+    "height": "5.000000 mm",
+    "operation": "cut",
+    "name": "HoodLampWinL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     59.2,
+     -86.5,
+     81.0
+    ],
+    "length": "1.800000 mm",
+    "width": "14.000000 mm",
+    "height": "10.000000 mm",
+    "operation": "cut",
+    "name": "HoodLampR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     57.0,
+     -82.0,
+     83.5
+    ],
+    "length": "3.000000 mm",
+    "width": "5.000000 mm",
+    "height": "5.000000 mm",
+    "operation": "cut",
+    "name": "HoodLampWinR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -62.5,
+     29.5,
+     84.5
+    ],
+    "length": "121.500000 mm",
+    "width": "7.000000 mm",
+    "height": "6.000000 mm",
+    "operation": "join",
+    "name": "HoodBarL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "33.000000 mm",
+    "name": "HoodRibLSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -61.5,
+      -90.5
+     ],
+     [
+      -61.5,
+      -154.90886
+     ],
+     [
+      51.55032,
+      -145.03547
+     ],
+     [
+      59.0,
+      -137.58579
+     ],
+     [
+      59.0,
+      -90.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodRibLSk",
+    "distance": "2.000000 mm",
+    "direction": "symmetric",
+    "operation": "join",
+    "name": "HoodRibL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -22.75,
+     33,
+     83.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodMagRearL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     54,
+     33,
+     83.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodMagFrontL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -62.5,
+     -36.5,
+     84.5
+    ],
+    "length": "121.500000 mm",
+    "width": "7.000000 mm",
+    "height": "6.000000 mm",
+    "operation": "join",
+    "name": "HoodBarR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "-33.000000 mm",
+    "name": "HoodRibRSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -61.5,
+      -90.5
+     ],
+     [
+      -61.5,
+      -154.90886
+     ],
+     [
+      51.55032,
+      -145.03547
+     ],
+     [
+      59.0,
+      -137.58579
+     ],
+     [
+      59.0,
+      -90.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodRibRSk",
+    "distance": "2.000000 mm",
+    "direction": "symmetric",
+    "operation": "join",
+    "name": "HoodRibR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -22.75,
+     -33,
+     83.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodMagRearR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     54,
+     -33,
+     83.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodMagFrontR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Hood"
+    ],
+    "matrix": [
+     0,
+     1,
+     0,
+     102.5,
+     0,
+     0,
+     1,
+     -60,
+     1,
+     0,
+     0,
+     62.5
+    ],
+    "name": "HoodToBed"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -28.75,
+     24.75,
+     82
+    ],
+    "length": "12.000000 mm",
+    "width": "13.250000 mm",
+    "height": "2.500000 mm",
+    "operation": "new",
+    "name": "HoodPadRearLPlate",
+    "body_name": "HoodPadRearL"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -22.75,
+     27.75,
+     81
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadRearLScrew",
+    "targets": [
+     "HoodPadRearL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -22.75,
+     33,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadRearLMag",
+    "targets": [
+     "HoodPadRearL"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -28.75,
+     -38,
+     82
+    ],
+    "length": "12.000000 mm",
+    "width": "13.250000 mm",
+    "height": "2.500000 mm",
+    "operation": "new",
+    "name": "HoodPadRearRPlate",
+    "body_name": "HoodPadRearR"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -22.75,
+     -27.75,
+     81
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadRearRScrew",
+    "targets": [
+     "HoodPadRearR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -22.75,
+     -33,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadRearRMag",
+    "targets": [
+     "HoodPadRearR"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     48.0,
+     24.75,
+     82
+    ],
+    "length": "12.000000 mm",
+    "width": "13.250000 mm",
+    "height": "2.500000 mm",
+    "operation": "new",
+    "name": "HoodPadFrontLPlate",
+    "body_name": "HoodPadFrontL"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     54,
+     27.75,
+     81
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadFrontLScrew",
+    "targets": [
+     "HoodPadFrontL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     54,
+     33,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadFrontLMag",
+    "targets": [
+     "HoodPadFrontL"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     48.0,
+     -38,
+     82
+    ],
+    "length": "12.000000 mm",
+    "width": "13.250000 mm",
+    "height": "2.500000 mm",
+    "operation": "new",
+    "name": "HoodPadFrontRPlate",
+    "body_name": "HoodPadFrontR"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     54,
+     -27.75,
+     81
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadFrontRScrew",
+    "targets": [
+     "HoodPadFrontR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     54,
+     -33,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HoodPadFrontRMag",
+    "targets": [
+     "HoodPadFrontR"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HoodPadRearL"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     38.75,
+     0,
+     1,
+     0,
+     85.25,
+     0,
+     0,
+     1,
+     -82
+    ],
+    "name": "HoodPadRearLToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HoodPadRearR"
+    ],
+    "matrix": [
+     -1,
+     0,
+     0,
+     11.25,
+     0,
+     -1,
+     0,
+     85.25,
+     0,
+     0,
+     1,
+     -82
+    ],
+    "name": "HoodPadRearRToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HoodPadFrontL"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     -2.0,
+     0,
+     1,
+     0,
+     85.25,
+     0,
+     0,
+     1,
+     -82
+    ],
+    "name": "HoodPadFrontLToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HoodPadFrontR"
+    ],
+    "matrix": [
+     -1,
+     0,
+     0,
+     124.0,
+     0,
+     -1,
+     0,
+     85.25,
+     0,
+     0,
+     1,
+     -82
+    ],
+    "name": "HoodPadFrontRToBed"
+   }
+  }
+ ]
+}

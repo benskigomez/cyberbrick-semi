@@ -117,6 +117,7 @@ BR_Z0 = BEAM_Z1 - BR_CH                      # chamfer starts this high on the b
 CM_HOLES_X = (SX - 5.0, SX + 5.0)
 # holes the frame rails need (gen_frame.py reads this): (x, z)
 RAIL_HOLES = [(-BRL / 2, ZH), (BRL / 2, ZH)] + [(x, ZH) for x in CM_HOLES_X]
+HOOD_PILOTS = [(SX, s * (PLY - WEB_T / 2)) for s in (1, -1)]   # hood pads (gen_hood), down into the flange tops
 
 assert ZL1 < TR_Z0, "tie rod above the lower arms"
 assert CASE_TOP < D.Z_RAIL1 + 1.0, "servo sticks up above the frame"
@@ -369,6 +370,9 @@ def servo_cm():
         for i, x in enumerate(CM_HOLES_X):
             c.append(cyl(f"{nm}P{s}{i}", [x, yb, ZH], Y, P["SCREW_PILOT"], WEB_T + 2, op="cut", target=nm))
             v -= math.pi * (P["SCREW_PILOT"] / 2) ** 2 * WEB_T
+    for i, (x, y) in enumerate(HOOD_PILOTS):
+        c.append(cyl(f"{nm}Top{i}", [x, y, CMZ1 - D.TOP_PILOT_DEPTH], Z, P["SCREW_PILOT"], D.TOP_PILOT_DEPTH + 1, op="cut", target=nm))
+        v -= math.pi * (P["SCREW_PILOT"] / 2) ** 2 * D.TOP_PILOT_DEPTH
     return nm, c, v
 
 

@@ -202,3 +202,19 @@ handle the diff as a unit until it is in the housing.
 1. Glue a magnet into each tray and cab-mount pocket, all with the **same pole up**.
 2. Put a magnet on top of each frame magnet (they snap on the right way round), dab glue on its top face, and lower the shell onto them so each column foot picks its magnet up. Lift the shell off once the glue has set; the magnets now attract.
 3. **Check:** the shell drops into place by hand and lifts straight off. Lifting it off gives full access to the receiver and the tray.
+
+## Hood
+
+**Parts:**
+- Hood
+- 4 hood pads
+- 4 × M2.5 × 10 BHCS (pads to frame)
+- 8 × 4 × 2 magnets (4 in the pads, 4 under the hood)
+- 2 WS2812 beads (headlights), CA glue or hot glue
+
+**Steps:**
+1. Screw a pad onto each rail top with M2.5 × 10, magnet pocket outboard: the rear pair into the steering servo crossmember's flange tops, the front pair into the front crossmember's.
+2. Glue a magnet into each pad, all with the **same pole up** (and the same as the cab mounts, so any magnet stack works).
+3. Stack a magnet on each pad magnet, put glue on top, and lower the hood so its bars pick them up. Lift off once the glue has set.
+4. Glue a WS2812 bead behind each headlight window from underneath, LED facing forward. Route the leads back along the inside of the fender to the front LED hub (hub mounting comes with the lights).
+5. **Check:** the hood drops into place and lifts straight off; steer lock to lock by hand: the tyres stay clear of the arches.

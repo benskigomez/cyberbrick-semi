@@ -140,6 +140,7 @@ def all_rails():
 # ---- crossmembers ----
 CM_TRAY_PILOTS = [(S2, s * (PLY - FT / 2)) for s in (1, -1)]   # electronics tray screws, flange tops of CMSplice2
 CM_CAB_PILOTS = [(S1, s * (PLY - FT / 2)) for s in (1, -1)]     # front cab-mount plate (gen_electronics_bay)
+CM_HOOD_PILOTS = [(X_FRONT - 14, s * (PLY - FT / 2)) for s in (1, -1)]   # front hood pads (gen_hood)
 def crossmember(nm, xw0, xw1, xf0, xf1, holes, top=()):
     c = [box(f"{nm}Web", xw0, xw1, -PLY, PLY, CMZ0, CMZ1, op="new", body=nm),
          box(f"{nm}FlL", xf0, xf1, PLY - FT, PLY, CMZ0, CMZ1, target=nm),
@@ -166,7 +167,8 @@ def crossmember(nm, xw0, xw1, xf0, xf1, holes, top=()):
 def all_crossmembers():
     t = P["CM_T"]
     spl = lambda s: [(s + dx, ZM + dz) for dx in (-SPL_DX, SPL_DX) for dz in (-SPL_DZ, SPL_DZ)]
-    return [("CMFront",) + crossmember("CMFront", X_FRONT - t, X_FRONT, X_FRONT - EL, X_FRONT, [(x, ZH) for x in END_X["CMFront"]]),
+    return [("CMFront",) + crossmember("CMFront", X_FRONT - t, X_FRONT, X_FRONT - EL, X_FRONT, [(x, ZH) for x in END_X["CMFront"]],
+                                          CM_HOOD_PILOTS),
             ("CMSplice1",) + crossmember("CMSplice1", S1 - t / 2, S1 + t / 2, S1 - L2, S1 + L2, spl(S1), CM_CAB_PILOTS),
             ("CMSplice2",) + crossmember("CMSplice2", S2 - t / 2, S2 + t / 2, S2 - L2, S2 + L2, spl(S2), CM_TRAY_PILOTS),
             ("CMRear",) + crossmember("CMRear", X_REAR, X_REAR + t, X_REAR, X_REAR + EL, [(x, ZH) for x in END_X["CMRear"]])]

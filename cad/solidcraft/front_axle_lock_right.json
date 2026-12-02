@@ -1008,7 +1008,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLFH18",
+    "name": "RailLFH21",
     "targets": [
      "RailLF"
     ]
@@ -1030,7 +1030,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLFH19",
+    "name": "RailLFH22",
     "targets": [
      "RailLF"
     ]
@@ -1306,7 +1306,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRFH18",
+    "name": "RailRFH21",
     "targets": [
      "RailRF"
     ]
@@ -1328,7 +1328,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRFH19",
+    "name": "RailRFH22",
     "targets": [
      "RailRF"
     ]
@@ -1579,6 +1579,50 @@
     ],
     "operation": "cut",
     "name": "CMFrontPR1",
+    "targets": [
+     "CMFront"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     54,
+     27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMFrontTop0",
+    "targets": [
+     "CMFront"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     54,
+     -27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMFrontTop1",
     "targets": [
      "CMFront"
     ]
@@ -6119,6 +6163,50 @@
     ],
     "operation": "cut",
     "name": "SteerCMPR1",
+    "targets": [
+     "SteerCM"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -22.75,
+     27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "SteerCMTop0",
+    "targets": [
+     "SteerCM"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -22.75,
+     -27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "SteerCMTop1",
     "targets": [
      "SteerCM"
     ]

@@ -28,6 +28,7 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Fifth wheel](#fifth-wheel) | `fifth_wheel.3mf` | PETG | Ready; check the kit spring's solid length first |
 | [Electronics tray](#electronics-tray) | `electronics_tray.3mf` | PETG | Ready (holds the tray and the cab mount) |
 | [Cab and sleeper](#cab-and-sleeper) | `body_cab.3mf` | PLA (body colour) | Ready; tune `MAGNET_D` on the fit coupon first |
+| [Hood](#hood) | `hood.3mf` | PLA (hood) + PETG (pads) | Ready; tune `MAGNET_D` first |
 
 ## Printer and general settings
 
@@ -225,7 +226,8 @@ generator puts them in automatically; a later part that needs rail holes regener
 | Supports | None. The arch (Ø20) top bridges |
 
 **Check after printing:** M2.5 × 10 BHCS thread into the flange pilots (`SCREW_PILOT`) without splitting the flange.
-Splices 1 and 2 also have 2 vertical pilots in their flange tops (cab mount and electronics tray screws).
+The front crossmember and splices 1 and 2 also have 2 vertical pilots in their flange tops (hood pads, cab mount and
+electronics tray screws).
 
 ### Wheel rims
 
@@ -313,6 +315,7 @@ won't go on, lower it. Then print the plates.
 - An M3 screw passes the upper fork arm freely (`M3_CLEAR` 3.4) and threads into the lower arm (`M3_PILOT` 2.5).
 - The tie rod and drag link eyes pass an M2.5 screw freely; the drag link's servo-end eye takes an M2 screw (`M2_PILOT` 1.6, TUNE).
 - The servo drops into the crossmember cutout and its tabs sit flat on the plate.
+- The servo crossmember's flange tops each have a vertical pilot for a hood pad screw.
 
 ### Battery box
 
@@ -391,5 +394,23 @@ won't go on, lower it. Then print the plates.
 - The 4 magnet pockets in the column feet take a 4 × 2 magnet flush (`MAGNET_D`, `MAGNET_DEPTH`).
 - Set on the frame, the body sits level on the tray and the cab mount with all 4 columns touching (the side walls stay 2.5 above the rails).
 - Paint the window recesses (or stick dark tint film in them) before fitting.
+
+### Hood
+
+| | |
+|---|---|
+| File | `export/print/hood.3mf` (generator `scripts/gen_hood.py`) |
+| Plate holds | The hood (centre hood + both fenders, one hollow piece, 185 × 86 × 122.5 as printed) and 4 identical hood pads |
+| Quantity per truck | 1 plate |
+| Material | Hood: PLA (body colour). Pads: PETG |
+| Layer height | 0.2 mm (0.16 for a finer grille) |
+| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; pads 4 walls, 100 % |
+| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; pads flat |
+| Supports | None. The front of each wheel arch overhangs about 47° at its lowest point; if your printer curls there, turn on "supports on build plate only" |
+
+**Check after printing:**
+- The 4 magnet pockets under the hood bars and the 4 in the pads take a 4 × 2 magnet flush.
+- Each headlight window is open (5 × 5) and a WS2812 bead (6 × 6) covers it from inside.
+- Set on the frame with the pads fitted, the hood sits on all 4 pads and clears the cab front by 0.5 mm.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->
