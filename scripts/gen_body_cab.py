@@ -8,8 +8,10 @@ Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 A classic long-nose cab with a flat-top sleeper the same height behind it, 150 wide. They look like two
 separate boxes, each with its own rounded corners and a 4 mm gap between them; a recessed neck (inset 6.5
 on the sides and roof) joins them, so they print as one 2 mm shell, upside down on the flat roof with no
-supports. The windshield is nearly upright (12 deg), in 2 flat panes meeting at the centre post. (The sun
-visor was removed for now, 2026-12-02; CAB_VISOR_* are kept for later.)
+supports. The windshield leans back 20 deg, 2 recessed panes either side of a centre post, and the roof
+line above it is rounded r 18 (an arc in the side profile); the hood top meets the glass base. (The sun visor
+was removed for now, 2026-12-02; CAB_VISOR_* are kept. The plan V of the panes, CAB_WS_V, is 0: SolidCraft
+cannot shell a V windshield under the rounded roof line.)
 
 Its bottom edge is at the electronics tray's top (z 84.5), a small air-ride gap above the rails. It sits
 on 4 square columns that run from the roof down inside the shell, each with a 4 x 2 magnet in its foot:
@@ -33,7 +35,7 @@ H = FA.H
 E = H.E
 NAMES = list(dict.fromkeys(EB.NAMES + [
     "BODY_W", "FRONT_OVERHANG", "BBC", "CAB_L", "SLEEPER_L", "CAB_ROOF_H", "BODY_WALL", "BODY_EDGE_R", "CAB_WS_Z0",
-    "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_WS_V", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
+    "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_ROOF_FRONT_R", "CAB_WS_V", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
     "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz = FW.prism_xz
@@ -52,7 +54,20 @@ WZ0, WZ1 = P["CAB_WS_Z0"], P["CAB_WS_Z1"]
 X_WT = X_CF - (ZR - WZ0) * TL                       # windshield line meets the roof
 NL, NK = P["CAB_NECK_L"], P["CAB_NECK_D"]
 XJC, XJS = X_CB + NL / 2, X_CB - NL / 2             # cab rear face, sleeper front face
-CAB = [(XJC, Z0), (XJC, ZR), (X_WT, ZR), (X_CF, WZ0), (X_CF, Z0)]       # clockwise in (x, z)
+# rounded roof line above the windshield: an arc tangent to the roof and to the glass line
+RR = P["CAB_ROOF_FRONT_R"]
+_TH = math.radians(P["CAB_WS_LEAN_DEG"])
+_D = RR / math.tan(math.radians(90 + P["CAB_WS_LEAN_DEG"]) / 2)
+A0 = (X_WT - _D, ZR)                                # arc meets the flat roof
+A1 = (X_WT + _D * math.sin(_TH), ZR - _D * math.cos(_TH))   # arc meets the glass line
+ARC_C = (A0[0], ZR - RR)
+_m = (math.cos(_TH), 1 + math.sin(_TH))
+_ml = math.hypot(*_m)
+ARC_M = (ARC_C[0] + RR * _m[0] / _ml, ARC_C[1] + RR * _m[1] / _ml)
+_a0, _a1 = math.pi / 2, _TH
+ARC_PTS = [(ARC_C[0] + RR * math.cos(_a0 + (_a1 - _a0) * i / 12), ARC_C[1] + RR * math.sin(_a0 + (_a1 - _a0) * i / 12))
+           for i in range(1, 12)]
+CAB = [(XJC, Z0), (XJC, ZR), A0] + ARC_PTS + [A1, (X_CF, WZ0), (X_CF, Z0)]   # clockwise in (x, z), arc sampled
 SLEEPER = [(X_SR, Z0), (X_SR, ZR), (XJS, ZR), (XJS, Z0)]
 GW, GD, RD = P["BODY_GROOVE_W"], P["BODY_GROOVE_D"], P["BODY_RECESS_D"]
 COL = P["BODY_COL"]
@@ -107,7 +122,7 @@ UX, UZ = (X_WT - X_CF) / _L, (ZR - WZ0) / _L       # windshield direction, up th
 SV = P["CAB_WS_V"]
 TA = SV * UZ / HW                                   # tan of the pane turn
 ALPHA = math.atan(TA)
-ZC = WZ0 + 1.3                                      # tool bottom: keeps the cut on the glass at the centre post
+ZC = WZ0 + 0.3                                      # V tool bottom, just above the glass base (only when CAB_WS_V > 0)
 
 
 def plane_x(y, z):
@@ -135,6 +150,7 @@ def on_pane(name, pts, y0, y1, sg, target):
 
 
 # ---- side detail (x, z) polygons, on both sides ----
+ZT = A1[1]                                          # V tool top: where the roof arc starts
 DOOR = [(-146.0, 92.0), (X_CF - 12, 92.0), (X_CF - 12, WZ0), (plane_x(HW, 212) - 12, 212.0), (-146.0, 212.0)]
 DOOR_WIN = [(-140.0, 166.0), (-111.0, 166.0), (-111.0, 206.0), (-140.0, 206.0)]
 VENT_WIN = [(-107.0, 166.0), (plane_x(HW, 166) - 18, 166.0), (plane_x(HW, 206) - 18, 206.0), (-107.0, 206.0)]
@@ -170,18 +186,27 @@ def rounded_volume(prof, trans, r, w):
 # edge stays sharp) and cannot shell with the lower front corners rounded (they are hidden behind the hood).
 CAB_EDGE_SETS = {"full": ("roof", "rear", "roof_rear", "pillar")}
 CAB_EDGES = "full"
-ROOF_FRONT_R = 0.0                                  # V roof-front edge round: SolidCraft refuses any radius here (tangent chain into the pillar rounds), so it stays sharp
+ROOF_FRONT_R = 0.0                                  # (the roof-front round is the CAB_ROOF_FRONT_R arc in the profile)
 
 
 def cab_outer(nm):
     """Cab prism, its glass turned into 2 panes (a V in plan, meeting at the centre post), then rounded."""
-    tool = [(x_ws(ZC), ZC), (x_ws(ZR + 15), ZR + 15), (X_CF + 40, ZR + 15), (X_CF + 40, ZC)]
-    c = prism_xz(f"{nm}Outer", CAB, -HW, HW, "new", nm)
-    c += on_pane(f"{nm}VL", tool, -10, HW + 20, 1, nm)
-    c += on_pane(f"{nm}VR", tool, -(HW + 20), 10, -1, nm)
-    zm = (ZC + ZR) / 2
+    tool = [(x_ws(ZC), ZC), (x_ws(ZT), ZT), (X_CF + 40, ZT), (X_CF + 40, ZC)]
+    sk = f"{nm}OuterSk"
+    q = lambda pt: [round(pt[0], 5), round(-pt[1], 5)]
+    c = [{"command": "sketch.create", "params": {"plane": "XZ", "offset": 0, "name": sk}},
+         {"command": "sketch.line", "params": {"points": [q(A1), q((X_CF, WZ0)), q((X_CF, Z0)), q((XJC, Z0)), q((XJC, ZR)),
+                                                          q(A0)], "closed": False}},
+         {"command": "sketch.arc.three_point", "params": {"start": q(A0), "through": q(ARC_M), "end": q(A1)}},
+         {"command": "sketch.finish", "params": {}},
+         {"command": "solid.extrude", "params": {"sketch": sk, "distance": E(W), "direction": "symmetric",
+                                                 "operation": "new", "body_name": nm, "name": f"{nm}Outer"}}]
+    if SV:                                          # plan V (off while the roof line is rounded: see CAB_WS_V)
+        c += on_pane(f"{nm}VL", tool, -10, HW + 20, 1, nm)
+        c += on_pane(f"{nm}VR", tool, -(HW + 20), 10, -1, nm)
+    zm = (ZC + ZT) / 2
     picks = {
-        "roof": [[(XJC + plane_x(HW, ZR)) / 2, s * HW, ZR] for s in (1, -1)],
+        "roof": [[(XJC + A0[0]) / 2, s * HW, ZR] for s in (1, -1)] + [[ARC_M[0], s * HW, ARC_M[1]] for s in (1, -1)],
         "rear": [[XJC, s * HW, (Z0 + ZR) / 2] for s in (1, -1)],
         "front": [[X_CF, s * HW, (Z0 + WZ0) / 2] for s in (1, -1)],
         "pillar": [[plane_x(HW, zm), s * HW, zm] for s in (1, -1)],
@@ -220,8 +245,8 @@ def shell():
         c.append(box(f"{nm}Neck{s}", xa, xb, y0, y1, Z0, zn1, op="join", target=nm))
     c.append(box(f"{nm}NeckTop", xa, xb, -hn, hn, zn1 - T, zn1, op="join", target=nm))
     # estimate: rounded solids minus rounded inner voids, plus the neck ring, less the end walls it opens
-    v = rounded_volume(CAB, [1, 2], R, W) + rounded_volume(SLEEPER, [1, 2], R, W)
-    v -= rounded_volume(offset(CAB, [T, T, T, T, 0.0]), [1, 2], R - T, W - 2 * T)
+    v = rounded_volume(CAB, [1], R, W) + rounded_volume(SLEEPER, [1, 2], R, W)
+    v -= rounded_volume(offset(CAB, [T] * (len(CAB) - 1) + [0.0]), [1], R - T, W - 2 * T)
     v -= rounded_volume(offset(SLEEPER, [T, T, T, 0.0]), [1, 2], R - T, W - 2 * T)
     hn, zn = HW - NK, ZR - NK - Z0
     v += (2 * hn * zn - 2 * (hn - T) * (zn - T)) * NL
@@ -261,8 +286,10 @@ def details(nm):
 
 
 def z_inner_top(x):
-    """Inner roof surface height (flat roof over cab and sleeper)."""
-    return ZR - T
+    """Inner roof surface height: flat roof, then the roof arc (inner radius RR - T)."""
+    if x <= A0[0]:
+        return ZR - T
+    return ARC_C[1] + math.sqrt(max((RR - T) ** 2 - (x - ARC_C[0]) ** 2, 0.0))
 
 
 def columns(nm):
@@ -293,8 +320,8 @@ def checks():
         assert x + COL / 2 < XJS - T - 2 or x - COL / 2 > XJC + T + 2, "column in the neck"
         assert not (EB.RXC[0] - P["RX_L"] / 2 - 3 < x < EB.RXC[0] + P["RX_L"] / 2 + 3)
     # prints upside down without supports; neck on the flat end faces; glass below the roof round
-    assert P["CAB_WS_LEAN_DEG"] < 45 and NK > R + 0.25 and WZ1 < ZR - R - 1
-    assert WZ0 > P["HOOD_H"]
+    assert P["CAB_WS_LEAN_DEG"] < 45 and NK > R + 0.25
+    assert WZ0 >= P["HOOD_H"] and WZ1 < ZT - 1 and ZT > ZC + 20
     # details stay on the flat sides (clear of the rounds), each on its own box
     for poly in list(GROOVES.values()) + list(RECESSES.values()):
         prof = CAB if poly[0][0] > X_CB else SLEEPER

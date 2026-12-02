@@ -384,10 +384,10 @@ won't go on, lower it. Then print the plates.
 | File | `export/print/body_cab.3mf` (generator `scripts/gen_body_cab.py`) |
 | Plate holds | The classic cab + flat-top sleeper shell (one piece, 227 × 150 × 143.5): two separately rounded boxes joined by a recessed neck |
 | Quantity per truck | 1 |
-| Material | PLA (body colour). About 295 cm³ (≈ 365 g PLA) |
+| Material | PLA (body colour). About 292 cm³ (≈ 360 g PLA) |
 | Layer height | 0.2 mm (0.16 if you want the window and door lines crisper) |
 | Walls / infill | **5 walls** (the 2 mm shell is all wall), 15 % infill for the 4 magnet columns |
-| Orientation | As exported: **upside down on the flat roof**. The 2-pane windshield leans 12°; the neck roof (a 4 mm bridge) faces up; the bottom is open and faces up |
+| Orientation | As exported: **upside down on the flat roof**. The 2-pane windshield leans 20° and the rounded roof line above it (r 18) prints as a gentle curve off the bed; the neck roof (a 4 mm bridge) faces up; the bottom is open and faces up |
 | Supports | None |
 
 **Check after printing:**

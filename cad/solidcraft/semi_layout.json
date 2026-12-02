@@ -166,7 +166,7 @@
    "command": "parameters.add",
    "params": {
     "name": "HOOD_H",
-    "expression": "157 mm"
+    "expression": "160 mm"
    }
   },
   {
