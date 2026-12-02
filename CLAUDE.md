@@ -30,6 +30,10 @@ Read this whole file before doing anything. Then read `docs/decisions.md` and
    pocket, hole or interface) and confirm the fit.
 7. **Log decisions.** Append every design decision (what, why, date) to
    `docs/decisions.md`. Keep `docs/BOM.md` current whenever a part is added or removed.
+   **Keep the wiki (`docs/wiki/`) current in the same commit** (Jody, 2026-12-02): every new or
+   changed part gets its Printing card (file, quantity, material, layer, walls/infill, orientation,
+   supports, post-print checks), its Parts row, Assembly steps once known, and Open-Items updates.
+   The wiki links to BOM/dimensions/decisions/params instead of copying them.
 8. **Parts policy.** Allowed: anything sold in the CyberBrick / Bambu Maker's Supply
    ecosystem, any standard metric fasteners, and only *common, easily obtained* extras
    (e.g., small ball bearings, steel rod, heat-set inserts, O-rings). If you want a part
@@ -333,7 +337,7 @@ generating script so any part can be rebuilt from scratch.
 ### 7.3 Export & slicing
 - Export each printable part as **3MF** (preferred) or STL to `export/print/`, plus
   STEP to `export/step/`.
-- Orientation notes for every part go in `docs/print_settings.md` (orientation, supports,
+- Orientation notes for every part go in its card in `docs/wiki/Printing.md` (orientation, supports,
   material, walls, infill).
 
 ---
@@ -430,7 +434,8 @@ cyberbrick-semi/
 │   ├── BOM.md              # every part, qty, source (kit / Maker's Supply / common)
 │   ├── dimensions.md       # measured hardware dims (section 5)
 │   ├── decisions.md        # dated design decisions
-│   ├── print_settings.md   # per-part orientation/material/settings
+│   ├── wiki/               # Home, Printing (per-part print cards), Parts, Drivetrain,
+│   │                       # Electronics, Assembly, Open-Items, Workflow
 │   └── wiring.md           # port map (section 4) + photos
 ├── params/
 │   └── semi_globals.json   # master parameters (read directly by scripts/gen_*.py)
