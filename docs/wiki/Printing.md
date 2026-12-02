@@ -384,10 +384,10 @@ won't go on, lower it. Then print the plates.
 | File | `export/print/body_cab.3mf` (generator `scripts/gen_body_cab.py`) |
 | Plate holds | The classic cab + flat-top sleeper shell (one piece, 227 × 150 × 143.5): two separately rounded boxes joined by a recessed neck |
 | Quantity per truck | 1 |
-| Material | PLA (body colour). About 309 cm³ (≈ 380 g PLA) |
+| Material | PLA (body colour). About 295 cm³ (≈ 365 g PLA) |
 | Layer height | 0.2 mm (0.16 if you want the window and door lines crisper) |
 | Walls / infill | **5 walls** (the 2 mm shell is all wall), 15 % infill for the 4 magnet columns |
-| Orientation | As exported: **upside down on the flat roof**. The 2-pane windshield leans 12°; the visor's underside and the neck roof (a 4 mm bridge) face up; the bottom is open and faces up |
+| Orientation | As exported: **upside down on the flat roof**. The 2-pane windshield leans 12°; the neck roof (a 4 mm bridge) faces up; the bottom is open and faces up |
 | Supports | None |
 
 **Check after printing:**
@@ -400,12 +400,12 @@ won't go on, lower it. Then print the plates.
 | | |
 |---|---|
 | File | `export/print/hood.3mf` (generator `scripts/gen_hood.py`) |
-| Plate holds | The hood (hollow, 150 wide, with the grille and headlight pods), the left and right fenders and 4 identical hood pads |
+| Plate holds | The hood (hollow, 150 wide at the cowl tapering to 136, with the grille and headlight pods), the left and right fenders and 4 identical hood pads |
 | Quantity per truck | 1 plate |
 | Material | Hood: PLA (body colour). Pads: PETG |
 | Layer height | 0.2 mm (0.16 for a finer grille) |
-| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; fenders are solid: **3 walls, 15 % gyroid** (≈ 15 g each); pads 4 walls, 100 % |
-| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; fenders **on their flat inner faces** (the glue faces); pads flat |
+| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; fenders are solid: **3 walls, 15 % gyroid** (≈ 20 g each); pads 4 walls, 100 % |
+| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; fenders **on their flat inner (glue) faces**, turned to match the hood taper; pads flat |
 | Supports | None. The light cavity in each pod is a short bridge |
 
 **Check after printing:**

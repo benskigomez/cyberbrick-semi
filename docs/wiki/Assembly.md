@@ -213,7 +213,7 @@ handle the diff as a unit until it is in the housing.
 - 2 WS2812 beads (headlights), CA glue (fenders), hot glue (beads)
 
 **Steps:**
-0. Glue each fender to the hood side: stand the hood on its rear face on a flat table, lay the fender's inner face against the side wall with its rear face on the table and its bottom flush with the hood side's bottom (z 70), and clamp until set.
+0. Glue each fender to the hood side: stand the hood on its rear face on a flat table, lay the fender's inner face against the tapered side wall with its rear face on the table and its front bottom flush with the hood side's bottom (z 70), and clamp until set. Behind the wheel the fender hangs below the hood side, down to z 45.
 1. Screw a pad onto each rail top with M2.5 × 10, magnet pocket outboard: the rear pair into the steering servo crossmember's flange tops, the front pair into the front crossmember's.
 2. Glue a magnet into each pad, all with the **same pole up** (and the same as the cab mounts, so any magnet stack works).
 3. Stack a magnet on each pad magnet, put glue on top, and lower the hood so its bars pick them up. Lift off once the glue has set.

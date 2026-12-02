@@ -8,8 +8,8 @@ Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 A classic long-nose cab with a flat-top sleeper the same height behind it, 150 wide. They look like two
 separate boxes, each with its own rounded corners and a 4 mm gap between them; a recessed neck (inset 6.5
 on the sides and roof) joins them, so they print as one 2 mm shell, upside down on the flat roof with no
-supports. The windshield is nearly upright (12 deg). The sun visor is a solid wedge above it: printed
-upside down, its underside is a top surface.
+supports. The windshield is nearly upright (12 deg), in 2 flat panes meeting at the centre post. (The sun
+visor was removed for now, 2026-12-02; CAB_VISOR_* are kept for later.)
 
 Its bottom edge is at the electronics tray's top (z 84.5), a small air-ride gap above the rails. It sits
 on 4 square columns that run from the roof down inside the shell, each with a 4 x 2 magnet in its foot:
@@ -33,7 +33,7 @@ H = FA.H
 E = H.E
 NAMES = list(dict.fromkeys(EB.NAMES + [
     "BODY_W", "FRONT_OVERHANG", "BBC", "CAB_L", "SLEEPER_L", "CAB_ROOF_H", "BODY_WALL", "BODY_EDGE_R", "CAB_WS_Z0",
-    "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_WS_V", "CAB_VISOR_L", "CAB_VISOR_D", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
+    "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_WS_V", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
     "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz = FW.prism_xz
@@ -54,7 +54,6 @@ NL, NK = P["CAB_NECK_L"], P["CAB_NECK_D"]
 XJC, XJS = X_CB + NL / 2, X_CB - NL / 2             # cab rear face, sleeper front face
 CAB = [(XJC, Z0), (XJC, ZR), (X_WT, ZR), (X_CF, WZ0), (X_CF, Z0)]       # clockwise in (x, z)
 SLEEPER = [(X_SR, Z0), (X_SR, ZR), (XJS, ZR), (XJS, Z0)]
-VL, VD = P["CAB_VISOR_L"], P["CAB_VISOR_D"]
 GW, GD, RD = P["BODY_GROOVE_W"], P["BODY_GROOVE_D"], P["BODY_RECESS_D"]
 COL = P["BODY_COL"]
 MAG_R, MAG_DEP = EB.MAG_R, EB.MAG_DEP
@@ -168,9 +167,10 @@ def rounded_volume(prof, trans, r, w):
 
 
 # Rounded: roof sides, rear corners, roof-rear edge, A-pillars. SolidCraft refuses the V roof-front edge (the
-# visor covers it) and cannot shell with the lower front corners rounded (they are hidden behind the hood).
+# edge stays sharp) and cannot shell with the lower front corners rounded (they are hidden behind the hood).
 CAB_EDGE_SETS = {"full": ("roof", "rear", "roof_rear", "pillar")}
 CAB_EDGES = "full"
+ROOF_FRONT_R = 0.0                                  # V roof-front edge round: SolidCraft refuses any radius here (tangent chain into the pillar rounds), so it stays sharp
 
 
 def cab_outer(nm):
@@ -190,6 +190,9 @@ def cab_outer(nm):
     }
     edges = [e for k in CAB_EDGE_SETS[CAB_EDGES] for e in picks[k]]
     c.append({"command": "solid.fillet", "params": {"edges": edges, "radius": E(R), "body": nm, "name": f"{nm}Round"}})
+    if ROOF_FRONT_R:
+        c.append({"command": "solid.fillet", "params": {"edges": picks["roof_front"], "radius": E(ROOF_FRONT_R),
+                                                        "body": nm, "name": f"{nm}RoofFrontRound"}})
     return c
 
 
@@ -239,15 +242,6 @@ def details(nm):
     for s, sg, (a, b) in (("L", 1, (y_in, y_out)), ("R", -1, (-y_out, -y_in))):
         c += on_pane(f"{nm}Ws{s}", ws, a, b, sg, nm)
         v -= (s1 - s0) * RD * (b - a) / math.cos(ALPHA)
-    # sun visor: solid wedge off the roof edge, its underside sloping back down to the glass
-    zb = ZR - VD
-    xr = X_WT - SV - R - 1.0                          # starts on the flat roof, covering the rounded roof edge
-    visor = [(xr, ZR), (X_WT + VL, ZR), (X_WT + VL, ZR - 2.0), (x_ws(zb) - 1.0, zb), (x_ws(ZR - T) - 1.0, ZR - T),
-             (xr, ZR - T)]
-    c += prism_xz(f"{nm}Visor", visor, -(HW - 1.0), HW - 1.0, "join", nm)
-    v += area([(X_WT, ZR), (X_WT + VL, ZR), (X_WT + VL, ZR - 2.0), (x_ws(zb), zb)]) * (W - 2.0)
-    sb = R * math.tan(turn(CAB[1], CAB[2], CAB[3]) / 2)  # plus the rounded-off roof corner it fills
-    v += R * R * kf(turn(CAB[1], CAB[2], CAB[3])) * (W - 2.0) * (1 - sb * 0)
     # side grooves (cut the outline, put the panel back) and window recesses, both sides
     for side, sg in (("L", 1), ("R", -1)):
         yo = sg * HW
@@ -298,8 +292,8 @@ def checks():
         assert X_SR + T + 2 < x - COL / 2 and x + COL / 2 < X_WT - T - 2 and abs(y) + COL / 2 < HW - T - 2
         assert x + COL / 2 < XJS - T - 2 or x - COL / 2 > XJC + T + 2, "column in the neck"
         assert not (EB.RXC[0] - P["RX_L"] / 2 - 3 < x < EB.RXC[0] + P["RX_L"] / 2 + 3)
-    # prints upside down without supports; neck on the flat end faces; glass under the visor
-    assert P["CAB_WS_LEAN_DEG"] < 45 and NK > R + 0.25 and WZ1 < ZR - VD - 1
+    # prints upside down without supports; neck on the flat end faces; glass below the roof round
+    assert P["CAB_WS_LEAN_DEG"] < 45 and NK > R + 0.25 and WZ1 < ZR - R - 1
     assert WZ0 > P["HOOD_H"]
     # details stay on the flat sides (clear of the rounds), each on its own box
     for poly in list(GROOVES.values()) + list(RECESSES.values()):
@@ -312,7 +306,7 @@ def checks():
             elif z > WZ0:
                 assert x <= plane_x(HW, z) - (R + 1) / math.cos(math.radians(P["CAB_WS_LEAN_DEG"])), (x, z)
     # fits the bed upside down
-    assert X_WT + VL - X_SR <= P["PRINT_BED"] - 20 and W <= P["PRINT_BED"] - 20 and ZR - Z0 <= P["PRINT_BED"]
+    assert X_CF - X_SR <= P["PRINT_BED"] - 20 and W <= P["PRINT_BED"] - 20 and ZR - Z0 <= P["PRINT_BED"]
 
 
 def plate():
@@ -332,7 +326,7 @@ def main():
     scparams.write("body_cab", scparams.steps(NAMES) + c)
     scparams.write("body_cab_assembly", scparams.steps(NAMES) + assembly())
     print(f"cab {[(round(x, 3), round(z, 3)) for x, z in CAB]}, sleeper {SLEEPER}")
-    print(f"windshield meets the roof at x {X_WT:.3f}, visor tip x {X_WT + VL:.3f}; columns {COLS}")
+    print(f"windshield meets the roof at x {X_WT:.3f}; columns {COLS}")
     print(f"expect body_cab: 1 body, volume ~{v:.1f} (estimate, the V glass not counted: tol 0.02), "
           f"bbox [10, 10, 0]..[{10 + X_CF - X_SR}, {10 + W}, {ZR - Z0}]")
     print("expect body_cab_assembly: 45 + 1 = 46 bodies")

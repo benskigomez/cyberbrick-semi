@@ -1026,7 +1026,7 @@
    "command": "parameters.add",
    "params": {
     "name": "CAB_WS_Z1",
-    "expression": "214 mm"
+    "expression": "216 mm"
    }
   },
   {
@@ -1041,20 +1041,6 @@
    "params": {
     "name": "CAB_WS_V",
     "expression": "6 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "CAB_VISOR_L",
-    "expression": "12 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "CAB_VISOR_D",
-    "expression": "12 mm"
    }
   },
   {
@@ -1137,6 +1123,13 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "HOOD_TAPER",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "HOOD_NOTCH_Z",
     "expression": "86 mm"
    }
@@ -1193,6 +1186,13 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "FENDER_Z0_REAR",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "FENDER_ARCH_R",
     "expression": "46 mm"
    }
@@ -1208,21 +1208,21 @@
    "command": "parameters.add",
    "params": {
     "name": "GRILLE_W",
-    "expression": "90 mm"
+    "expression": "100 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "GRILLE_Z0",
-    "expression": "92 mm"
+    "expression": "88 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "GRILLE_Z1",
-    "expression": "140 mm"
+    "expression": "141 mm"
    }
   },
   {
@@ -1263,29 +1263,36 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "HL_POD_BACK",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "HL_POD_Y0",
-    "expression": "48 mm"
+    "expression": "52 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "HL_POD_Y1",
-    "expression": "72 mm"
+    "expression": "76 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "HL_POD_Z0",
-    "expression": "86 mm"
+    "expression": "87 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "HL_POD_Z1",
-    "expression": "100 mm"
+    "expression": "101 mm"
    }
   },
   {
@@ -1306,14 +1313,14 @@
    "command": "parameters.add",
    "params": {
     "name": "HL_LAMP_Y0",
-    "expression": "54 mm"
+    "expression": "58 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "HL_LAMP_Y1",
-    "expression": "66 mm"
+    "expression": "70 mm"
    }
   },
   {
@@ -7387,12 +7394,12 @@
       -167.70043
      ],
      [
-      -75.06494,
-      -213.87525
+      -75.49006,
+      -215.87525
      ],
      [
-      -69.58732,
-      -215.03956
+      -70.01243,
+      -217.03956
      ],
      [
       -59.77256,
@@ -7468,12 +7475,12 @@
       -167.70043
      ],
      [
-      -75.06494,
-      -213.87525
+      -75.49006,
+      -215.87525
      ],
      [
-      -69.58732,
-      -215.03956
+      -70.01243,
+      -217.03956
      ],
      [
       -59.77256,
@@ -7530,63 +7537,6 @@
     ],
     "operation": "cut",
     "name": "CabBodyWsRCut"
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "XZ",
-    "offset": "0.000000 mm",
-    "name": "CabBodyVisorSk"
-   }
-  },
-  {
-   "command": "sketch.line",
-   "params": {
-    "points": [
-     [
-      -94.45385,
-      -228
-     ],
-     [
-      -65.45385,
-      -228
-     ],
-     [
-      -65.45385,
-      -226.0
-     ],
-     [
-      -75.90317,
-      -216
-     ],
-     [
-      -78.02873,
-      -226.0
-     ],
-     [
-      -94.45385,
-      -226.0
-     ]
-    ],
-    "closed": true
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "sketch": "CabBodyVisorSk",
-    "distance": "148.000000 mm",
-    "direction": "symmetric",
-    "operation": "join",
-    "name": "CabBodyVisor",
-    "targets": [
-     "CabBody"
-    ]
    }
   },
   {
@@ -8623,27 +8573,123 @@
    }
   },
   {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-1.000000 mm",
+    "name": "HoodTaperLSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -67.5,
+      75.28571
+     ],
+     [
+      75,
+      67.14286
+     ],
+     [
+      75,
+      100.0
+     ],
+     [
+      -67.5,
+      100.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodTaperLSk",
+    "distance": "201.000000 mm",
+    "operation": "cut",
+    "name": "HoodTaperL",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-1.000000 mm",
+    "name": "HoodTaperRSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -67.5,
+      -75.28571
+     ],
+     [
+      75,
+      -67.14286
+     ],
+     [
+      75,
+      -100.0
+     ],
+     [
+      -67.5,
+      -100.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HoodTaperRSk",
+    "distance": "201.000000 mm",
+    "operation": "cut",
+    "name": "HoodTaperR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
    "command": "solid.fillet",
    "params": {
     "edges": [
      [
       -1.25,
-      75.0,
+      71.5,
       155.5
      ],
      [
       60,
-      75.0,
+      68.0,
       112.0
      ],
      [
       -1.25,
-      -75.0,
+      -71.5,
       155.5
      ],
      [
       60,
-      -75.0,
+      -68.0,
       112.0
      ],
      [
@@ -8677,10 +8723,10 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "92.000000 mm",
-    "height": "4.000000 mm",
+    "height": "10.700000 mm",
     "base": [
      0,
-     72.0,
+     65.3,
      37.5
     ],
     "axis": [
@@ -8699,7 +8745,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "92.000000 mm",
-    "height": "4.000000 mm",
+    "height": "10.700000 mm",
     "base": [
      0,
      -76.0,
@@ -8758,12 +8804,12 @@
    "params": {
     "corner": [
      59,
-     -45.0,
-     92
+     -50.0,
+     88
     ],
     "length": "3.000000 mm",
-    "width": "90.000000 mm",
-    "height": "48.000000 mm",
+    "width": "100.000000 mm",
+    "height": "53.000000 mm",
     "operation": "join",
     "name": "HoodGrilleFrame",
     "targets": [
@@ -8776,12 +8822,12 @@
    "params": {
     "corner": [
      60,
-     -41.5,
-     95.5
+     -46.5,
+     91.5
     ],
     "length": "3.000000 mm",
-    "width": "83.000000 mm",
-    "height": "41.000000 mm",
+    "width": "93.000000 mm",
+    "height": "46.000000 mm",
     "operation": "cut",
     "name": "HoodGrilleOpen",
     "targets": [
@@ -8794,12 +8840,12 @@
    "params": {
     "corner": [
      57.0,
-     -39.2,
-     96.5
+     -44.00000000000001,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot0",
     "targets": [
@@ -8812,12 +8858,12 @@
    "params": {
     "corner": [
      57.0,
-     -36.0,
-     96.5
+     -40.800000000000004,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot1",
     "targets": [
@@ -8830,12 +8876,12 @@
    "params": {
     "corner": [
      57.0,
-     -32.800000000000004,
-     96.5
+     -37.60000000000001,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot2",
     "targets": [
@@ -8848,12 +8894,12 @@
    "params": {
     "corner": [
      57.0,
-     -29.6,
-     96.5
+     -34.400000000000006,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot3",
     "targets": [
@@ -8866,12 +8912,12 @@
    "params": {
     "corner": [
      57.0,
-     -26.400000000000002,
-     96.5
+     -31.200000000000006,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot4",
     "targets": [
@@ -8884,12 +8930,12 @@
    "params": {
     "corner": [
      57.0,
-     -23.200000000000003,
-     96.5
+     -28.000000000000007,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot5",
     "targets": [
@@ -8902,12 +8948,12 @@
    "params": {
     "corner": [
      57.0,
-     -20.0,
-     96.5
+     -24.800000000000004,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot6",
     "targets": [
@@ -8920,12 +8966,12 @@
    "params": {
     "corner": [
      57.0,
-     -16.8,
-     96.5
+     -21.600000000000005,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot7",
     "targets": [
@@ -8938,12 +8984,12 @@
    "params": {
     "corner": [
      57.0,
-     -13.600000000000001,
-     96.5
+     -18.400000000000006,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot8",
     "targets": [
@@ -8956,12 +9002,12 @@
    "params": {
     "corner": [
      57.0,
-     -10.400000000000002,
-     96.5
+     -15.200000000000006,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot9",
     "targets": [
@@ -8974,12 +9020,12 @@
    "params": {
     "corner": [
      57.0,
-     -7.200000000000003,
-     96.5
+     -12.000000000000007,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot10",
     "targets": [
@@ -8992,12 +9038,12 @@
    "params": {
     "corner": [
      57.0,
-     -4.0,
-     96.5
+     -8.800000000000004,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot11",
     "targets": [
@@ -9010,12 +9056,12 @@
    "params": {
     "corner": [
      57.0,
-     -0.7999999999999972,
-     96.5
+     -5.600000000000001,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot12",
     "targets": [
@@ -9028,12 +9074,12 @@
    "params": {
     "corner": [
      57.0,
-     2.3999999999999986,
-     96.5
+     -2.4000000000000057,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot13",
     "targets": [
@@ -9046,12 +9092,12 @@
    "params": {
     "corner": [
      57.0,
-     5.600000000000001,
-     96.5
+     0.7999999999999972,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot14",
     "targets": [
@@ -9064,12 +9110,12 @@
    "params": {
     "corner": [
      57.0,
-     8.799999999999997,
-     96.5
+     3.999999999999993,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot15",
     "targets": [
@@ -9082,12 +9128,12 @@
    "params": {
     "corner": [
      57.0,
-     12.0,
-     96.5
+     7.199999999999996,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot16",
     "targets": [
@@ -9100,12 +9146,12 @@
    "params": {
     "corner": [
      57.0,
-     15.200000000000003,
-     96.5
+     10.399999999999999,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot17",
     "targets": [
@@ -9118,12 +9164,12 @@
    "params": {
     "corner": [
      57.0,
-     18.4,
-     96.5
+     13.599999999999994,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot18",
     "targets": [
@@ -9136,12 +9182,12 @@
    "params": {
     "corner": [
      57.0,
-     21.6,
-     96.5
+     16.799999999999997,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot19",
     "targets": [
@@ -9154,12 +9200,12 @@
    "params": {
     "corner": [
      57.0,
-     24.799999999999997,
-     96.5
+     19.999999999999993,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot20",
     "targets": [
@@ -9172,12 +9218,12 @@
    "params": {
     "corner": [
      57.0,
-     28.0,
-     96.5
+     23.199999999999996,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot21",
     "targets": [
@@ -9190,12 +9236,12 @@
    "params": {
     "corner": [
      57.0,
-     31.200000000000003,
-     96.5
+     26.4,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot22",
     "targets": [
@@ -9208,12 +9254,12 @@
    "params": {
     "corner": [
      57.0,
-     34.400000000000006,
-     96.5
+     29.6,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot23",
     "targets": [
@@ -9226,12 +9272,12 @@
    "params": {
     "corner": [
      57.0,
-     37.60000000000001,
-     96.5
+     32.800000000000004,
+     92.5
     ],
     "length": "3.500000 mm",
     "width": "1.600000 mm",
-    "height": "39.000000 mm",
+    "height": "44.000000 mm",
     "operation": "cut",
     "name": "HoodSlot24",
     "targets": [
@@ -9243,11 +9289,65 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     55.0,
-     48,
-     86
+     57.0,
+     35.99999999999999,
+     92.5
     ],
-    "length": "11.000000 mm",
+    "length": "3.500000 mm",
+    "width": "1.600000 mm",
+    "height": "44.000000 mm",
+    "operation": "cut",
+    "name": "HoodSlot25",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     57.0,
+     39.199999999999996,
+     92.5
+    ],
+    "length": "3.500000 mm",
+    "width": "1.600000 mm",
+    "height": "44.000000 mm",
+    "operation": "cut",
+    "name": "HoodSlot26",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     57.0,
+     42.4,
+     92.5
+    ],
+    "length": "3.500000 mm",
+    "width": "1.600000 mm",
+    "height": "44.000000 mm",
+    "operation": "cut",
+    "name": "HoodSlot27",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     46,
+     52,
+     87
+    ],
+    "length": "20.000000 mm",
     "width": "24.000000 mm",
     "height": "14.000000 mm",
     "operation": "join",
@@ -9262,8 +9362,8 @@
    "params": {
     "corner": [
      60,
-     49.5,
-     87.5
+     53.5,
+     88.5
     ],
     "length": "4.500000 mm",
     "width": "21.000000 mm",
@@ -9280,8 +9380,8 @@
    "params": {
     "corner": [
      64.0,
-     49.5,
-     89.0
+     53.5,
+     90.0
     ],
     "length": "3.000000 mm",
     "width": "9.000000 mm",
@@ -9298,8 +9398,8 @@
    "params": {
     "corner": [
      64.0,
-     61.5,
-     89.0
+     65.5,
+     90.0
     ],
     "length": "3.000000 mm",
     "width": "9.000000 mm",
@@ -9315,11 +9415,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     54.5,
+     45.5,
      56.8,
-     89.8
+     90.8
     ],
-    "length": "6.000000 mm",
+    "length": "15.000000 mm",
     "width": "6.400000 mm",
     "height": "6.400000 mm",
     "operation": "cut",
@@ -9333,11 +9433,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     55.0,
-     -72,
-     86
+     46,
+     -76,
+     87
     ],
-    "length": "11.000000 mm",
+    "length": "20.000000 mm",
     "width": "24.000000 mm",
     "height": "14.000000 mm",
     "operation": "join",
@@ -9352,8 +9452,8 @@
    "params": {
     "corner": [
      60,
-     -70.5,
-     87.5
+     -74.5,
+     88.5
     ],
     "length": "4.500000 mm",
     "width": "21.000000 mm",
@@ -9370,8 +9470,8 @@
    "params": {
     "corner": [
      64.0,
-     -58.5,
-     89.0
+     -62.5,
+     90.0
     ],
     "length": "3.000000 mm",
     "width": "9.000000 mm",
@@ -9388,8 +9488,8 @@
    "params": {
     "corner": [
      64.0,
-     -70.5,
-     89.0
+     -74.5,
+     90.0
     ],
     "length": "3.000000 mm",
     "width": "9.000000 mm",
@@ -9405,11 +9505,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     54.5,
+     45.5,
      -63.2,
-     89.8
+     90.8
     ],
-    "length": "6.000000 mm",
+    "length": "15.000000 mm",
     "width": "6.400000 mm",
     "height": "6.400000 mm",
     "operation": "cut",
@@ -9645,7 +9745,7 @@
    "command": "sketch.create",
    "params": {
     "plane": "XZ",
-    "offset": "83.750000 mm",
+    "offset": "75.250000 mm",
     "name": "FenderLSk"
    }
   },
@@ -9671,7 +9771,7 @@
    "command": "solid.extrude",
    "params": {
     "sketch": "FenderLSk",
-    "distance": "17.500000 mm",
+    "distance": "34.500000 mm",
     "direction": "symmetric",
     "operation": "new",
     "body_name": "FenderL",
@@ -9682,15 +9782,51 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -71,
-     74.0,
+     0,
+     57.0,
      -26.0
     ],
-    "length": "142.000000 mm",
-    "width": "19.500000 mm",
+    "length": "71.000000 mm",
+    "width": "36.500000 mm",
     "height": "96.000000 mm",
     "operation": "cut",
-    "name": "FenderLBottom",
+    "name": "FenderLBottomF",
+    "targets": [
+     "FenderL"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -71,
+     57.0,
+     -26.0
+    ],
+    "length": "71.000000 mm",
+    "width": "36.500000 mm",
+    "height": "71.000000 mm",
+    "operation": "cut",
+    "name": "FenderLBottomR",
+    "targets": [
+     "FenderL"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -71,
+     57.0,
+     -26.0
+    ],
+    "length": "8.500000 mm",
+    "width": "36.500000 mm",
+    "height": "127.000000 mm",
+    "operation": "cut",
+    "name": "FenderLRearTrim",
     "targets": [
      "FenderL"
     ]
@@ -9719,6 +9855,54 @@
    }
   },
   {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-1.000000 mm",
+    "name": "FenderLGlueSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -67.5,
+      75.28571
+     ],
+     [
+      75,
+      67.14286
+     ],
+     [
+      75,
+      0.0
+     ],
+     [
+      -67.5,
+      0.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "FenderLGlueSk",
+    "distance": "201.000000 mm",
+    "operation": "cut",
+    "name": "FenderLGlue",
+    "targets": [
+     "FenderL"
+    ]
+   }
+  },
+  {
    "command": "solid.fillet",
    "params": {
     "edges": [
@@ -9726,6 +9910,11 @@
       0.0,
       92.5,
       100.0
+     ],
+     [
+      -62.5,
+      92.5,
+      55.32312523763224
      ]
     ],
     "radius": "8.000000 mm",
@@ -9737,7 +9926,7 @@
    "command": "sketch.create",
    "params": {
     "plane": "XZ",
-    "offset": "-83.750000 mm",
+    "offset": "-75.250000 mm",
     "name": "FenderRSk"
    }
   },
@@ -9763,7 +9952,7 @@
    "command": "solid.extrude",
    "params": {
     "sketch": "FenderRSk",
-    "distance": "17.500000 mm",
+    "distance": "34.500000 mm",
     "direction": "symmetric",
     "operation": "new",
     "body_name": "FenderR",
@@ -9774,15 +9963,51 @@
    "command": "solid.box",
    "params": {
     "corner": [
+     0,
+     -93.5,
+     -26.0
+    ],
+    "length": "71.000000 mm",
+    "width": "36.500000 mm",
+    "height": "96.000000 mm",
+    "operation": "cut",
+    "name": "FenderRBottomF",
+    "targets": [
+     "FenderR"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
      -71,
      -93.5,
      -26.0
     ],
-    "length": "142.000000 mm",
-    "width": "19.500000 mm",
-    "height": "96.000000 mm",
+    "length": "71.000000 mm",
+    "width": "36.500000 mm",
+    "height": "71.000000 mm",
     "operation": "cut",
-    "name": "FenderRBottom",
+    "name": "FenderRBottomR",
+    "targets": [
+     "FenderR"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -71,
+     -93.5,
+     -26.0
+    ],
+    "length": "8.500000 mm",
+    "width": "36.500000 mm",
+    "height": "127.000000 mm",
+    "operation": "cut",
+    "name": "FenderRRearTrim",
     "targets": [
      "FenderR"
     ]
@@ -9811,6 +10036,54 @@
    }
   },
   {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "-1.000000 mm",
+    "name": "FenderRGlueSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -67.5,
+      -75.28571
+     ],
+     [
+      75,
+      -67.14286
+     ],
+     [
+      75,
+      -0.0
+     ],
+     [
+      -67.5,
+      -0.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "FenderRGlueSk",
+    "distance": "201.000000 mm",
+    "operation": "cut",
+    "name": "FenderRGlue",
+    "targets": [
+     "FenderR"
+    ]
+   }
+  },
+  {
    "command": "solid.fillet",
    "params": {
     "edges": [
@@ -9818,6 +10091,11 @@
       0.0,
       -92.5,
       100.0
+     ],
+     [
+      -62.5,
+      -92.5,
+      55.32312523763224
      ]
     ],
     "radius": "8.000000 mm",

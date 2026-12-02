@@ -1026,7 +1026,7 @@
    "command": "parameters.add",
    "params": {
     "name": "CAB_WS_Z1",
-    "expression": "214 mm"
+    "expression": "216 mm"
    }
   },
   {
@@ -1041,20 +1041,6 @@
    "params": {
     "name": "CAB_WS_V",
     "expression": "6 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "CAB_VISOR_L",
-    "expression": "12 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "CAB_VISOR_D",
-    "expression": "12 mm"
    }
   },
   {
@@ -1605,12 +1591,12 @@
       -167.70043
      ],
      [
-      -75.06494,
-      -213.87525
+      -75.49006,
+      -215.87525
      ],
      [
-      -69.58732,
-      -215.03956
+      -70.01243,
+      -217.03956
      ],
      [
       -59.77256,
@@ -1686,12 +1672,12 @@
       -167.70043
      ],
      [
-      -75.06494,
-      -213.87525
+      -75.49006,
+      -215.87525
      ],
      [
-      -69.58732,
-      -215.03956
+      -70.01243,
+      -217.03956
      ],
      [
       -59.77256,
@@ -1748,63 +1734,6 @@
     ],
     "operation": "cut",
     "name": "CabBodyWsRCut"
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "XZ",
-    "offset": "0.000000 mm",
-    "name": "CabBodyVisorSk"
-   }
-  },
-  {
-   "command": "sketch.line",
-   "params": {
-    "points": [
-     [
-      -94.45385,
-      -228
-     ],
-     [
-      -65.45385,
-      -228
-     ],
-     [
-      -65.45385,
-      -226.0
-     ],
-     [
-      -75.90317,
-      -216
-     ],
-     [
-      -78.02873,
-      -226.0
-     ],
-     [
-      -94.45385,
-      -226.0
-     ]
-    ],
-    "closed": true
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "sketch": "CabBodyVisorSk",
-    "distance": "148.000000 mm",
-    "direction": "symmetric",
-    "operation": "join",
-    "name": "CabBodyVisor",
-    "targets": [
-     "CabBody"
-    ]
    }
   },
   {
