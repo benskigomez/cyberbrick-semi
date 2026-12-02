@@ -17,7 +17,7 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Axle internals](#axle-internals-spur-gears-and-sleeves) | `axle_internals.3mf` | PETG | Ready once the D-shaft is measured |
 | [Driveline parts](#driveline-parts-couplers-prop-tube-motor-mount-axle-hangers) | `driveline_parts.3mf` | PETG | Wait for the motor measurements (shaft, holes, offset) |
 | [Coupler spiders](#coupler-spiders-tpu) | `coupler_spiders.3mf` | TPU | Ready |
-| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the fifth wheel adds its holes (front axle and battery box holes are in) |
+| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Ready: every part's holes are in (front axle, battery box, fifth wheel) |
 | [Frame crossmembers](#frame-crossmembers) | `frame_crossmembers.3mf` | PETG | Ready |
 | [Wheel rims](#wheel-rims) | `wheel_rims.3mf` | PETG | Ready |
 | [Rear wheel hubs](#rear-wheel-hubs) | `wheel_hubs.3mf` | PETG | Ready once the D-shaft is measured |
@@ -25,6 +25,7 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Front axle](#front-axle) | `front_axle.3mf` | PETG | Ready (check the kingpin fit) |
 | [Steering parts](#steering-parts) | `steering_parts.3mf` | PETG | Ready; servo tab screw size VERIFY |
 | [Battery box](#battery-box) | `battery_box.3mf` | PETG (+ red handle) | Hold until the 3S pack is measured |
+| [Fifth wheel](#fifth-wheel) | `fifth_wheel.3mf` | PETG | Ready; check the kit spring's solid length first |
 
 ## Printer and general settings
 
@@ -198,8 +199,9 @@ with `COUPLER_CLR` 0.15.
 | Supports | None |
 | Plate settings | Brim 3 mm (long thin parts), or glue stick on the textured plate |
 
-**Hold this print** until the fifth wheel is designed: it adds its own holes to the rails (the front
-axle's and battery box's holes are already in; the box's 3 holes are in both middle pieces so the rails stay identical). The generator puts them in automatically.
+All rail holes are in: front axle, battery box (3, in both middle pieces so the rails stay identical) and
+fifth wheel (2 **pilot** holes, Ø2.15, in both rear pieces: the bracket screws thread into the rail). The
+generator puts them in automatically; a later part that needs rail holes regenerates the rails.
 
 **Check after printing:**
 - Each piece is straight (lay it on the glass or a flat table).
@@ -328,5 +330,24 @@ won't go on, lower it. Then print the plates.
 - The handle presses onto the switch knob (`SW_KNOB` + `FIT_PRESS`) and slides end to end in the slot.
 - 4 magnets press into the box pads and 4 into the cover. **Check the polarity before gluing:** the cover must snap on, not push off.
 - The pack slides in and out with the cover off, and the cover sits flat with the pack in.
+
+### Fifth wheel
+
+| | |
+|---|---|
+| File | `export/print/fifth_wheel.3mf` (generator `scripts/gen_fifth_wheel.py`) |
+| Plate holds | Top plate, lock bar (with release rod), keeper strip, release handle, 2 identical mounting brackets, kingpin test puck |
+| Quantity per truck | 1 plate |
+| Material | PETG (all parts). Handle in a bright color (yellow or red) if you have it |
+| Layer height | 0.2 mm |
+| Walls / infill | Plate and brackets **4 walls**, 40 % gyroid; lock bar, keeper, handle 100 %; puck 3 walls, 20 % |
+| Orientation | As exported: plate **upside down** (top face on the bed, so it comes out smooth); brackets on their outer face; bar, keeper and puck flat; handle standing on its grip |
+| Supports | None. The rod slot in the channel end wall opens upward as printed |
+
+**Check after printing:**
+- The lock bar slides end to end in its channel with no binding (sand or file the bar, not the channel).
+- An M3 × 12 turns freely in the bracket pedestal hole (`KP_HOLE` 3.2) and threads firmly into the plate lug (`M3_PILOT` 2.5).
+- The kit spring (0.5 × 5 × 20) slides over the square rod, and squeezed to 8 mm it is not yet solid (`FW_SPRING_L`, VERIFY).
+- The puck's pin drops into the kingpin hole and slides out through the throat with the bar held open.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

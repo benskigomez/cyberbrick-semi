@@ -152,3 +152,23 @@ handle the diff as a unit until it is in the housing.
 5. Run the cable under the rail and up between the rails to the receiver.
 6. Put the pack in on edge with its lead at the rear and the plug in the lead space. Plug it into the switch's bottom connector, then put the cover on.
 7. **Check:** handle at one end = off, the other = on (mark it). The cover pulls off and snaps back without tools.
+
+## Fifth wheel
+
+**Parts:**
+- Top plate, lock bar, keeper, release handle
+- 2 mounting brackets
+- Kit spring 0.5 × 5 × 20
+- 2 × M3 × 12 BHCS (pivots)
+- 4 × M2.5 × 6 BHCS (brackets to rails)
+- 2 × M2.5 × 6 BHCS (keeper)
+- CA glue
+
+**Steps:**
+1. Lay the plate upside down. Slide the spring over the lock bar's square rod and lay the bar in its channel, with the rod in the slot of the end wall (left side).
+2. Screw the keeper over the channel with 2 × M2.5 × 6.
+3. Push the handle onto the rod end until it touches the end wall, and glue it (CA). The spring pulls on this joint all the time.
+4. Pull the handle: the bar must leave the throat completely. Let go: it must snap back across.
+5. Set a bracket on each rail top over the drive tandem (pedestal up, side leg on the outer face). Drive 2 × M2.5 × 6 per bracket through the leg into the rail pilots.
+6. Lower the plate between the pedestals and put an M3 × 12 through each pedestal into the plate lug. Tighten until snug, then back off just enough that the plate rocks freely.
+7. **Check:** the plate rocks to the pads both ways. With the puck, back the truck under it: the pin pushes the bar aside and it locks. Pull the handle to release.

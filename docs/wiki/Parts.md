@@ -19,5 +19,5 @@ Print details are on [Printing](Printing.md).
 | Front axle beam, 2 knuckles, 2 front hubs + caps + spacers, tie rod, drag link, servo crossmember | 2 | `scripts/gen_front_axle.py` | `cad/solidcraft/parts/front_axle.sc`, `parts/steering_parts.sc`; fit checks `cad/solidcraft/front_axle_assembly.sc`, `front_axle_lock_left.sc`, `front_axle_lock_right.sc` | `export/print/front_axle.3mf`, `steering_parts.3mf` | Designed, interference-checked straight and at both full locks |
 | Electronics mounts | 3 | — | — | — | Planned |
 | Hood, cab, sleeper, tanks, steps | 4 | — | — | — | Planned |
-| Fifth wheel | 5 | — | — | — | Planned |
+| Fifth wheel: brackets, tilting top plate, lock bar, keeper, release handle, kingpin test puck | 5 | `scripts/gen_fifth_wheel.py` | `cad/solidcraft/parts/fifth_wheel.sc`; fit check `cad/solidcraft/fifth_wheel_assembly.sc` | `export/print/fifth_wheel.3mf` | Designed; interference-checked coupled, open, and with the pin pulled out; kit spring solid length VERIFY |
 | Trailer | 7 | — | — | — | Optional |

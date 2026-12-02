@@ -48,12 +48,14 @@ contents list before ordering extras.
 | M3×6 screws (motor to mount plate; VERIFY thread depth) | 6 | 12 | 0 | **1 pack** | common |
 | M3×5 set screws (grub, cup point): 6 coupler hubs, 4 rear wheel hubs | 10 | 20 | 0 | **1 pack** | common |
 | M3×18 screws (kingpins) | 2 | 4 | 0 | **1 pack** | common |
+| M3×12 BHCS (fifth-wheel pivots) | 2 | 4 | 0 | **1 pack** | common |
 | M2.5×6 BHCS for the front wheels: 20 lug screws, 1 drag link to knuckle (from the M2.5×6 pack below) | 21 | 42 | — | — | Kit / common |
+| M2.5×6 BHCS for the fifth wheel: 4 brackets to rails, 2 keeper (from the M2.5×6 pack below) | 6 | 12 | — | — | Kit / common |
 | M2×5 screw (servo horn to drag link) + servo tab screws (usually supplied with the servo; VERIFY) | 1 + 2 | 2 + 4 | VERIFY | **1 small pack** | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
 | 4×2 mm magnets (8 for the battery box cover, the rest for the body) | 20–24 | 40–48 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
-| Springs 0.5×5×20, 0.6×8×20 | fifth-wheel latch | | VERIFY | VERIFY | Kit |
+| Spring 0.5×5×20 (fifth-wheel lock bar; solid length VERIFY) | 1 | 2 | VERIFY | VERIFY | Kit |
 | Optional: 3 mm steel rod, 683ZZ bearings, M2.5 heat-set inserts | | | 0 | optional | common |
 
 ## Trailers (later phase)

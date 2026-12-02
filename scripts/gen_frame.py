@@ -27,6 +27,7 @@ import scparams
 import gen_driveline as D
 import gen_front_axle as FA
 import gen_battery_box as BB
+import gen_fifth_wheel as FW
 
 P = D.P
 H = D.H
@@ -67,6 +68,7 @@ for hx, hz in FA.RAIL_HOLES:                       # front axle brackets, steeri
     HOLES.append((hx, hz))
 for hx, hz in BB.RAIL_HOLES:                       # battery box (screws from inside the rail)
     HOLES.append((hx, hz))
+PILOTS = list(FW.RAIL_PILOTS)                     # fifth-wheel brackets: M2.5 x 6 from outside into the rail
 END_X = {"CMFront": (X_FRONT - 6, X_FRONT - 18), "CMRear": (X_REAR + 6, X_REAR + 18)}
 for xs in END_X.values():
     for x in xs:
@@ -109,6 +111,11 @@ def rail_piece(tag, xa, xb, side):
             c.append(cyl(f"{nm}H{k}", [x, y0 - 1, z], Y, P["SCREW_CLEAR"], T + 2, op="cut", target=nm))
             v -= math.pi * RC ** 2 * T
             n_h += 1
+    for k, (x, z) in enumerate(PILOTS):
+        if inside(bx, x, z, RC):
+            c.append(cyl(f"{nm}P{k}", [x, y0 - 1, z], Y, P["SCREW_PILOT"], T + 2, op="cut", target=nm))
+            v -= math.pi * (P["SCREW_PILOT"] / 2) ** 2 * T
+            n_h += 1
     for k, (x, z) in enumerate(RIVETS):
         if inside(bx, x, z, RR):
             yb = ROUT if side > 0 else -ROUT - P["RIVET_H"]
@@ -126,7 +133,7 @@ def all_rails():
         for side in (1, -1):
             out.append((side,) + rail_piece(tag, xa, xb, side))
     hits = sum(r[4] for r in out) // 2
-    assert hits == len(HOLES), f"{hits} of {len(HOLES)} holes land in a rail piece"
+    assert hits == len(HOLES) + len(PILOTS), f"{hits} of {len(HOLES) + len(PILOTS)} holes land in a rail piece"
     return out
 
 
