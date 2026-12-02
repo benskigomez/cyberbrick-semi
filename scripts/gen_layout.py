@@ -20,7 +20,8 @@ NAMES = ["TIRE_OD", "TIRE_W", "TRACK_FRONT", "TRACK_REAR", "REAR_DUALS", "TRACK_
          "FIFTH_WHEEL_W", "FRONT_OVERHANG", "BBC", "CAB_L", "SLEEPER_L", "HOOD_W", "HOOD_H",
          "FENDER_CLEAR", "FRAME_REAR_OVERHANG", "BATT_L", "BATT_W", "BATT_H",
          "RX_L", "RX_W", "RX_H", "MOTOR_GB_D", "MOTOR_L", "MOTOR_OUT_BEHIND_CAB", "PD_M", "PD_T",
-         "PROP_D", "AXLE_HSG_D", "AXLE_HSG_W", "AXLE_TUBE_D", "PD_HSG_W", "PD_HSG_L", "BATT_BOX_GAP"]
+         "PROP_D", "AXLE_HSG_D", "AXLE_HSG_W", "AXLE_TUBE_D", "PD_HSG_W", "PD_HSG_L", "BATT_BOX_GAP",
+         "DIFF_PINION_OFFSET"]
 cmds = scparams.steps(NAMES, {
     "X_R1": "-(WHEELBASE - TANDEM_SPACING/2)",     # rear axle 1
     "X_R2": "-(WHEELBASE + TANDEM_SPACING/2)",     # rear axle 2
@@ -87,16 +88,18 @@ def cyl(name, base, axis, d, h):
 # Driveline (placeholders, real-truck layout): motor lengthwise between the rails like a transmission,
 # propshaft back to rear axle 1, a power divider on each rear axle (input shaft at Z_PROP, 1:1 spur
 # drop to the bevel pinion), axle 1's input passes through to a level interaxle shaft to axle 2.
+# The whole driveline runs DIFF_PINION_OFFSET left of center: the ring gear (diff carrier half A) is on
+# the left, and the pinion axis sits that far off the diff center (gen_diff_carrier.py).
 XF = [1, 0, 0]
-cyl("Motor", ["X_MOT1", 0, "Z_PROP"], XF, "MOTOR_GB_D", "MOTOR_L")
-cyl("Propshaft", ["X_PD1F", 0, "Z_PROP"], XF, "PROP_D", "X_MOT1 - X_PD1F")
+cyl("Motor", ["X_MOT1", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "MOTOR_GB_D", "MOTOR_L")
+cyl("Propshaft", ["X_PD1F", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "PROP_D", "X_MOT1 - X_PD1F")
 for ax in ("R1", "R2"):
     cyl(f"DiffHsg_{ax}", [f"X_{ax}", "-AXLE_HSG_W/2", "AXLE_Z"], [0, 1, 0], "AXLE_HSG_D", "AXLE_HSG_W")
     cyl(f"AxleTube_{ax}", [f"X_{ax}", "-(TRACK_R_ACT/2 - TIRE_W/2)", "AXLE_Z"], [0, 1, 0], "AXLE_TUBE_D",
         "TRACK_R_ACT - TIRE_W")
-    box(f"PowerDiv_{ax}", [f"X_{ax} - PD_HSG_L/2", "-PD_HSG_W/2", "AXLE_Z + AXLE_HSG_D/2"], "PD_HSG_L",
+    box(f"PowerDiv_{ax}", [f"X_{ax} - PD_HSG_L/2", "DIFF_PINION_OFFSET - PD_HSG_W/2", "AXLE_Z + AXLE_HSG_D/2"], "PD_HSG_L",
         "PD_HSG_W", "Z_PROP + PD_M*(PD_T + 2)/2 + 2 - (AXLE_Z + AXLE_HSG_D/2)")
-cyl("Interaxle", ["X_R2 + PD_HSG_L/2", 0, "Z_PROP"], XF, "PROP_D", "TANDEM_SPACING - PD_HSG_L")
+cyl("Interaxle", ["X_R2 + PD_HSG_L/2", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "PROP_D", "TANDEM_SPACING - PD_HSG_L")
 
 scparams.write("semi_layout", cmds)
 

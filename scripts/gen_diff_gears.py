@@ -2,7 +2,9 @@
 (run: python -I scripts/gen_diff_gears.py)
 
 Straight bevel gears for the 1:14 rear axles (both axles use the same set):
-  Ring    RING_T   x DIFF_M,  meshes the Pinion  (shaft angle 90 deg)
+  Ring    RING_T   x DIFF_M,  meshes the Pinion (shaft angle 90 deg). Printed as part of diff
+          carrier half A (scripts/gen_diff_carrier.py imports gear() from here); it is only in the
+          mesh check, not on this print plate.
   Pinion  PINION_T x DIFF_M,  on the power divider's lower shaft
   Side    SIDE_T   x SPIDER_M, one per axle shaft (2 per diff)
   Spider  SPIDER_T x SPIDER_M, on a 3 mm steel cross pin (2 per diff)
@@ -27,7 +29,7 @@ import scparams
 
 P = {k: p["value"] for k, p in scparams.load().items()}
 NAMES = ["DIFF_M", "RING_T", "PINION_T", "DIFF_FACE_W", "SPIDER_M", "SIDE_T", "SPIDER_T",
-         "SPIDER_FACE_W", "BEVEL_PA_DEG", "BEVEL_CLR", "PINION_BORE", "SIDE_BORE", "SPIDER_BORE"]
+         "SPIDER_FACE_W", "BEVEL_PA_DEG", "BEVEL_CLR", "PINION_BORE", "SIDE_BORE", "SPIDER_BORE", "DIFF_AXLE_HOLE"]
 PA = math.radians(P["BEVEL_PA_DEG"])
 
 
@@ -78,9 +80,15 @@ def area(pts):
     return abs(sum(pts[i][0] * pts[i - 1][1] - pts[i - 1][0] * pts[i][1] for i in range(len(pts)))) / 2
 
 
-def gear(name, z, m, delta, face, bore, x_off):
-    """Steps that build one bevel gear (back face at z=0, apex up) and its expected volume."""
+def gear(name, z, m, delta, face, bore, x_off, phase_deg=0.0):
+    """Steps that build one bevel gear (back face at z=0, apex up) and its expected volume.
+    bore is a parameter name; phase_deg turns the teeth about the gear axis (tooth 0 sits at
+    phase_deg from +X)."""
     pts, R = outline(z, m, delta, P["BEVEL_CLR"])
+    if phase_deg:
+        a = math.radians(phase_deg)
+        ca, sa = math.cos(a), math.sin(a)
+        pts = [[round(x * ca - y * sa, 5), round(x * sa + y * ca, 5)] for x, y in pts]
     h = R / math.tan(delta)              # apex height
     zf = face * math.cos(delta)          # face width, axial
     r_od = R + m * math.cos(delta)       # turned outside diameter (true tip radius at the heel)
@@ -153,44 +161,67 @@ def area_signed(pts):
 
 d_pin = math.atan2(P["PINION_T"], P["RING_T"])
 d_spi = math.atan2(P["SPIDER_T"], P["SIDE_T"])
-SPECS = [("Ring", P["RING_T"], P["DIFF_M"], math.pi / 2 - d_pin, P["DIFF_FACE_W"], "PINION_BORE"),
-         ("Pinion", P["PINION_T"], P["DIFF_M"], d_pin, P["DIFF_FACE_W"], "PINION_BORE"),
-         ("Side", P["SIDE_T"], P["SPIDER_M"], math.pi / 2 - d_spi, P["SPIDER_FACE_W"], "SIDE_BORE"),
-         ("Spider", P["SPIDER_T"], P["SPIDER_M"], d_spi, P["SPIDER_FACE_W"], "SPIDER_BORE")]
-# ring bore placeholder: the ring bolts to the carrier; use a large center hole later. For now the
-# ring gets the pinion bore size (replaced in the housing step).
+# name, teeth, module, pitch-cone angle, face width, bore param
+RING = ("Ring", P["RING_T"], P["DIFF_M"], math.pi / 2 - d_pin, P["DIFF_FACE_W"], "DIFF_AXLE_HOLE")
+PINION = ("Pinion", P["PINION_T"], P["DIFF_M"], d_pin, P["DIFF_FACE_W"], "PINION_BORE")
+SIDE = ("Side", P["SIDE_T"], P["SPIDER_M"], math.pi / 2 - d_spi, P["SPIDER_FACE_W"], "SIDE_BORE")
+SPIDER = ("Spider", P["SPIDER_T"], P["SPIDER_M"], d_spi, P["SPIDER_FACE_W"], "SPIDER_BORE")
 
-info = {}
-layout = scparams.steps(NAMES)
-x, total = 0.0, 0.0
-for name, z, m, dl, face, bore in SPECS:
-    R = m * z / 2
-    x += R + 4
-    c, v, inf = gear(name, z, m, dl, face, bore, x)
-    layout += c
-    total += v
-    info[name] = (v, inf, x)
-    x += R + 4
-scparams.write("diff_gears", layout)
 
-# mesh check: each pair with apexes at the origin. Ring axis Y, pinion axis X; side axis Y, spider axis X.
-mesh = scparams.steps(NAMES)
-for name, z, m, dl, face, bore in SPECS:
-    c, v, inf = gear(name, z, m, dl, face, bore, 0.0)
-    mesh += c
-    h = inf["h"]
-    if name in ("Pinion", "Spider"):
-        mat = [0, 0, 1, -h, 1, 0, 0, 0, 0, 1, 0, 0]          # gear Z -> world X, apex at origin
-    else:
-        mat = [0, 1, 0, 0, 0, 0, 1, -h, 1, 0, 0, 0]          # gear Z -> world Y
-    mesh.append({"command": "solid.move", "params": {"bodies": [name], "matrix": mat, "name": f"Place{name}"}})
-# put the side/spider pair 60 mm below the ring/pinion pair so the two pairs don't touch
-mesh.append({"command": "solid.move", "params": {"bodies": ["Side", "Spider"], "translate": [0, 0, -60],
-                                                 "name": "LowerPair"}})
-scparams.write("diff_mesh", mesh)
+def mesh_phase(z, wheel):
+    """Tooth phase for the mesh placement below (wheel: axis world Y, back face at -Y; mate:
+    axis world X, back face at -X). Their contact lies toward -X (wheel) / -Y (mate), i.e. at
+    gear-frame angle -90 deg on the wheel and 180 deg on the mate: the wheel needs a tooth SPACE
+    there, the mate a TOOTH."""
+    p = 360.0 / z
+    return ((-90.0 + p / 2) % p) if wheel else (180.0 % p)
 
-for n, (v, inf, xo) in info.items():
-    print(f"{n:7s} R {inf['R']:.3f} OD r {inf['od']:.3f} outline tip r {inf['tip']:.3f} cone {inf['delta']:.2f} deg apex h {inf['h']:.3f} "
-          f"face z {inf['zf']:.3f} pts {inf['pts']} vol {v:.3f}")
-print(f"expect diff_gears: 4 bodies, volume {total:.3f}")
-print(f"expect diff_mesh: 4 bodies, volume {total:.3f}")
+
+# mesh placement matrices: gear Z -> world Y (wheel) or world X (mate), apex at the origin
+def wheel_mat(h, dy=0.0):
+    return [0, 1, 0, 0, 0, 0, 1, -h + dy, 1, 0, 0, 0]
+
+
+def mate_mat(h, dy=0.0):
+    return [0, 0, 1, -h, 1, 0, 0, dy, 0, 1, 0, 0]
+
+
+def main():
+    plate = [PINION, SIDE, SPIDER]
+    layout = scparams.steps(NAMES)
+    x, total = 0.0, 0.0
+    info = {}
+    for name, z, m, dl, face, bore in plate:
+        R = m * z / 2
+        x += R + 4
+        c, v, inf = gear(name, z, m, dl, face, bore, x)
+        layout += c
+        total += v
+        info[name] = (v, inf)
+        x += R + 4
+    scparams.write("diff_gears", layout)
+
+    # mesh check: each pair with apexes at the origin; side/spider pair 60 mm lower
+    mesh = scparams.steps(NAMES)
+    mtotal = 0.0
+    for spec, wheel in ((RING, True), (PINION, False), (SIDE, True), (SPIDER, False)):
+        name, z, m, dl, face, bore = spec
+        c, v, inf = gear(name, z, m, dl, face, bore, 0.0, mesh_phase(z, wheel))
+        mesh += c
+        mtotal += v
+        info.setdefault(name, (v, inf))
+        mat = wheel_mat(inf["h"]) if wheel else mate_mat(inf["h"])
+        mesh.append({"command": "solid.move", "params": {"bodies": [name], "matrix": mat, "name": f"Place{name}"}})
+    mesh.append({"command": "solid.move", "params": {"bodies": ["Side", "Spider"], "translate": [0, 0, -60],
+                                                     "name": "LowerPair"}})
+    scparams.write("diff_mesh", mesh)
+
+    for n, (v, inf) in info.items():
+        print(f"{n:7s} R {inf['R']:.3f} OD r {inf['od']:.3f} outline tip r {inf['tip']:.3f} cone {inf['delta']:.2f} deg "
+              f"apex h {inf['h']:.3f} face z {inf['zf']:.3f} pts {inf['pts']} vol {v:.3f}")
+    print(f"expect diff_gears: 3 bodies, volume {total:.3f}")
+    print(f"expect diff_mesh: 4 bodies, volume {mtotal:.3f}")
+
+
+if __name__ == "__main__":
+    main()

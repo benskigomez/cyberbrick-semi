@@ -21,6 +21,7 @@ contents list before ordering extras.
 | JGB37-520 12 V / 200 rpm gear motor (drives both rear axles; approved exception) | 1 | 2 | 0 | **2** | AliExpress (as GORAL 815) |
 | 3S 18650 11.1 V pack, XH2.54 lead (approved exception; size VERIFY) | 1 | 2 | 0 | **2** | common |
 | 3S charger | shared | 1 | 0 | **1** | common |
+| Optional (Phase 7): 12 V worm gear motor JSX40-370 type, slow version (≈ 10–30 rpm), for powered trailer landing gear | 0 (1 per trailer) | | 0 | later | Amazon (Greartisan), non-Bambu: needs Jody's approval as an exception |
 | 9g 180° servo, steering | 1 | 2 | 1 | **1** | CyberBrick |
 | 9g 180° servo, fifth-wheel release (stretch) | 1 | 2 | 0 | 2 if stretch | CyberBrick |
 | WS2812 LED | 6 (2 head, 2 marker, 2 tail) | 12 | 6 | **6** | CyberBrick |
@@ -34,9 +35,9 @@ contents list before ordering extras.
 |---|---|---|---|---|---|
 | Printed TPU tires Ø75 × 20 (2 front + 8 rear duals) | 10 | 20 | 0 | print | TPU filament |
 | Printed rims | 10 | 20 | 0 | print | PETG |
-| 6700ZZ bearings 10×15×4 (count once the drivetrain is designed; Goral uses ~20) | ~20 | ~40 | 0 | VERIFY | Bambu b-ea032 |
-| 3 mm steel rod, spider cross pin (~20 long, VERIFY with the carrier) | 2 | 4 | 0 | **1 rod** | common |
-| Printed bevel gears: ring + pinion + 2 side + 2 spider per axle (`export/print/diff_gears.3mf` holds one of each) | 2 axles | 4 axles | 0 | print | PETG |
+| 6700ZZ bearings 10×15×4 (2 per diff carrier so far; full count once the housings are designed; Goral uses ~20) | ~20 | ~40 | 0 | VERIFY | Bambu b-ea032 |
+| 3 mm steel rod, spider cross pin, cut to 27.5 mm (one per diff) | 2 | 4 | 0 | **1 rod** | common |
+| Printed diff per axle: carrier A (with ring gear) + carrier B (`diff_carrier.3mf`), pinion + 2 side + 2 spider (`diff_gears.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
 | M2.5 BHCS 8–12 (rails, housings) | VERIFY | | 0 | after Phase 1 | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |

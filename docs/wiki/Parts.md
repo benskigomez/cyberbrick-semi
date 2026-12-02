@@ -7,9 +7,9 @@ Print details are on [Printing](Printing.md).
 |---|---|---|---|---|---|
 | Fit coupon | 0 | `scripts/gen_fit_coupon.py` | built from `cad/solidcraft/fit_coupon.json` | `export/print/fit_coupon.3mf` | Ready, print first |
 | Layout (axles, rails, envelopes, placeholders) | 1 | `scripts/gen_layout.py` | `cad/solidcraft/SEMI_LAYOUT.sc` | not printed | Reference for every part |
-| Diff bevel gears (ring, pinion, side, spider) | 1 | `scripts/gen_diff_gears.py` | `cad/solidcraft/parts/diff_gears.sc` | `export/print/diff_gears.3mf` | Designed, mesh-checked; bores VERIFY |
-| Diff carrier | 1 | — | — | — | Next |
-| Axle + power-divider housings | 1 | — | — | — | Planned |
+| Diff bevel gears (pinion, side, spider) | 1 | `scripts/gen_diff_gears.py` | `cad/solidcraft/parts/diff_gears.sc` | `export/print/diff_gears.3mf` | Designed, mesh-checked; bores VERIFY |
+| Diff carrier A (with ring gear) + B | 1 | `scripts/gen_diff_carrier.py` | `cad/solidcraft/parts/diff_carrier.sc`; assembly check `cad/solidcraft/diff_assembly.sc` | `export/print/diff_carrier.3mf` | Designed, interference- and motion-checked; axle hole VERIFY |
+| Axle + power-divider housings | 1 | — | — | — | **Next** |
 | Frame rails + crossmembers | 1 | — | — | — | Planned (1:30 version in git tag `scale-1to30`) |
 | TPU tires + rims | 1 | — | — | — | Planned |
 | Battery box | 1 | — | — | — | Planned |

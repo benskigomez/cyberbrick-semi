@@ -3,8 +3,8 @@
 The practical reference for building the truck: what to print and how, what to buy, how it
 goes together, and what still needs measuring. It is updated in the same commit as every part change.
 
-**Status (2026-12-02):** 1:14 scale. Driveline layout done; diff bevel gears designed and
-mesh-checked. Next: diff carrier and axle / power-divider housings.
+**Status (2026-12-02):** 1:14 scale. Driveline layout done; diff (bevel gears + two-piece
+carrier with the ring gear built in) designed and motion-checked. Next: axle and power-divider housings.
 
 ## Pages
 
