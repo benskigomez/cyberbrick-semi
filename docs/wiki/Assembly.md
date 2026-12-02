@@ -172,3 +172,20 @@ handle the diff as a unit until it is in the housing.
 5. Set a bracket on each rail top over the drive tandem (pedestal up, side leg on the outer face). Drive 2 × M2.5 × 6 per bracket through the leg into the rail pilots.
 6. Lower the plate between the pedestals and put an M3 × 12 through each pedestal into the plate lug. Tighten until snug, then back off just enough that the plate rocks freely.
 7. **Check:** the plate rocks to the pads both ways. With the puck, back the truck under it: the pin pushes the bar aside and it locks. Pull the handle to release.
+
+## Electronics tray and receiver
+
+**Parts:**
+- Electronics tray
+- Receiver shield with the core board plugged in
+- 4 × M2.5 × 10 BHCS (tray to frame)
+- 4 × M2.5 × 6 BHCS (receiver to posts)
+- 2–3 small zip ties (≤ 3 mm wide)
+
+**Steps:**
+1. Plug every cable into the receiver first, while it is in your hand: motor (Motor A), steering servo (Servo 1), LED hubs (LED 1 front, LED 2 rear), battery XH cable.
+2. Screw the receiver onto the 4 posts with the core board **down**, hanging between the posts, and the connectors up. 4 × M2.5 × 6.
+3. Feed the cables down through the tray: motor, servo and front lights through the front slot; tail lights through the rear slot (then down through the splice-2 crossmember's arch); battery cable through the small left slot.
+4. Lay the tray on the rail tops behind the cab and drive 4 × M2.5 × 10 down into the splice-2 crossmember flanges and the motor-plate tabs.
+5. Zip-tie the front and rear bundles flat through the tie slot pairs, leaving each plug enough slack to unplug.
+6. **Check:** every plug can be pulled out from above with the sleeper off, and nothing touches the propshaft below.

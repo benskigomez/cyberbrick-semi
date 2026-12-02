@@ -26,6 +26,7 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Steering parts](#steering-parts) | `steering_parts.3mf` | PETG | Ready; servo tab screw size VERIFY |
 | [Battery box](#battery-box) | `battery_box.3mf` | PETG (+ red handle) | Hold until the 3S pack is measured |
 | [Fifth wheel](#fifth-wheel) | `fifth_wheel.3mf` | PETG | Ready; check the kit spring's solid length first |
+| [Electronics tray](#electronics-tray) | `electronics_tray.3mf` | PETG | Ready |
 
 ## Printer and general settings
 
@@ -168,6 +169,7 @@ Measure the bought D-shaft's across-flat size first (`SHAFT_FLAT`, now 4.5) and 
 - Two hubs and a TPU spider push together by hand with no play you can feel (`COUPLER_CLR`).
 - The motor plate's 6 holes line up with the gearbox face holes (`MOTOR_HOLE_PCD`, VERIFY), and the shaft passes through the Ø13 center hole.
 - Each hanger's pad sits flat on the housing's tube flange, with both flange screws through it.
+- The motor plate's tabs have a vertical pilot in their tops (electronics tray screws, 7 deep).
 
 ### Coupler spiders (TPU)
 
@@ -222,6 +224,7 @@ generator puts them in automatically; a later part that needs rail holes regener
 | Supports | None. The arch (Ø20) top bridges |
 
 **Check after printing:** M2.5 × 10 BHCS thread into the flange pilots (`SCREW_PILOT`) without splitting the flange.
+Splice 2 also has 2 vertical pilots in its flange tops for the electronics tray screws.
 
 ### Wheel rims
 
@@ -349,5 +352,23 @@ won't go on, lower it. Then print the plates.
 - An M3 × 12 turns freely in the bracket pedestal hole (`KP_HOLE` 3.2) and threads firmly into the plate lug (`M3_PILOT` 2.5).
 - The kit spring (0.5 × 5 × 20) slides over the square rod, and squeezed to 8 mm it is not yet solid (`FW_SPRING_L`, VERIFY).
 - The puck's pin drops into the kingpin hole and slides out through the throat with the bar held open.
+
+### Electronics tray
+
+| | |
+|---|---|
+| File | `export/print/electronics_tray.3mf` (generator `scripts/gen_electronics_bay.py`) |
+| Plate holds | The tray: flat plate with 4 receiver posts, wire slots and zip-tie slots |
+| Quantity per truck | 1 |
+| Material | PETG |
+| Layer height | 0.2 mm |
+| Walls / infill | **4 walls**, 30 % gyroid (the posts come out solid) |
+| Orientation | As exported: flat, posts up |
+| Supports | None |
+
+**Check after printing:**
+- The receiver's 4 corner holes sit on the posts, with the core board hanging between the posts without touching them.
+- An M2.5 × 6 threads into each post (`SCREW_PILOT`) without splitting it.
+- The tray lies flat across both rail tops, and its 4 clearance holes line up with the pilots in the splice-2 crossmember flanges and the motor-plate tabs.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

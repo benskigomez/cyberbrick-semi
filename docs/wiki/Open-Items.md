@@ -17,6 +17,8 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 | 3S pack: which end the lead leaves, lead length (`BATT_LEAD_SPACE`) | rear end, 10 mm space | battery box |
 | Power switch knob travel (`SW_TRAVEL`) and which end is ON | 2 (from the STEP) | disconnect handle slot |
 | Kit spring 0.5 × 5 × 20: solid length (must be under 8 for `FW_SPRING_L` 15 / `FW_TRAVEL` 7) | unknown | fifth wheel lock bar |
+| Steering servo lead: servo (front crossmember) to receiver, ≈ 250 mm run | kit lead + one 200 mm servo extension | wiring |
+| LED hub cables (SH1.0 3-pin): receiver to the front hub ≈ 300 mm, to the rear hub ≈ 200 mm | the kit's 100 mm cables are too short; extension or longer cable needed | lights (body phase) |
 | XH2.54 cable length, switch to receiver | ≈ 120 needed; the kit cable is 100 | wiring (a longer XH2.54 cable or an extension) |
 | WS2812 lead exit and slot size (`LED_LEAD_SLOT_W/H`) | 4 × 2.5 | light housings |
 | Heat-set insert hole (`INSERT_HOLE`), only if inserts are used | 3.6 | lids |

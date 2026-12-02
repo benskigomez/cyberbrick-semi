@@ -160,6 +160,8 @@ PL_Z0, PL_Z1 = Z_MC - P["MOTOR_HOLE_PCD"] / 2 - 4.5, Z_RAIL1 - 2
 TAB_T, TAB_L = 6.0, 16.0
 TAB_Z0, TAB_Z1 = Z_RAIL0 + 2, Z_RAIL1 - 2
 TAB_HOLES = [(PL_X0 + TAB_L - 6, P["RAIL_HOLE_Z"] - 5), (PL_X0 + TAB_L - 6, P["RAIL_HOLE_Z"] + 5)]
+TOP_PILOT_DEPTH = 7.0                              # electronics tray screws (M2.5 x 10) down into the tab tops
+TRAY_PILOTS = [(PL_X0 + 5, s * (PL_Y - TAB_T / 2)) for s in (1, -1)]
 
 
 def motor_plate():
@@ -179,6 +181,9 @@ def motor_plate():
         for s, y0 in (("L", PL_Y - TAB_T - 1), ("R", -PL_Y - 1)):
             c.append(cyl(f"{n}Rail{s}{i}", [hx, y0, hz], Y, P["SCREW_PILOT"], TAB_T + 2, op="cut", target=n))
             v -= math.pi * (P["SCREW_PILOT"] / 2) ** 2 * TAB_T
+    for i, (x, y) in enumerate(TRAY_PILOTS):
+        c.append(cyl(f"{n}Top{i}", [x, y, TAB_Z1 - TOP_PILOT_DEPTH], Z, P["SCREW_PILOT"], TOP_PILOT_DEPTH + 1, op="cut", target=n))
+        v -= math.pi * (P["SCREW_PILOT"] / 2) ** 2 * TOP_PILOT_DEPTH
     return c, v
 
 

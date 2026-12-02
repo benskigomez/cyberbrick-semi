@@ -247,6 +247,17 @@
     "FW_ROD": {"value": 2.6, "status": "SET", "note": "square release rod (spring ID 4: diagonal 3.68)"},
     "FW_WALL": {"value": 2, "status": "SET", "note": "lock bar channel front / end walls"},
     "FW_PULL_WALL": {"value": 3, "status": "SET", "note": "channel rear wall: takes the trailer pull"},
-    "FW_KEEPER_T": {"value": 1.0, "status": "SET", "note": "keeper strip under the spring (2.3 under the bar)"}
+    "FW_KEEPER_T": {"value": 1.0, "status": "SET", "note": "keeper strip under the spring (2.3 under the bar)"},
+    "EB_T": {"value": 2.5, "status": "SET", "note": "electronics tray thickness (sits on the rail tops)"},
+    "EB_X0": {"value": -278, "status": "SET", "note": "electronics tray rear edge (sleeper is -290..-159)"},
+    "EB_X1": {"value": -172, "status": "SET", "note": "electronics tray front edge (ahead of the motor-mount tabs, for the front wire slot)"},
+    "RX_L": {"value": 29.0, "status": "OFFICIAL", "note": "receiver shield board, along X on the tray"},
+    "RX_W": {"value": 30.0, "status": "OFFICIAL", "note": "receiver shield board, along Y"},
+    "RX_H": {"value": 22.6, "status": "OFFICIAL", "note": "receiver + core stack height"},
+    "RX_HOLE_L": {"value": 23.0, "status": "OFFICIAL", "note": "hole spacing along the 29 side (checked in the receiver STEP 2026-12-02)"},
+    "RX_HOLE_W": {"value": 24.0, "status": "OFFICIAL", "note": "hole spacing along the 30 side"},
+    "RX_X": {"value": -215, "status": "SET", "note": "receiver center on the tray"},
+    "RX_STANDOFF": {"value": 12, "status": "SET", "note": "posts under the shield holes, core board hanging between them (core reaches 10.65 below the board; the official Truck uses the same 4 posts)"},
+    "EB_WIRE_SLOT_W": {"value": 28, "status": "SET", "note": "front / rear wire slot width across the frame"}
   }
 }

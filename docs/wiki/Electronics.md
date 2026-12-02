@@ -31,7 +31,12 @@
 
 ## Where things go (hidden, per the scale-look rule)
 
-- Receiver + core board: in the sleeper.
+- Receiver + core board: on the electronics tray in the sleeper (x −278 … −172, on the rail tops between the
+  splice-2 crossmember and the motor plate). Mounted like the official Truck: core board down between 4 posts,
+  connectors up, centred at x −215. Lift the sleeper off to reach every plug.
+- Tray wire slots: **front** (x −186 … −176: motor leads, steering servo and front lights come up between the
+  rails ahead of the motor plate), **rear** (x −256 … −246: tail lights, down through the splice-2 arch),
+  **left** (battery cable from the switch). Zip-tie slot pairs hold the front and rear bundles.
 - Battery: side battery box outside the left rail under the sleeper/cab joint (x −248 … −141), standing on edge.
   The cover is magnet-held: pull it off to swap the pack.
 - Power switch: the CyberBrick power switch board is screwed inside the box's rear end. A printed red

@@ -1404,6 +1404,50 @@
    }
   },
   {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -260,
+     27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMSplice2Top0",
+    "targets": [
+     "CMSplice2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -260,
+     -27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMSplice2Top1",
+    "targets": [
+     "CMSplice2"
+    ]
+   }
+  },
+  {
    "command": "solid.move",
    "params": {
     "bodies": [

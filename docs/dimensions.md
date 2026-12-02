@@ -25,7 +25,8 @@ Last updated: 2026-12-01 (extracted from official Bambu files Jody supplied)
 |---|---|
 | Board footprint | **29.0 × 30.0** |
 | Stack height (shield + core + connectors) | 22.6 |
-| Mounting holes | **4 × Ø2.7 (M2.5 clearance), rectangular pattern 23.0 × 24.0** (±11.5, ±12.0 from board center) |
+| Mounting holes | **4 × Ø2.7 (M2.5 clearance), rectangular pattern 23.0 × 24.0** (±11.5, ±12.0 from board center); the 23.0 spacing runs along the 29.0 side (receiver STEP, 2026-12-02) |
+| Stack layout (STEP + official Truck) | Connectors on one face, up to 10.8 tall: XH power in the middle, SH motor/LED ports at the two 29-side edges. Core board on the other face, reaching 10.65 below the shield board, between the corner holes. The official Truck mounts it core down on 4 posts at the corner holes |
 | Power in | XH2.54 2-pin, DC 7.4–12.6 V |
 | Current | standby 60 mA, typical 200–300 mA, **max 3 A total** |
 | Motor ports (2) | SH1.0 2P, output = battery voltage, **max 1 A each** |

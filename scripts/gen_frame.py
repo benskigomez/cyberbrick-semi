@@ -138,7 +138,8 @@ def all_rails():
 
 
 # ---- crossmembers ----
-def crossmember(nm, xw0, xw1, xf0, xf1, holes):
+CM_TRAY_PILOTS = [(S2, s * (PLY - FT / 2)) for s in (1, -1)]   # electronics tray screws, flange tops of CMSplice2
+def crossmember(nm, xw0, xw1, xf0, xf1, holes, top=()):
     c = [box(f"{nm}Web", xw0, xw1, -PLY, PLY, CMZ0, CMZ1, op="new", body=nm),
          box(f"{nm}FlL", xf0, xf1, PLY - FT, PLY, CMZ0, CMZ1, target=nm),
          box(f"{nm}FlR", xf0, xf1, -PLY, -PLY + FT, CMZ0, CMZ1, target=nm)]
@@ -154,6 +155,10 @@ def crossmember(nm, xw0, xw1, xf0, xf1, holes):
         for s, yb in (("L", PLY - FT - 1), ("R", -PLY - 1)):
             c.append(cyl(f"{nm}P{s}{i}", [x, yb, z], Y, P["SCREW_PILOT"], FT + 2, op="cut", target=nm))
             v -= math.pi * rp * rp * FT
+    for i, (x, y) in enumerate(top):                # vertical pilots in the flange tops (electronics tray)
+        c.append(cyl(f"{nm}Top{i}", [x, y, CMZ1 - D.TOP_PILOT_DEPTH], Z, P["SCREW_PILOT"], D.TOP_PILOT_DEPTH + 1,
+                     op="cut", target=nm))
+        v -= math.pi * rp * rp * D.TOP_PILOT_DEPTH
     return c, v, (xf0 + xf1) / 2
 
 
@@ -162,7 +167,7 @@ def all_crossmembers():
     spl = lambda s: [(s + dx, ZM + dz) for dx in (-SPL_DX, SPL_DX) for dz in (-SPL_DZ, SPL_DZ)]
     return [("CMFront",) + crossmember("CMFront", X_FRONT - t, X_FRONT, X_FRONT - EL, X_FRONT, [(x, ZH) for x in END_X["CMFront"]]),
             ("CMSplice1",) + crossmember("CMSplice1", S1 - t / 2, S1 + t / 2, S1 - L2, S1 + L2, spl(S1)),
-            ("CMSplice2",) + crossmember("CMSplice2", S2 - t / 2, S2 + t / 2, S2 - L2, S2 + L2, spl(S2)),
+            ("CMSplice2",) + crossmember("CMSplice2", S2 - t / 2, S2 + t / 2, S2 - L2, S2 + L2, spl(S2), CM_TRAY_PILOTS),
             ("CMRear",) + crossmember("CMRear", X_REAR, X_REAR + t, X_REAR, X_REAR + EL, [(x, ZH) for x in END_X["CMRear"]])]
 
 
