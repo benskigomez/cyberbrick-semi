@@ -16,10 +16,10 @@ contents list before ordering extras.
 | Dual-axis joystick | 2 (throttle, steering) | 4 | VERIFY | VERIFY | CyberBrick |
 | 3-position rocker (lights) | 1 | 2 | VERIFY | VERIFY | CyberBrick |
 | Momentary button (fifth wheel, stretch) | 1 | 2 | VERIFY | VERIFY | CyberBrick |
-| 030 motor + 1:48 gearbox (axle 1 only; axle 2 is a free-rolling tag axle) | 1 | 2 | 4 | 0 (2 spare) | CyberBrick |
-| LA026 plastic differential gear kit (1 pack = 1 diff) | 1 (drive axle) | 2 | VERIFY | **up to 2** | CyberBrick |
-| Official Truck printed diff parts (diff housing + ring gear, from MakerWorld 1396031; download and print, not in this repo) | 1 set | 2 sets | 0 | print | Bambu design, printed |
-| Official Truck rear half-shafts 01-0009 + 01-B0002 (both rear axles; the tag axle's spin free in its bearings; duals use our shortened copies) | 2 pairs | 4 pairs | 0 | print | Bambu design, printed |
+| 030 motor + 1:48 gearbox (drives axle 1; axle 2 through the idler) | 1 | 2 | 4 | 0 (2 spare) | CyberBrick |
+| LA026 plastic differential gear kit (1 pack = 1 diff) | 2 | 4 | VERIFY | **up to 2** | CyberBrick |
+| Official Truck printed diff parts (diff housing + ring gear, from MakerWorld 1396031; download and print, not in this repo) | 2 sets | 4 sets | 0 | print | Bambu design, printed |
+| Official Truck rear half-shafts 01-0009 + 01-B0002 (both rear axles; duals use our shortened copies) | 2 pairs | 4 pairs | 0 | print | Bambu design, printed |
 | Official Truck rear rims (singles; duals: inner rim, outer rim TBD) | 4 | 8 | 0 | print | Bambu design, printed |
 | 9g 180° servo, steering | 1 | 2 | 1 | **1** | CyberBrick |
 | 9g 180° servo, fifth-wheel release (stretch) | 1 | 2 | 0 | 2 if stretch | CyberBrick |
@@ -38,10 +38,11 @@ contents list before ordering extras.
 | Ø33.7 tires, dual rears (alternative) | 10 | 20 | 4 | 16 | CyberBrick |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5×8 BHCS (rail bolts: 18 per rail: housings, 3 crossmembers ×4, battery cradle ×4) | 36 | 72 | 0 | **72** | common |
-| M2.5×12 BHCS (Lower → Cage: 6 drive housing + 4 tag housing) | 10 | 20 | 0 | **20** | common |
+| M2.5×12 BHCS (Lower → Cage: 6 drive housing + 4 axle-2 housing) | 10 | 20 | 0 | **20** | common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
 | 4×2 mm magnets | 12–16 | 24–32 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
 | Springs 0.5×5×20, 0.6×8×20 | fifth-wheel latch | | VERIFY | VERIFY | Kit |
+| Ø3 mm steel rod, ~12.5 mm (idler pin) | 1 | 2 | 0 | **1 short length** | common |
 | Optional: 3 mm steel rod, 683ZZ bearings, M2.5 heat-set inserts | | | 0 | optional | common |
 
 ## Trailers (later phase)

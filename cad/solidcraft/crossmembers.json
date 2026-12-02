@@ -101,8 +101,80 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "CM_FIFTH_DX",
-    "expression": "-3 mm"
+    "name": "TIRE_OD",
+    "expression": "33.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_T",
+    "expression": "20",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_CD_EXTRA",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_W",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_Y0",
+    "expression": "-1.9 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_SIDE_CLR",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_CHEEK_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_CHEEK_BELOW",
+    "expression": "4 mm"
    }
   },
   {
@@ -207,7 +279,35 @@
    "command": "parameters.add",
    "params": {
     "name": "X_CM5",
-    "expression": "-(WHEELBASE - FIFTH_WHEEL_OFFSET) + CM_FIFTH_DX"
+    "expression": "-WHEELBASE"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDL_A",
+    "expression": "GEAR_M*(RING_T + IDLER_T)/2 + GEAR_CD_EXTRA"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_IDL",
+    "expression": "TIRE_OD/2 + sqrt(IDL_A^2 - (TANDEM_SPACING/2)^2)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_CK0",
+    "expression": "IDLER_Y0 - IDLER_SIDE_CLR"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_CK1",
+    "expression": "IDLER_Y0 + IDLER_W + IDLER_SIDE_CLR"
    }
   },
   {
@@ -452,6 +552,42 @@
    }
   },
   {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     "X_CM5 - CM_L/2",
+     "Y_CK1",
+     "Z_IDL - IDLER_CHEEK_BELOW"
+    ],
+    "length": "(X_CM5 + CM_L/2) - (X_CM5 - CM_L/2)",
+    "width": "(Y_CK1 + IDLER_CHEEK_T) - (Y_CK1)",
+    "height": "(Z_RB) - (Z_IDL - IDLER_CHEEK_BELOW)",
+    "operation": "join",
+    "name": "CheekL",
+    "targets": [
+     "CM_Fifth"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     "X_CM5 - CM_L/2",
+     "Y_CK0 - IDLER_CHEEK_T",
+     "Z_IDL - IDLER_CHEEK_BELOW"
+    ],
+    "length": "(X_CM5 + CM_L/2) - (X_CM5 - CM_L/2)",
+    "width": "(Y_CK0) - (Y_CK0 - IDLER_CHEEK_T)",
+    "height": "(Z_RB) - (Z_IDL - IDLER_CHEEK_BELOW)",
+    "operation": "join",
+    "name": "CheekR",
+    "targets": [
+     "CM_Fifth"
+    ]
+   }
+  },
+  {
    "command": "solid.cylinder",
    "params": {
     "diameter": "SCREW_PILOT",
@@ -534,6 +670,28 @@
     ],
     "operation": "cut",
     "name": "CM_Fifth_RailRb",
+    "targets": [
+     "CM_Fifth"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "IDLER_PIN_HOLE",
+    "height": "Y_CK1 - Y_CK0 + 2*IDLER_CHEEK_T",
+    "base": [
+     "X_CM5",
+     "Y_CK0 - IDLER_CHEEK_T",
+     "Z_IDL"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "IdlerPinHole",
     "targets": [
      "CM_Fifth"
     ]

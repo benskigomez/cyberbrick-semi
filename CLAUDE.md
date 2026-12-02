@@ -59,7 +59,7 @@ axles), with a working fifth wheel, plus a detachable box trailer as a later pha
 **Functional targets (v1 tractor):**
 - Proportional throttle forward/reverse
 - Proportional servo steering with Ackermann geometry
-- Rear drive on rear axle 1; rear axle 2 is a free-rolling tag axle with a dummy diff (decided 2026-12-02)
+- One motor drives rear axle 1; a 20T idler between the two diff ring gears drives rear axle 2 (decided 2026-12-02)
 - Working headlights, marker lights, tail/brake lights (WS2812)
 - Body (hood + cab + sleeper) removable without tools (magnets), for battery access
 - Fifth wheel that can couple a trailer kingpin; servo-actuated release is a stretch goal
@@ -176,7 +176,7 @@ Tractor receiver (v1):
 | Port | Device | Notes |
 |---|---|---|
 | Motor A | 030 motor + 1:48 gearbox, rear axle 1 | The only drive motor |
-| Motor B | spare | Axle 2 free-rolls (2026-12-02); free for e.g. powered landing gear or a winch later |
+| Motor B | spare | Axle 2 is driven by the idler (2026-12-02); free for e.g. powered landing gear or a winch later |
 | Servo 1 | 180° servo, steering | Center trim + endpoint limits in software |
 | Servo 2 | 180° servo, fifth wheel release (stretch) | Extra servo needed beyond the kit's one 180° |
 | Servo 3 | spare | |
@@ -383,7 +383,7 @@ generating script so any part can be rebuilt from scratch.
 - Lock `FIT_*`, `SCREW_PILOT`, `MAGNET_D` in params. Commit.
 
 ### Phase 1: Chassis + rear tandem
-- Ladder frame rails + crossmembers; axle-1 drive housing, axle-2 tag housing; rear hubs for the tires.
+- Ladder frame rails + crossmembers; axle-1 drive housing, axle-2 housing, tandem idler; rear hubs for the tires.
 - Bench test: battery → switch → receiver → motors, drive the wheels from the remote.
 
 ### Phase 2: Front axle + steering

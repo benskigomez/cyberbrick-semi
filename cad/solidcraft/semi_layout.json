@@ -340,8 +340,45 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "TAG_PUMPKIN_W",
-    "expression": "20 mm"
+    "name": "GEAR_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_T",
+    "expression": "20",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_CD_EXTRA",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_W",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_Y0",
+    "expression": "-1.9 mm"
    }
   },
   {
@@ -802,7 +839,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "DRV_DIFF_D",
-    "height": "TAG_PUMPKIN_W",
+    "height": "DRV_DIFF_W",
     "axis": [
      0,
      1,
@@ -810,12 +847,32 @@
     ],
     "base": [
      "X_R2",
-     "-TAG_PUMPKIN_W/2",
+     "-(DRV_DIFF_W/2 + DRV_SHIFT)",
      "AXLE_Z"
     ],
     "operation": "new",
-    "name": "Pumpkin_R2",
-    "body_name": "Pumpkin_R2"
+    "name": "Diff_R2",
+    "body_name": "Diff_R2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "GEAR_M*(IDLER_T + 2)",
+    "height": "IDLER_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "-WHEELBASE",
+     "IDLER_Y0",
+     "AXLE_Z + sqrt((GEAR_M*(RING_T + IDLER_T)/2 + GEAR_CD_EXTRA)^2 - (TANDEM_SPACING/2)^2)"
+    ],
+    "operation": "new",
+    "name": "Idler",
+    "body_name": "Idler"
    }
   }
  ]

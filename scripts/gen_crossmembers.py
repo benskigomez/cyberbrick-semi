@@ -6,13 +6,15 @@ into CM_PAD_T-deep pilots), at +/- CM_BOLT_DX from its center, so it can't pivot
 
   CM_Front - I-section (end pads + web + top/bottom flanges, like a real channel crossmember),
              flush with the rail front ends.
-  CM_Fifth - solid block under the fifth wheel, between the axle-1 drive housing and the axle-2
-             tag housing; 4 vertical pilots on top for the fifth-wheel mount (provisional, Phase 5).
+  CM_Fifth - solid block centered on the tandem, under the fifth wheel, with two cheeks hanging
+             down that carry the tandem idler's 3 mm steel pin (gen_idler.py); 4 vertical pilots
+             on top for the fifth-wheel mount (provisional, Phase 5).
   CM_Rear  - I-section flush with the rail rear ends, plus a light bar across the rail ends with
              two WS2812 tail-light pockets (lead slot behind each: VERIFY lead exit).
 
 Print: CM_Front / CM_Rear standing on their front/rear face (the I-section is then all vertical
-walls; CM_Rear on the light-bar face, pockets down), CM_Fifth flat on its bottom. No supports.
+walls; CM_Rear on the light-bar face, pockets down), CM_Fifth upside down (top on the bed,
+cheeks standing up). No supports.
 """
 import math
 import sys
@@ -22,7 +24,9 @@ import scparams
 
 NAMES = ["FRONT_OVERHANG", "WHEELBASE", "TANDEM_SPACING", "FRAME_REAR_OVERHANG", "FRAME_RAIL_GAP",
          "FRAME_RAIL_H", "RIDE_HEIGHT", "FIFTH_WHEEL_OFFSET", "SCREW_PILOT",
-         "CM_L", "CM_BOLT_DX", "CM_PAD_T", "CM_FLANGE_T", "CM_WEB_T", "CM_FIFTH_DX",
+         "CM_L", "CM_BOLT_DX", "CM_PAD_T", "CM_FLANGE_T", "CM_WEB_T", "TIRE_OD", "GEAR_M",
+         "RING_T", "IDLER_T", "GEAR_CD_EXTRA", "IDLER_W", "IDLER_Y0", "IDLER_PIN_HOLE",
+         "IDLER_SIDE_CLR", "IDLER_CHEEK_T", "IDLER_CHEEK_BELOW",
          "FW_MOUNT_DX", "FW_MOUNT_DY", "LIGHTBAR_T", "LIGHTBAR_W", "LIGHTBAR_Z0",
          "TAIL_LIGHT_Y", "TAIL_LIGHT_Z", "LED_POCKET", "LED_POCKET_DEPTH",
          "LED_LEAD_SLOT_W", "LED_LEAD_SLOT_H"]
@@ -30,7 +34,11 @@ LOCAL = {
     "RAIL_FRONT": "FRONT_OVERHANG - 3 mm",
     "RAIL_REAR": "-(WHEELBASE + TANDEM_SPACING/2 + FRAME_REAR_OVERHANG)",
     "X_CMF": "RAIL_FRONT - CM_L/2",
-    "X_CM5": "-(WHEELBASE - FIFTH_WHEEL_OFFSET) + CM_FIFTH_DX",
+    "X_CM5": "-WHEELBASE",                                  # tandem center = idler pin
+    "IDL_A": "GEAR_M*(RING_T + IDLER_T)/2 + GEAR_CD_EXTRA",  # ring-idler center distance
+    "Z_IDL": "TIRE_OD/2 + sqrt(IDL_A^2 - (TANDEM_SPACING/2)^2)",
+    "Y_CK0": "IDLER_Y0 - IDLER_SIDE_CLR",                    # right cheek inner face
+    "Y_CK1": "IDLER_Y0 + IDLER_W + IDLER_SIDE_CLR",          # left cheek inner face
     "X_CMR": "RAIL_REAR + CM_L/2",
     "Y_RAIL": "FRAME_RAIL_GAP/2",
     "Y_PAD": "FRAME_RAIL_GAP/2 - CM_PAD_T",
@@ -46,7 +54,7 @@ env = {k: v for k, v in P.items() if not isinstance(v, list)}
 
 
 def ev(e):
-    return eval(e.replace(" mm", ""), {}, env)
+    return eval(e.replace(" mm", "").replace("^", "**"), {"sqrt": math.sqrt}, env)
 
 
 for k, e in LOCAL.items():
@@ -112,7 +120,15 @@ rail_pilots("CM_Front", "X_CMF")
 
 # ---- CM_Fifth ----
 box("CM_Fifth", "CM_Fifth_Block", "X_CM5 - CM_L/2", "X_CM5 + CM_L/2", "-Y_RAIL", "Y_RAIL", "Z_RB", "Z_TOP")
+for s, y0, y1 in (("L", "Y_CK1", "Y_CK1 + IDLER_CHEEK_T"), ("R", "Y_CK0 - IDLER_CHEEK_T", "Y_CK0")):
+    box("CM_Fifth", f"Cheek{s}", "X_CM5 - CM_L/2", "X_CM5 + CM_L/2", y0, y1,
+        "Z_IDL - IDLER_CHEEK_BELOW", "Z_RB")
 rail_pilots("CM_Fifth", "X_CM5")
+cmds.append({"command": "solid.cylinder", "params": {
+    "diameter": "IDLER_PIN_HOLE", "height": "Y_CK1 - Y_CK0 + 2*IDLER_CHEEK_T",
+    "base": ["X_CM5", "Y_CK0 - IDLER_CHEEK_T", "Z_IDL"], "axis": [0, 1, 0], "operation": "cut",
+    "name": "IdlerPinHole", "targets": ["CM_Fifth"]}})
+removed.append(math.pi * (P["IDLER_PIN_HOLE"] / 2) ** 2 * 2 * P["IDLER_CHEEK_T"])
 k = 0
 for sx in ("+", "-"):
     for sy in ("", "-"):
@@ -151,5 +167,7 @@ for body, bl in bodies.items():
         for j in range(3):
             lo[j] = min(lo[j], a[j + 1][0]); hi[j] = max(hi[j], a[j + 1][1])
 total -= sum(removed)
+assert env["Z_IDL"] - P["IDLER_CHEEK_BELOW"] > 0 and P["IDLER_CHEEK_BELOW"] > P["IDLER_PIN_HOLE"] / 2 + 1.5
+print(f"idler pin x {env['X_CM5']:.2f} z {env['Z_IDL']:.3f}; cheeks y {env['Y_CK0'] - P['IDLER_CHEEK_T']:.2f}..{env['Y_CK0']:.2f} and {env['Y_CK1']:.2f}..{env['Y_CK1'] + P['IDLER_CHEEK_T']:.2f}")
 print(f"crossmember centers x: front {env['X_CMF']:.2f}, fifth {env['X_CM5']:.2f}, rear {env['X_CMR']:.2f}")
 print(f"expect: 3 bodies, volume {total:.3f}, bbox {[round(v, 3) for v in lo]} - {[round(v, 3) for v in hi]}")

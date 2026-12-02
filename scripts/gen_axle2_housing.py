@@ -1,20 +1,22 @@
-"""Tag-axle housing (rear axle 2, unpowered) -> cad/solidcraft/tag_housing.json
-(run: python -I scripts/gen_tag_housing.py)
+"""Axle-2 housing (rear axle 2, driven through the tandem idler) -> cad/solidcraft/axle2_housing.json
+(run: python -I scripts/gen_axle2_housing.py)
 
-Axle 2 free-wheels (decided 2026-12-02): no gearbox, no diff. Each wheel turns on its own
-OFFICIAL Truck half-shaft (01-0009 left, 01-B0002 right), held axially by its journal in the
-split Ø5.3 bearing, same as on the drive axle, so both rear axles share half-shafts, rims, track
-and the dual-tire option. The half-shafts' inner hex ends (reaching 5.5 / 9.3 from the axle
-center) spin free in a TAG_SHAFT_CLR_D channel. A dummy diff "pumpkin" keeps the 6x4 look.
+Both rear axles are driven by the one motor (decided 2026-12-02): the axle-1 ring gear drives a
+20T idler (gen_idler.py, on a pin in the fifth-wheel crossmember's cheeks), which drives the
+axle-2 ring gear, so both axles turn the same way. Axle 2 carries the same OFFICIAL diff
+(LA026 gears + Bambu's printed diff housing and ring gear), oriented exactly as on axle 1 so
+the ring gears line up with the idler, and the same official half-shafts in the same split
+Ø5.3 bearing. No gearbox, so the frame stays short behind it.
 
 Modeled at AXLE 2 in vehicle coordinates (X forward, Y left, Z up; axle 2 at x = X_R2).
-v = x - X_R2. Symmetric left/right and fore/aft.
+v = x - X_R2. The idler sits ahead of the axle (v = +TANDEM_SPACING/2), so the Lower's bridge
+joining the two caps runs BEHIND the diff.
 
 Two printed parts (same split as the drive housing):
   Cage  - rail doubler plates inside both rails (2 rail bolts per side), upper bearing blocks,
-          bridge between them (a crossmember). Prints upside down on the frame-top face.
-  Lower - bearing caps, axle-beam stubs and the dummy pumpkin (flat-bottomed at the cap
-          underside). 4 x M2.5x12 up into the Cage. Prints flat as modeled.
+          bridge over the diff. Prints upside down on the frame-top face.
+  Lower - bearing caps and a bridge behind the diff. 4 x M2.5x12 up into the Cage.
+          Prints flat as modeled.
 """
 import math
 import sys
@@ -25,8 +27,7 @@ import scparams
 NAMES = ["TIRE_OD", "WHEELBASE", "TANDEM_SPACING", "FRAME_RAIL_GAP", "FRAME_RAIL_H",
          "RIDE_HEIGHT", "SCREW_CLEAR", "SCREW_PILOT", "BEARING_BORE", "DRV_DIFF_D",
          "HSG_BRG_IN", "HSG_BRG_OUT", "HSG_BRG_V", "HSG_PLATE_T", "HSG_BRIDGE_Z0",
-         "HSG_CAP_SCREW_V", "HSG_BELOW_AXLE",
-         "TAG_PLATE_V", "TAG_PUMPKIN_W", "TAG_SHAFT_CLR_D", "TAG_BEAM_V"]
+         "HSG_CAP_SCREW_V", "HSG_BELOW_AXLE", "HSG_CAP_REAR", "HSG_DIFF_CLR", "AX2_PLATE_V"]
 LOCAL = {
     "A": "-(WHEELBASE + TANDEM_SPACING/2)",          # axle 2 x
     "AZ": "TIRE_OD/2",
@@ -36,7 +37,7 @@ LOCAL = {
     "Z_TOP": "RIDE_HEIGHT + FRAME_RAIL_H",
     "Z_RAILMID": "RIDE_HEIGHT + FRAME_RAIL_H/2",
     "Z_LOW": "AZ - HSG_BELOW_AXLE",
-    "Y_PK": "TAG_PUMPKIN_W/2",
+    "R_DIFFC": "DRV_DIFF_D/2 + HSG_DIFF_CLR",
     "Y_BRG_MID": "(HSG_BRG_IN + HSG_BRG_OUT)/2",
     "PILOT_D": "6 mm",
 }
@@ -74,38 +75,25 @@ def box(body, name, v0, v1, y0, y1, z0, z1):
 cuts = []
 
 
-def cyl(name, base, d, h, axis, targets, removed, op="cut"):
-    p = {"diameter": d, "height": h, "base": base, "axis": axis, "operation": op, "name": name,
-         "targets": targets}
-    cmds.append({"command": "solid.cylinder", "params": p})
+def cyl(name, base, d, h, axis, targets, removed):
+    cmds.append({"command": "solid.cylinder", "params": {
+        "diameter": d, "height": h, "base": base, "axis": axis, "operation": "cut", "name": name,
+        "targets": targets}})
     cuts.append(removed)
 
 
 Y, Z, NY = [0, 1, 0], [0, 0, 1], [0, -1, 0]
 # ---- Cage ----
-box("Cage", "PlateL", "-TAG_PLATE_V", "TAG_PLATE_V", "Y_PIN", "Y_RAIL", "Z_RB", "Z_TOP")
-box("Cage", "PlateR", "-TAG_PLATE_V", "TAG_PLATE_V", "-Y_RAIL", "-Y_PIN", "Z_RB", "Z_TOP")
+box("Cage", "PlateL", "-AX2_PLATE_V", "AX2_PLATE_V", "Y_PIN", "Y_RAIL", "Z_RB", "Z_TOP")
+box("Cage", "PlateR", "-AX2_PLATE_V", "AX2_PLATE_V", "-Y_RAIL", "-Y_PIN", "Z_RB", "Z_TOP")
 box("Cage", "BlockL", "-HSG_BRG_V", "HSG_BRG_V", "HSG_BRG_IN", "HSG_BRG_OUT", "AZ", "Z_RB")
 box("Cage", "BlockR", "-HSG_BRG_V", "HSG_BRG_V", "-HSG_BRG_OUT", "-HSG_BRG_IN", "AZ", "Z_RB")
 box("Cage", "BridgeLow", "-HSG_BRG_V", "HSG_BRG_V", "-HSG_BRG_IN", "HSG_BRG_IN", "HSG_BRIDGE_Z0", "Z_RB")
 box("Cage", "BridgeTop", "-HSG_BRG_V", "HSG_BRG_V", "-Y_PIN", "Y_PIN", "Z_RB", "Z_TOP")
 # ---- Lower ----
-box("Lower", "CapL", "-HSG_BRG_V", "HSG_BRG_V", "HSG_BRG_IN", "HSG_BRG_OUT", "Z_LOW", "AZ")
-box("Lower", "CapR", "-HSG_BRG_V", "HSG_BRG_V", "-HSG_BRG_OUT", "-HSG_BRG_IN", "Z_LOW", "AZ")
-box("Lower", "BeamL", "-TAG_BEAM_V", "TAG_BEAM_V", "Y_PK", "HSG_BRG_IN", "Z_LOW", "AZ")
-box("Lower", "BeamR", "-TAG_BEAM_V", "TAG_BEAM_V", "-HSG_BRG_IN", "-Y_PK", "Z_LOW", "AZ")
-# dummy pumpkin: Ø DRV_DIFF_D across the axle, flat-bottomed at Z_LOW
-r_pk = P["DRV_DIFF_D"] / 2
-dz = env["AZ"] - env["Z_LOW"]
-seg_below = r_pk ** 2 * math.acos(dz / r_pk) - dz * math.sqrt(r_pk ** 2 - dz ** 2)
-pk_vol = (math.pi * r_pk ** 2 - seg_below) * P["TAG_PUMPKIN_W"]
-cmds.append({"command": "solid.cylinder", "params": {
-    "diameter": "DRV_DIFF_D", "height": "TAG_PUMPKIN_W", "base": ["A", "-Y_PK", "AZ"], "axis": Y,
-    "operation": "join", "name": "Pumpkin", "targets": ["Lower"]}})
-cmds.append({"command": "solid.box", "params": {
-    "corner": ["A - DRV_DIFF_D/2", "-Y_PK", "AZ - DRV_DIFF_D/2 - 1 mm"], "length": "DRV_DIFF_D",
-    "width": "TAG_PUMPKIN_W", "height": "Z_LOW - (AZ - DRV_DIFF_D/2 - 1 mm)",
-    "operation": "cut", "name": "PumpkinFlat", "targets": ["Lower"]}})
+box("Lower", "CapL", "-HSG_CAP_REAR", "HSG_BRG_V", "HSG_BRG_IN", "HSG_BRG_OUT", "Z_LOW", "AZ")
+box("Lower", "CapR", "-HSG_CAP_REAR", "HSG_BRG_V", "-HSG_BRG_OUT", "-HSG_BRG_IN", "Z_LOW", "AZ")
+box("Lower", "RearBridge", "-HSG_CAP_REAR", "-R_DIFFC", "-HSG_BRG_IN", "HSG_BRG_IN", "Z_LOW", "AZ")
 
 # ---- cuts ----
 rb = P["BEARING_BORE"] / 2
@@ -113,10 +101,6 @@ blk = P["HSG_BRG_OUT"] - P["HSG_BRG_IN"]
 for s, y0 in (("L", "HSG_BRG_IN"), ("R", "-HSG_BRG_OUT")):
     cyl(f"BearingBore{s}", ["A", y0, "AZ"], "BEARING_BORE", "HSG_BRG_OUT - HSG_BRG_IN", Y,
         ["Cage", "Lower"], math.pi * rb * rb * blk)
-rc = P["TAG_SHAFT_CLR_D"] / 2
-beam_w = P["HSG_BRG_IN"] - P["TAG_PUMPKIN_W"] / 2
-cyl("ShaftChannel", ["A", "-HSG_BRG_IN", "AZ"], "TAG_SHAFT_CLR_D", "2*HSG_BRG_IN", Y, ["Lower"],
-    math.pi * rc * rc * P["TAG_PUMPKIN_W"] + 2 * math.pi * rc * rc / 2 * beam_w)
 ap, ac = math.pi * (P["SCREW_PILOT"] / 2) ** 2, math.pi * (P["SCREW_CLEAR"] / 2) ** 2
 k = 0
 for sv in ("-", ""):
@@ -126,14 +110,14 @@ for sv in ("-", ""):
         cyl(f"CapHole{k}", [f"A + {sv}HSG_CAP_SCREW_V", f"{sy}Y_BRG_MID", "Z_LOW"], "SCREW_CLEAR",
             "HSG_BELOW_AXLE", Z, ["Lower"], ac * P["HSG_BELOW_AXLE"])
         k += 1
-BOLT_V = P["TAG_RAIL_BOLT_V"]
+BOLT_V = P["AX2_RAIL_BOLT_V"]
 for k, v in enumerate(BOLT_V):
     cyl(f"RailPilotL{k}", [f"A + {v} mm", "Y_RAIL", "Z_RAILMID"], "SCREW_PILOT", "HSG_PLATE_T", NY,
         ["Cage"], ap * P["HSG_PLATE_T"])
     cyl(f"RailPilotR{k}", [f"A + {v} mm", "-Y_RAIL", "Z_RAILMID"], "SCREW_PILOT", "HSG_PLATE_T", Y,
         ["Cage"], ap * P["HSG_PLATE_T"])
 
-scparams.write("tag_housing", cmds)
+scparams.write("axle2_housing", cmds)
 
 
 # ---- expected numbers + checks ----
@@ -147,13 +131,10 @@ for i, a in enumerate(allb):
         ov = [min(a[j][1], b[j][1]) - max(a[j][0], b[j][0]) for j in (1, 2, 3)]
         assert min(ov) <= 1e-9, f"boxes overlap: {a[0]} / {b[0]} {ov}"
 for v in BOLT_V:
-    assert abs(v) <= P["TAG_PLATE_V"] - 2.5, v   # bolt clear of the plate end
-assert env["AZ"] + r_pk < P["HSG_BRIDGE_Z0"], "pumpkin hits the bridge"
-assert P["TAG_SHAFT_CLR_D"] / 2 < dz, "channel breaks through the cap underside"
-cage = sum(vol(b) for b in boxes["Cage"])
-lower = sum(vol(b) for b in boxes["Lower"]) + pk_vol
-total = cage + lower - sum(cuts)
-xs = [env["A"] + x for b in allb for x in b[1]] + [env["A"] - r_pk, env["A"] + r_pk]
+    assert abs(v) <= P["AX2_PLATE_V"] - 2.5, v   # bolt clear of the plate end
+assert env["AZ"] + P["DRV_DIFF_D"] / 2 < P["HSG_BRIDGE_Z0"], "diff hits the bridge"
+total = sum(vol(b) for b in allb) - sum(cuts)
+xs = [env["A"] + x for b in allb for x in b[1]]
 ys = [y for b in allb for y in b[2]]
 zs = [z for b in allb for z in b[3]]
 print(f"expect: 2 bodies, volume {total:.3f}, bbox "

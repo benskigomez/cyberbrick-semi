@@ -1,6 +1,7 @@
 """Drive module housing -> cad/solidcraft/drive_housing.json  (run: python -I scripts/gen_drive_housing.py)
 
-Drive housing for rear axle 1, the only driven axle (axle 2 is a tag axle: gen_tag_housing.py).
+Drive housing for rear axle 1 (the motor axle); axle 2 is driven from the axle-1 ring gear
+through the tandem idler (gen_idler.py, gen_axle2_housing.py).
 Modeled at AXLE 1 in vehicle coordinates (X forward, Y left, Z up; axle 1 at x = X_R1).
 v = x - X_R1 is the distance from the axle along the gearbox.
 
@@ -12,11 +13,13 @@ Two printed parts:
           halves of the half-shaft bearing blocks, a bridge over the diff, a motor-end
           crossmember and the gearbox near-end stop. The gearbox is clamped from above by the
           left plate and rail.
-  Lower - lower bearing caps (the official half-shafts are bigger than the bore on both sides
-          of the journal, so the bearing must split at the axle line), a bridge behind the diff,
-          and the gearbox floor with its two side walls. Screws up into the Cage:
-          6 x M2.5x12 (4 at the caps, 2 at the motor-end crossmember).
-          Prints flat as modeled (Lower) / upside down on the frame-top face (Cage), no supports.
+  Lower - left bearing cap (the official half-shafts are bigger than the bore on both sides
+          of the journal, so the bearing must split at the axle line) and the gearbox floor with
+          its two side walls. Screws up into the Cage: 4 x M2.5x12 (2 at the cap, 2 at the
+          motor-end crossmember).
+  CapR  - right bearing cap, its own part: the tandem idler (gen_idler.py) turns right behind
+          the diff where a bridge joining the two caps used to be. 2 x M2.5x12.
+          Prints flat as modeled (Lower, CapR) / upside down on the frame-top face (Cage), no supports.
 Uses the OFFICIAL Truck diff parts and half-shafts (Ø4.9 journals in Ø5.3 bores).
 The gearbox pocket is a plain box from the official envelope: VERIFY against the real gearbox.
 """
@@ -76,7 +79,7 @@ def ev(e):
 for k, e in LOCAL.items():
     env[k] = ev(e)
 
-boxes = {"Cage": [], "Lower": []}
+boxes = {"Cage": [], "Lower": [], "CapR": []}
 
 
 def box(body, name, v0, v1, y0, y1, z0, z1):
@@ -116,8 +119,7 @@ box("Cage", "MotorEndLow", "V_MCM0", "V_MCM1", "-Y_RAIL", "Y_FL1", "GB_Z0", "Z_R
 box("Cage", "MotorEndTop", "V_MCM0", "V_MCM1", "-Y_PIN", "Y_PIN", "Z_RB", "Z_TOP")
 # ---- Lower ----
 box("Lower", "CapL", "-HSG_CAP_REAR", "HSG_BRG_V", "HSG_BRG_IN", "HSG_BRG_OUT", "Z_LOW", "AZ")
-box("Lower", "CapR", "-HSG_CAP_REAR", "HSG_BRG_V", "-HSG_BRG_OUT", "-HSG_BRG_IN", "Z_LOW", "AZ")
-box("Lower", "RearBridge", "-HSG_CAP_REAR", "-R_DIFFC", "-HSG_BRG_IN", "HSG_BRG_IN", "Z_LOW", "AZ")
+box("CapR", "CapR", "-HSG_CAP_REAR", "HSG_BRG_V", "-HSG_BRG_OUT", "-HSG_BRG_IN", "Z_LOW", "AZ")
 box("Lower", "FloorConn", "HSG_BRG_V", "V_FLOOR0", "HSG_BRG_IN", "Y_FL1", "Z_FL0", "GB_Z0")
 box("Lower", "Floor", "V_FLOOR0", "V_MCM1", "Y_GEARCLR", "Y_FL1", "Z_FL0", "GB_Z0")
 box("Lower", "FloorA", "V_AWALL0", "V_MCM1", "Y_FL0", "Y_GEARCLR", "Z_FL0", "GB_Z0")
@@ -128,7 +130,7 @@ box("Lower", "AWall", "V_AWALL0", "V_MCM0", "Y_FL0", "GB_Y0 - 0.2 mm", "GB_Z0", 
 rb = P["BEARING_BORE"] / 2
 blk = P["HSG_BRG_OUT"] - P["HSG_BRG_IN"]
 cyl("BearingBores", ["A", "-HSG_BRG_OUT", "AZ"], "BEARING_BORE", "2*HSG_BRG_OUT", Y,
-    ["Cage", "Lower"], 4 * math.pi * rb * rb / 2 * blk)
+    ["Cage", "Lower", "CapR"], 4 * math.pi * rb * rb / 2 * blk)
 cmds.append({"command": "solid.box", "params": {
     "corner": ["A + V_MCM0", "(GB_Y0 + GB_Y1)/2 - HSG_WIRE_SLOT_W/2", "GB_Z0"],
     "length": "HSG_MCM_T", "width": "HSG_WIRE_SLOT_W", "height": "HSG_WIRE_SLOT_H",
@@ -141,7 +143,7 @@ for sv in ("-", ""):
         cyl(f"CapPilot{k}", [f"A + {sv}HSG_CAP_SCREW_V", f"{sy}Y_BRG_MID", "AZ"], "SCREW_PILOT",
             "PILOT_D", Z, ["Cage"], ap * 6)
         cyl(f"CapHole{k}", [f"A + {sv}HSG_CAP_SCREW_V", f"{sy}Y_BRG_MID", "Z_LOW"], "SCREW_CLEAR",
-            "HSG_BELOW_AXLE", Z, ["Lower"], ac * P["HSG_BELOW_AXLE"])
+            "HSG_BELOW_AXLE", Z, ["CapR" if sy else "Lower"], ac * P["HSG_BELOW_AXLE"])
         k += 1
 for k, y in enumerate(["Y_MS1", "Y_MS2"]):
     cyl(f"MotorEndPilot{k}", ["A + V_MCM0 + HSG_MCM_T/2", y, "GB_Z0"], "SCREW_PILOT", "PILOT_D", Z,
@@ -162,7 +164,7 @@ def vol(b):
     return (b[1][1] - b[1][0]) * (b[2][1] - b[2][0]) * (b[3][1] - b[3][0])
 
 
-allb = boxes["Cage"] + boxes["Lower"]
+allb = boxes["Cage"] + boxes["Lower"] + boxes["CapR"]
 for i, a in enumerate(allb):
     for b in allb[i + 1:]:
         ov = [min(a[j][1], b[j][1]) - max(a[j][0], b[j][0]) for j in (1, 2, 3)]
@@ -174,7 +176,7 @@ cage = sum(vol(b) for b in boxes["Cage"])
 xs = [env["A"] + x for b in allb for x in b[1]]
 ys = [y for b in allb for y in b[2]]
 zs = [z for b in allb for z in b[3]]
-print(f"expect: 2 bodies, volume {total:.3f} (Cage boxes {cage:.1f}), bbox "
+print(f"expect: 3 bodies, volume {total:.3f} (Cage boxes {cage:.1f}), bbox "
       f"[{min(xs):.3f}, {min(ys):.3f}, {min(zs):.3f}] - [{max(xs):.3f}, {max(ys):.3f}, {max(zs):.3f}]")
 print(f"floor starts v {env['V_FLOOR0']:.3f}; A-wall starts v {env['V_AWALL0']:.3f}; "
       f"gearbox y {env['GB_Y0']:.2f}..{env['GB_Y1']:.2f} z {env['GB_Z0']:.2f}..{env['GB_Z1']:.2f}")

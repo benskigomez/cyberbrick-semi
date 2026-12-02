@@ -115,20 +115,6 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "CM_FIFTH_DX",
-    "expression": "-3 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "FIFTH_WHEEL_OFFSET",
-    "expression": "8 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
     "name": "CRADLE_HSG_GAP",
     "expression": "0.5 mm"
    }
@@ -200,7 +186,7 @@
    "command": "parameters.add",
    "params": {
     "name": "X_CM5",
-    "expression": "-(WHEELBASE - FIFTH_WHEEL_OFFSET) + CM_FIFTH_DX"
+    "expression": "-WHEELBASE"
    }
   },
   {

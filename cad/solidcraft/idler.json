@@ -1,0 +1,86 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_T",
+    "expression": "20",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_W",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_TOOTH_CLR",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "IDLER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "shaft_spline.insert",
+   "params": {
+    "type": "involute",
+    "teeth": "IDLER_T",
+    "module": "GEAR_M",
+    "pressure_angle": "IDLER_PA_DEG",
+    "addendum": 1,
+    "dedendum": 1.25,
+    "length": "IDLER_W",
+    "side_clearance": "IDLER_TOOTH_CLR",
+    "tip_clearance": "0.25 mm",
+    "make": "shaft",
+    "name": "IdlerTeeth",
+    "body_name": "Idler"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "IDLER_BORE",
+    "height": "IDLER_W",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "IdlerBore",
+    "targets": [
+     "Idler"
+    ]
+   }
+  }
+ ]
+}

@@ -122,29 +122,22 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "TAG_PLATE_V",
+    "name": "HSG_CAP_REAR",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_DIFF_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AX2_PLATE_V",
     "expression": "12 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "TAG_PUMPKIN_W",
-    "expression": "20 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "TAG_SHAFT_CLR_D",
-    "expression": "6.5 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "TAG_BEAM_V",
-    "expression": "4 mm"
    }
   },
   {
@@ -206,8 +199,8 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "Y_PK",
-    "expression": "TAG_PUMPKIN_W/2"
+    "name": "R_DIFFC",
+    "expression": "DRV_DIFF_D/2 + HSG_DIFF_CLR"
    }
   },
   {
@@ -228,11 +221,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     "A + (-TAG_PLATE_V)",
+     "A + (-AX2_PLATE_V)",
      "Y_PIN",
      "Z_RB"
     ],
-    "length": "(TAG_PLATE_V) - (-TAG_PLATE_V)",
+    "length": "(AX2_PLATE_V) - (-AX2_PLATE_V)",
     "width": "(Y_RAIL) - (Y_PIN)",
     "height": "(Z_TOP) - (Z_RB)",
     "operation": "new",
@@ -244,11 +237,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     "A + (-TAG_PLATE_V)",
+     "A + (-AX2_PLATE_V)",
      "-Y_RAIL",
      "Z_RB"
     ],
-    "length": "(TAG_PLATE_V) - (-TAG_PLATE_V)",
+    "length": "(AX2_PLATE_V) - (-AX2_PLATE_V)",
     "width": "(-Y_PIN) - (-Y_RAIL)",
     "height": "(Z_TOP) - (Z_RB)",
     "operation": "join",
@@ -334,11 +327,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     "A + (-HSG_BRG_V)",
+     "A + (-HSG_CAP_REAR)",
      "HSG_BRG_IN",
      "Z_LOW"
     ],
-    "length": "(HSG_BRG_V) - (-HSG_BRG_V)",
+    "length": "(HSG_BRG_V) - (-HSG_CAP_REAR)",
     "width": "(HSG_BRG_OUT) - (HSG_BRG_IN)",
     "height": "(AZ) - (Z_LOW)",
     "operation": "new",
@@ -350,11 +343,11 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     "A + (-HSG_BRG_V)",
+     "A + (-HSG_CAP_REAR)",
      "-HSG_BRG_OUT",
      "Z_LOW"
     ],
-    "length": "(HSG_BRG_V) - (-HSG_BRG_V)",
+    "length": "(HSG_BRG_V) - (-HSG_CAP_REAR)",
     "width": "(-HSG_BRG_IN) - (-HSG_BRG_OUT)",
     "height": "(AZ) - (Z_LOW)",
     "operation": "join",
@@ -368,73 +361,15 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     "A + (-TAG_BEAM_V)",
-     "Y_PK",
-     "Z_LOW"
-    ],
-    "length": "(TAG_BEAM_V) - (-TAG_BEAM_V)",
-    "width": "(HSG_BRG_IN) - (Y_PK)",
-    "height": "(AZ) - (Z_LOW)",
-    "operation": "join",
-    "name": "BeamL",
-    "targets": [
-     "Lower"
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "corner": [
-     "A + (-TAG_BEAM_V)",
+     "A + (-HSG_CAP_REAR)",
      "-HSG_BRG_IN",
      "Z_LOW"
     ],
-    "length": "(TAG_BEAM_V) - (-TAG_BEAM_V)",
-    "width": "(-Y_PK) - (-HSG_BRG_IN)",
+    "length": "(-R_DIFFC) - (-HSG_CAP_REAR)",
+    "width": "(HSG_BRG_IN) - (-HSG_BRG_IN)",
     "height": "(AZ) - (Z_LOW)",
     "operation": "join",
-    "name": "BeamR",
-    "targets": [
-     "Lower"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "DRV_DIFF_D",
-    "height": "TAG_PUMPKIN_W",
-    "base": [
-     "A",
-     "-Y_PK",
-     "AZ"
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "operation": "join",
-    "name": "Pumpkin",
-    "targets": [
-     "Lower"
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "corner": [
-     "A - DRV_DIFF_D/2",
-     "-Y_PK",
-     "AZ - DRV_DIFF_D/2 - 1 mm"
-    ],
-    "length": "DRV_DIFF_D",
-    "width": "TAG_PUMPKIN_W",
-    "height": "Z_LOW - (AZ - DRV_DIFF_D/2 - 1 mm)",
-    "operation": "cut",
-    "name": "PumpkinFlat",
+    "name": "RearBridge",
     "targets": [
      "Lower"
     ]
@@ -482,28 +417,6 @@
     "name": "BearingBoreR",
     "targets": [
      "Cage",
-     "Lower"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "TAG_SHAFT_CLR_D",
-    "height": "2*HSG_BRG_IN",
-    "base": [
-     "A",
-     "-HSG_BRG_IN",
-     "AZ"
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "operation": "cut",
-    "name": "ShaftChannel",
-    "targets": [
      "Lower"
     ]
    }

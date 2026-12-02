@@ -596,29 +596,9 @@
     "length": "(HSG_BRG_V) - (-HSG_CAP_REAR)",
     "width": "(-HSG_BRG_IN) - (-HSG_BRG_OUT)",
     "height": "(AZ) - (Z_LOW)",
-    "operation": "join",
+    "operation": "new",
     "name": "CapR",
-    "targets": [
-     "Lower"
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "corner": [
-     "A + (-HSG_CAP_REAR)",
-     "-HSG_BRG_IN",
-     "Z_LOW"
-    ],
-    "length": "(-R_DIFFC) - (-HSG_CAP_REAR)",
-    "width": "(HSG_BRG_IN) - (-HSG_BRG_IN)",
-    "height": "(AZ) - (Z_LOW)",
-    "operation": "join",
-    "name": "RearBridge",
-    "targets": [
-     "Lower"
-    ]
+    "body_name": "CapR"
    }
   },
   {
@@ -730,7 +710,8 @@
     "name": "BearingBores",
     "targets": [
      "Cage",
-     "Lower"
+     "Lower",
+     "CapR"
     ]
    }
   },
@@ -792,7 +773,7 @@
     "operation": "cut",
     "name": "CapHole0",
     "targets": [
-     "Lower"
+     "CapR"
     ]
    }
   },
@@ -880,7 +861,7 @@
     "operation": "cut",
     "name": "CapHole2",
     "targets": [
-     "Lower"
+     "CapR"
     ]
    }
   },
