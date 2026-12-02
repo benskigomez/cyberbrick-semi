@@ -40,7 +40,7 @@
    "command": "parameters.add",
    "params": {
     "name": "TRACK_REAR_DUAL",
-    "expression": "58 mm"
+    "expression": "66 mm"
    }
   },
   {
@@ -180,7 +180,7 @@
    "command": "parameters.add",
    "params": {
     "name": "FRAME_REAR_OVERHANG",
-    "expression": "68 mm"
+    "expression": "71 mm"
    }
   },
   {

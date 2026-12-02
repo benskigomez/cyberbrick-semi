@@ -1,0 +1,945 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "33.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEELBASE",
+    "expression": "175 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TANDEM_SPACING",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_GAP",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_H",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIDE_HEIGHT",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEARING_BORE",
+    "expression": "5.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_SHIFT",
+    "expression": "7.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_NEAR",
+    "expression": "10.29 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_FAR",
+    "expression": "64.64 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_H",
+    "expression": "22 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_T",
+    "expression": "18 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_Z0",
+    "expression": "-1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_U0",
+    "expression": "-21.81 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_DIFF_D",
+    "expression": "22.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL_A",
+    "expression": "4.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_OUT_Y0",
+    "expression": "20.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_OUT_T",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_B_T",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_V_REAR",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CONN_T",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_BELOW_AXLE",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_MCM_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GB_GAP",
+    "expression": "0.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_TOP_V0",
+    "expression": "37 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLOOR_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WIRE_SLOT_W",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WIRE_SLOT_H",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_SPLIT_A_V",
+    "expression": "50 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_SPLIT_B_V",
+    "expression": "-2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_BOLT_OFF",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "A",
+    "expression": "-(WHEELBASE - TANDEM_SPACING/2)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AZ",
+    "expression": "TIRE_OD/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_RAIL",
+    "expression": "FRAME_RAIL_GAP/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_TOP",
+    "expression": "RIDE_HEIGHT + FRAME_RAIL_H"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_RAILMID",
+    "expression": "RIDE_HEIGHT + FRAME_RAIL_H/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_Z0",
+    "expression": "AZ + DRV_GB_Z0"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_Z1",
+    "expression": "AZ + DRV_GB_Z0 + DRV_GB_H"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_YB",
+    "expression": "-(DRV_GB_U0 + DRV_GB_T + DRV_SHIFT)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_YA",
+    "expression": "-(DRV_GB_U0 + DRV_SHIFT)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "YA_IN",
+    "expression": "-FRAME_RAIL_GAP/2 + HSG_WALL_A"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_LOW",
+    "expression": "AZ - HSG_BELOW_AXLE"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_MID",
+    "expression": "RIDE_HEIGHT - 0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_CONN_F",
+    "expression": "HSG_V_REAR - HSG_CONN_T"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_A0",
+    "expression": "HSG_V_REAR"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_B1",
+    "expression": "DRV_GB_NEAR - HSG_GB_GAP"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_MCM0",
+    "expression": "DRV_GB_FAR + HSG_GB_GAP"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_MCM1",
+    "expression": "DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_FLOOR0",
+    "expression": "DRV_DIFF_D/2 + 0.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_OUT",
+    "expression": "HSG_OUT_Y0 + HSG_OUT_T"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LIP_W",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FLOOR_SCREW_D",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MCM_PILOT_D",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_FS1",
+    "expression": "47 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "V_FS2",
+    "expression": "59 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_FS_MCM1",
+    "expression": "-5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_FS_MCM2",
+    "expression": "12.5 mm"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "HSG_V_REAR + V_B1",
+    "width": "HSG_B_T",
+    "height": "Z_TOP - Z_LOW",
+    "corner": [
+     "A - HSG_V_REAR",
+     "Y_RAIL - HSG_B_T",
+     "Z_LOW"
+    ],
+    "operation": "new",
+    "name": "WallB",
+    "body_name": "Cage"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "HSG_CONN_T",
+    "width": "HSG_OUT_Y0 + Y_RAIL - HSG_B_T",
+    "height": "Z_MID - Z_LOW",
+    "corner": [
+     "A - HSG_V_REAR",
+     "-HSG_OUT_Y0",
+     "Z_LOW"
+    ],
+    "operation": "join",
+    "name": "ConnRear"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "HSG_V_REAR + V_CONN_F",
+    "width": "HSG_OUT_T",
+    "height": "Z_MID - Z_LOW",
+    "corner": [
+     "A - HSG_V_REAR",
+     "-Y_OUT",
+     "Z_LOW"
+    ],
+    "operation": "join",
+    "name": "WallAOut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "HSG_CONN_T",
+    "width": "Y_OUT + YA_IN",
+    "height": "Z_MID - GB_Z0",
+    "corner": [
+     "A + V_CONN_F",
+     "-Y_OUT",
+     "GB_Z0"
+    ],
+    "operation": "join",
+    "name": "ConnFront"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "V_MCM1 - V_A0",
+    "width": "HSG_WALL_A",
+    "height": "Z_TOP - GB_Z0",
+    "corner": [
+     "A + V_A0",
+     "-Y_RAIL",
+     "GB_Z0"
+    ],
+    "operation": "join",
+    "name": "WallAIn"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "HSG_MCM_T",
+    "width": "Y_RAIL - YA_IN",
+    "height": "Z_TOP - GB_Z0",
+    "corner": [
+     "A + V_MCM0",
+     "YA_IN",
+     "GB_Z0"
+    ],
+    "operation": "join",
+    "name": "MotorEnd"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "V_MCM0 - HSG_TOP_V0",
+    "width": "Y_RAIL - YA_IN",
+    "height": "Z_TOP - GB_Z1",
+    "corner": [
+     "A + HSG_TOP_V0",
+     "YA_IN",
+     "GB_Z1"
+    ],
+    "operation": "join",
+    "name": "TopPlate"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "HSG_MCM_T",
+    "width": "HSG_WIRE_SLOT_W",
+    "height": "HSG_WIRE_SLOT_H",
+    "corner": [
+     "A + V_MCM0",
+     "(GB_YA + GB_YB)/2 - HSG_WIRE_SLOT_W/2",
+     "GB_Z0"
+    ],
+    "operation": "cut",
+    "name": "WireSlot",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BEARING_BORE",
+    "height": "Y_OUT + Y_RAIL",
+    "base": [
+     "A",
+     "-Y_OUT",
+     "AZ"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "BearingBores",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "HSG_WALL_A",
+    "base": [
+     "A + HSG_SPLIT_A_V + 2*HSG_BOLT_OFF",
+     "-Y_RAIL",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailA0",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "HSG_WALL_A",
+    "base": [
+     "A + HSG_SPLIT_A_V + HSG_BOLT_OFF",
+     "-Y_RAIL",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailA1",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "HSG_WALL_A",
+    "base": [
+     "A + HSG_SPLIT_A_V - HSG_BOLT_OFF",
+     "-Y_RAIL",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailA2",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "HSG_WALL_A",
+    "base": [
+     "A + HSG_SPLIT_A_V - 2*HSG_BOLT_OFF",
+     "-Y_RAIL",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailA3",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "HSG_B_T",
+    "base": [
+     "A + HSG_SPLIT_B_V + HSG_BOLT_OFF",
+     "Y_RAIL - HSG_B_T",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailB0",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "HSG_B_T",
+    "base": [
+     "A + HSG_SPLIT_B_V - HSG_BOLT_OFF",
+     "Y_RAIL - HSG_B_T",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailB1",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "MCM_PILOT_D",
+    "base": [
+     "A + V_MCM0 + HSG_MCM_T/2",
+     "Y_RAIL - MCM_PILOT_D",
+     "Z_RAILMID"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailMotorEnd",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "FLOOR_SCREW_D",
+    "base": [
+     "A + V_FS1",
+     "-Y_RAIL + HSG_WALL_A/2",
+     "GB_Z0"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorPilot0",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "FLOOR_SCREW_D",
+    "base": [
+     "A + V_FS2",
+     "-Y_RAIL + HSG_WALL_A/2",
+     "GB_Z0"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorPilot1",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "FLOOR_SCREW_D",
+    "base": [
+     "A + V_MCM0 + HSG_MCM_T/2",
+     "Y_FS_MCM1",
+     "GB_Z0"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorPilot2",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_PILOT",
+    "height": "FLOOR_SCREW_D",
+    "base": [
+     "A + V_MCM0 + HSG_MCM_T/2",
+     "Y_FS_MCM2",
+     "GB_Z0"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorPilot3",
+    "targets": [
+     "Cage"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "V_MCM1 - V_FLOOR0",
+    "width": "Y_RAIL - 0.2 mm - GB_YB",
+    "height": "HSG_FLOOR_T",
+    "corner": [
+     "A + V_FLOOR0",
+     "GB_YB",
+     "GB_Z0 - HSG_FLOOR_T"
+    ],
+    "operation": "new",
+    "name": "FloorMain",
+    "body_name": "Floor"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "V_MCM1 - HSG_TOP_V0",
+    "width": "GB_YB + Y_RAIL",
+    "height": "HSG_FLOOR_T",
+    "corner": [
+     "A + HSG_TOP_V0",
+     "-Y_RAIL",
+     "GB_Z0 - HSG_FLOOR_T"
+    ],
+    "operation": "join",
+    "name": "FloorWing",
+    "targets": [
+     "Floor"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "DRV_GB_FAR - HSG_TOP_V0",
+    "width": "LIP_W",
+    "height": "Z_TOP - GB_Z1",
+    "corner": [
+     "A + HSG_TOP_V0",
+     "GB_YB - LIP_W",
+     "GB_Z0"
+    ],
+    "operation": "join",
+    "name": "FloorLip",
+    "targets": [
+     "Floor"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_CLEAR",
+    "height": "HSG_FLOOR_T",
+    "base": [
+     "A + V_FS1",
+     "-Y_RAIL + HSG_WALL_A/2",
+     "GB_Z0 - HSG_FLOOR_T"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorHole0",
+    "targets": [
+     "Floor"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_CLEAR",
+    "height": "HSG_FLOOR_T",
+    "base": [
+     "A + V_FS2",
+     "-Y_RAIL + HSG_WALL_A/2",
+     "GB_Z0 - HSG_FLOOR_T"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorHole1",
+    "targets": [
+     "Floor"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_CLEAR",
+    "height": "HSG_FLOOR_T",
+    "base": [
+     "A + V_MCM0 + HSG_MCM_T/2",
+     "Y_FS_MCM1",
+     "GB_Z0 - HSG_FLOOR_T"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorHole2",
+    "targets": [
+     "Floor"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_CLEAR",
+    "height": "HSG_FLOOR_T",
+    "base": [
+     "A + V_MCM0 + HSG_MCM_T/2",
+     "Y_FS_MCM2",
+     "GB_Z0 - HSG_FLOOR_T"
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "FloorHole3",
+    "targets": [
+     "Floor"
+    ]
+   }
+  }
+ ]
+}
