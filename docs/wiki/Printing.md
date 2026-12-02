@@ -15,6 +15,8 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Diff carrier](#diff-carrier) | `diff_carrier.3mf` | PETG | Ready (check the fits on the first print) |
 | [Axle housing](#axle-housing) | `axle_housing.3mf` | PETG | Ready; check bearing and screw fits on the first one |
 | [Axle internals](#axle-internals-spur-gears-and-sleeves) | `axle_internals.3mf` | PETG | Ready once the D-shaft is measured |
+| [Driveline parts](#driveline-parts-couplers-prop-tube-motor-mount-axle-hangers) | `driveline_parts.3mf` | PETG | Wait for the motor measurements (shaft, holes, offset) |
+| [Coupler spiders](#coupler-spiders-tpu) | `coupler_spiders.3mf` | TPU | Ready |
 
 ## Printer and general settings
 
@@ -137,5 +139,41 @@ Measure the bought D-shaft's across-flat size first (`SHAFT_FLAT`, now 4.5) and 
 - Each sleeve slides through a 6700ZZ inner race with no play you can feel, and its flange presses only on the inner race.
 - The sleeves and spur gears slide onto the D-shaft with the flat engaged and no rocking (`SHAFT_BORE` 5.15, TUNE).
 - The two spur gears mesh by hand with a little play.
+
+### Driveline parts (couplers, prop tube, motor mount, axle hangers)
+
+| | |
+|---|---|
+| File | `export/print/driveline_parts.3mf` (generator `scripts/gen_driveline.py`) |
+| Plate holds | One truck's set: motor mount plate, 4 axle hangers (2 left, 2 right), 6 coupler hubs (1 `HubM` with the Ø6 motor bore, 5 `Hub5` for the 5 mm shafts), 1 propshaft cover tube |
+| Quantity per truck | 1 plate |
+| Material | PETG |
+| Layer height | 0.16 mm |
+| Walls / infill | **5 walls**, 40 % gyroid. Hubs: 100 % infill (per-object modifier) |
+| Orientation | As exported: motor plate face down with the rail tabs up; hangers on their rail face; hubs base down, jaws up; tube on end |
+| Supports | None. The hangers' screw holes and counterbores print as small horizontal holes |
+
+**Check after printing:**
+- Each hub slides onto its shaft with the flat engaged and no rocking. The motor hub (`HubM`) fits the motor's Ø6 D shaft (`MOTOR_SHAFT_*`, VERIFY until measured).
+- An M3 set screw goes into each hub's radial hole. Cut the thread first with an M3 tap, or by running in an M3 screw once.
+- Two hubs and a TPU spider push together by hand with no play you can feel (`COUPLER_CLR`).
+- The motor plate's 6 holes line up with the gearbox face holes (`MOTOR_HOLE_PCD`, VERIFY), and the shaft passes through the Ø13 center hole.
+- Each hanger's pad sits flat on the housing's tube flange, with both flange screws through it.
+
+### Coupler spiders (TPU)
+
+| | |
+|---|---|
+| File | `export/print/coupler_spiders.3mf` (generator `scripts/gen_driveline.py`) |
+| Plate holds | 3 six-leg spiders (C1 motor → propshaft, C2 propshaft → axle 1, C3 interaxle) |
+| Quantity per truck | 1 plate |
+| Material | TPU 95A |
+| Layer height | 0.2 mm |
+| Walls / infill | 100 % infill |
+| Orientation | Flat, as exported |
+| Supports | None |
+
+**Check after printing:** the spider fits between two hub jaws with a light push. If it binds, print again
+with `COUPLER_CLR` 0.15.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

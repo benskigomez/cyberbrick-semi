@@ -145,6 +145,18 @@ screw into the Ø2.0 center bore (likely M2/M2.3 self-tapper, VERIFY length).
 
 ---
 
+### JGB37-520 12 V gear motor (approved exception): all VERIFY
+Seller-typical values, not measured. Nothing that depends on them gets printed until Jody measures the motor.
+
+| Item | Value | Param | Status |
+|---|---|---|---|
+| Gearbox diameter | 37 | `MOTOR_GB_D` | VERIFY |
+| Overall length (gearbox face to motor end) | 75 | `MOTOR_L` | VERIFY |
+| Output shaft Ø / across the flat / length | 6 / 5.5 / 15 | `MOTOR_SHAFT_D` / `_FLAT` / `_L` | VERIFY |
+| Shaft offset from the gearbox center | 7 | `MOTOR_SHAFT_OFFSET` | VERIFY |
+| Face screw holes | 6 × M3 on PCD 31 | `MOTOR_HOLES`, `MOTOR_HOLE_PCD` | VERIFY |
+| Center boss around the shaft | Ø12 | `MOTOR_BOSS_D` | VERIFY |
+
 ## Hardware
 
 | Part | Value | Status |

@@ -341,6 +341,13 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "MOTOR_SHAFT_OFFSET",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "X_R1",
     "expression": "-(WHEELBASE - TANDEM_SPACING/2)"
    }
@@ -763,7 +770,7 @@
     "base": [
      "X_MOT1",
      "DIFF_PINION_OFFSET",
-     "Z_PROP"
+     "Z_PROP - MOTOR_SHAFT_OFFSET"
     ],
     "operation": "new",
     "name": "Motor",

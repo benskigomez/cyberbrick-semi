@@ -9,7 +9,9 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 |---|---|---|
 | JGB37-520 gearbox diameter (`MOTOR_GB_D`) | 37 | motor mount |
 | JGB37-520 overall length (`MOTOR_L`) | 75 | motor mount, sleeper layout |
-| Motor output shaft Ø, flat depth, length (`MOTOR_SHAFT_D`) | 6 D-cut | propshaft coupler |
+| Motor output shaft: Ø, across the flat, length (`MOTOR_SHAFT_D` / `_FLAT` / `_L`) | 6 / 5.5 / 15 | motor hub (C1) |
+| Motor shaft offset from the gearbox center (`MOTOR_SHAFT_OFFSET`) | 7 | motor mount, motor height |
+| Gearbox face: screw holes count, PCD and thread (`MOTOR_HOLES`, `MOTOR_HOLE_PCD`), center boss Ø (`MOTOR_BOSS_D`) | 6 × M3 on 31, boss 12 | motor mount |
 | JGB37-520 **stall current** (label or seller spec) | unknown | receiver port is rated 1 A; may need a different motor or a driver |
 | 3S pack L × W × H (`BATT_L/W/H`) | 70 × 57 × 20 | battery box |
 | WS2812 lead exit and slot size (`LED_LEAD_SLOT_W/H`) | 4 × 2.5 | light housings |
@@ -23,7 +25,7 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 | Item | Options | Blocks |
 |---|---|---|
 | ~~Drive shafts~~ | **Decided 2026-12-02: 5 mm steel D-shaft + 6700ZZ with printed sleeves** | — |
-| Housing mounting to the frame / suspension | rigid v1 vs. sprung tandem | frame crossmembers |
+| ~~Housing mounting to the frame~~ | **Decided 2026-12-02: rigid hangers for v1** (sprung tandem under Future updates) | — |
 
 ## Tune with the fit coupon
 
@@ -31,9 +33,16 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 `FIT_LOOSE` 0.40, `LED_POCKET` 6.4. After the gears and carrier are printed: `BEVEL_CLR` 0.15,
 `SPIDER_PIN_HOLE` 3.0 (press fit on the 3 mm pin), `SIDE_THRUST_GAP` 0.2. After the housing and
 sleeves are printed: `SHAFT_BORE` / `PINION_BORE` / `SIDE_BORE` 5.15 (D-bore fit), `BRG_SEAT_CLR` 0.05.
+After the couplers are printed: `COUPLER_CLR` 0.1 (jaw-to-spider fit), `M3_PILOT` 2.5 (set screw thread).
 
-**Watch:** the side gears' D-bore is only 2 mm long (the gear is thin). If it wears loose, the fix is a side gear
-with a hub through the carrier's end wall.
+## Future updates
+
+Improvements to make if testing shows the need, not needed for v1.
+
+| Item | Why | Change |
+|---|---|---|
+| Sprung tandem | The v1 hangers are rigid; on uneven ground a wheel can lift | Walking-beam or leaf-spring hangers on a pivot between the axles, using the kit springs |
+| Side gear with a hub through the carrier end wall | The side gears' D-bore is only 2 mm long (the gear is thin), so it may wear loose on the axle shaft | Lengthen the side gear's bore with a hub that runs through the carrier's end wall and bearing; the carrier's axle passage and bearing seat grow to suit |
 
 ## Optional, later (Phase 7: trailer)
 

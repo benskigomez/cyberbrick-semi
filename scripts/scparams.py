@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PARAMS_FILE = ROOT / "params" / "semi_globals.json"
-UNITLESS = {"SCALE", "REAR_DUALS", "RING_T", "PINION_T", "PD_T", "SIDE_T", "SPIDER_T"}
+UNITLESS = {"SCALE", "REAR_DUALS", "RING_T", "PINION_T", "PD_T", "SIDE_T", "SPIDER_T", "MOTOR_HOLES"}
 
 
 def load():

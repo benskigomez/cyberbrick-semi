@@ -36,12 +36,15 @@ contents list before ordering extras.
 | Printed TPU tires Ø75 × 20 (2 front + 8 rear duals) | 10 | 20 | 0 | print | TPU filament |
 | Printed rims | 10 | 20 | 0 | print | PETG |
 | 6700ZZ bearings 10×15×4 (11 per rear axle: 2 carrier, 4 wheel end, 2 pinion, 3 input; front axle later) | 22 | 44 | 0 | **44+** | Bambu b-ea032 |
-| 5 mm steel D-shaft (flat 0.5 deep) for axle, pinion and input shafts (≈ 530 mm per tractor) | 2 × 300 mm | 4 × 300 mm | 0 | **4 rods** | common (3D-printer parts) |
+| 5 mm steel D-shaft (flat 0.5 deep) for axle, pinion, input and propshaft (≈ 610 mm per tractor) | 3 × 300 mm | 5 × 300 mm | 0 | **5 rods** | common (3D-printer parts) |
 | 3 mm steel rod, spider cross pin, cut to 27.5 mm (one per diff) | 2 | 4 | 0 | **1 rod** | common |
 | Printed diff per axle: carrier A (with ring gear) + carrier B (`diff_carrier.3mf`), pinion + 2 side + 2 spider (`diff_gears.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
 | Printed axle housing upper + lower (`axle_housing.3mf`) and spur gears + sleeves (`axle_internals.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
-| M2.5×8 BHCS (axle housings: 8 each) | 16 | 32 | 0 | **1 pack** | common |
-| M2.5 BHCS 10–12 (rails) | VERIFY | | 0 | after Phase 1 | common |
+| M2.5×8 BHCS (axle housings: 4 each) | 8 | 16 | 0 | **1 pack** | common |
+| M2.5×12 BHCS (axle housing tube flanges through the hangers: 4 each) | 8 | 16 | 0 | **1 pack** | common |
+| M2.5×10 BHCS (hangers and motor plate through the rails) | 12 | 24 | 0 | **1 pack** | common |
+| M3×6 screws (motor to mount plate; VERIFY thread depth) | 6 | 12 | 0 | **1 pack** | common |
+| M3×5 set screws (grub, cup point) for the coupler hubs | 6 | 12 | 0 | **1 pack** | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
 | 4×2 mm magnets | 12–16 | 24–32 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
@@ -53,7 +56,7 @@ contents list before ordering extras.
 - Powered trailer (lights/landing gear): +1 core + 1 receiver each. None are spare with 2 remotes.
 
 ## Shopping list (beyond the Ultimate kit)
-- 2 × JGB37-520 12 V/200 rpm motors, 2 × 3S 18650 packs + a 3S charger, TPU filament, 44+ 6700ZZ bearings, 4 × 300 mm 5 mm D-shaft, M2.5×8 BHCS
+- 2 × JGB37-520 12 V/200 rpm motors, 2 × 3S 18650 packs + a 3S charger, TPU filament, 44+ 6700ZZ bearings, 5 × 300 mm 5 mm D-shaft, M2.5×8 / ×10 / ×12 BHCS, M3×6 screws, M3×5 set screws
 - 1 × 9g 180° servo
 - 6 × WS2812 LED, 2 × LED hub
 - 2 × 3×AAA battery case (XA012)

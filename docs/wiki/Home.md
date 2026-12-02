@@ -4,7 +4,8 @@ The practical reference for building the truck: what to print and how, what to b
 goes together, and what still needs measuring. It is updated in the same commit as every part change.
 
 **Status (2026-12-02):** 1:14 scale. Driveline layout done; diff, axle housing (power divider
-built in), spur gears and bearing sleeves designed and fit-checked. Next: propshaft couplers and motor mount.
+built in), spur gears, bearing sleeves, jaw couplers, motor mount and axle hangers designed and fit-checked.
+Next: frame rails and crossmembers. Waiting on motor measurements (see [Open items](Open-Items.md)).
 
 ## Pages
 

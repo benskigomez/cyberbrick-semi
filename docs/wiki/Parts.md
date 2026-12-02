@@ -11,8 +11,9 @@ Print details are on [Printing](Printing.md).
 | Diff carrier A (with ring gear) + B | 1 | `scripts/gen_diff_carrier.py` | `cad/solidcraft/parts/diff_carrier.sc`; assembly check `cad/solidcraft/diff_assembly.sc` | `export/print/diff_carrier.3mf` | Designed, interference- and motion-checked; axle hole VERIFY |
 | Axle housing (upper + lower, power divider built in) | 1 | `scripts/gen_axle_housing.py` | `cad/solidcraft/parts/axle_housing.sc`; full fit check `cad/solidcraft/axle_assembly.sc` | `export/print/axle_housing.3mf` | Designed, interference-checked with the diff and all bearings |
 | Axle internals (spur gears, bearing sleeves) | 1 | `scripts/gen_axle_housing.py` | `cad/solidcraft/parts/axle_internals.sc` | `export/print/axle_internals.3mf` | Designed; D-bores wait on `SHAFT_FLAT` |
-| Propshaft + interaxle couplers, motor mount | 1 | — | — | — | **Next** |
-| Frame rails + crossmembers | 1 | — | — | — | Planned (1:30 version in git tag `scale-1to30`) |
+| Couplers (hubs), prop tube, motor mount, axle hangers | 1 | `scripts/gen_driveline.py` | `cad/solidcraft/parts/driveline_parts.sc`; vehicle fit check `cad/solidcraft/driveline_assembly.sc` | `export/print/driveline_parts.3mf` | Designed, interference-checked in the frame; motor dims VERIFY |
+| Coupler spiders (TPU) | 1 | `scripts/gen_driveline.py` | `cad/solidcraft/parts/coupler_spiders.sc` | `export/print/coupler_spiders.3mf` | Designed |
+| Frame rails + crossmembers | 1 | — | — | — | **Next.** Rails need M2.5 clearance holes for the hangers (x = axle ± 8, z 72) and the motor plate (x −183, z 67 / 77) |
 | TPU tires + rims | 1 | — | — | — | Planned |
 | Battery box | 1 | — | — | — | Planned |
 | Front axle + steering | 2 | — | — | — | Planned |

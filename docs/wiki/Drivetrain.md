@@ -63,7 +63,9 @@ All shafts are **5 mm steel D-shaft** (flat 0.5 deep, `SHAFT_FLAT` VERIFY). Prin
 |---|---|---|---|
 | Axle shaft (×4) | ≈ 85, set with the wheel hubs | 2 at the tube end (+ the side gear in the carrier) | side gear → wheel hub |
 | Pinion shaft (×2) | ≈ 20.5 | 2 (one each side of the spur gear) | pinion, lower spur gear |
-| Input shaft (×2) | ≈ 75, set with the couplers | 3 (two at the spur gear, one in the rear block) | upper spur gear; axle 1's continues to the interaxle |
+| Input shaft, axle 1 | 87.5 | 3 (two at the spur gear, one in the rear block) | upper spur gear; C2 hub at the front, C3 hub at the rear |
+| Input shaft, axle 2 | 79.25 | 3 | upper spur gear; C3 hub at the front |
+| Propshaft rod | 65.2 | none (carried by the C1 and C2 hubs) | printed cover tube Ø10 |
 
 Per axle: 11 × 6700ZZ (2 carrier, 4 wheel end, 2 pinion, 3 input).
 
@@ -85,7 +87,34 @@ half held by 8 × M2.5 × 8 BHCS.
   all 11 bearings and 7 sleeves in place has no interference. Layout: housing envelope clear of tires,
   rails, fifth wheel, battery and motor.
 
+## Couplers, propshaft and motor mount (designed 2026-12-02)
+
+The whole driveline is straight and level at y 1.6, z 60: motor shaft, propshaft, both input shafts.
+- **Jaw couplings** (`scripts/gen_driveline.py`): two PETG hubs (Ø16, 7 mm D-bore base + 3 jaws 5 long),
+  a 6-leg TPU spider between them. The spider takes small misalignment and softens shock loads on
+  the printed gears. Each hub has an M3 set screw onto the shaft's flat. 19.5 mm long in total.
+  - C1: motor shaft (Ø6 D) → propshaft rod, at x −216.5..−197
+  - C2: propshaft rod → axle 1 input shaft, at x −287.25..−267.75
+  - C3: axle 1 input shaft → axle 2 input shaft (the interaxle), at x −380.25..−360.75 (2.25 clear of each housing)
+- **Propshaft:** a 65.2 mm length of the 5 mm D-shaft, with a printed Ø10 tube over it for looks.
+- **Motor mount:** a 4 mm crossmember plate across the frame at the gearbox face (x −193..−189). Six M3
+  screws go through it into the gearbox face (PCD 31, VERIFY), and the shaft passes through a Ø13 hole.
+  Tabs at each end screw through the rails (2 × M2.5 × 10 each side). The JGB37-520's output shaft is
+  7 mm off the gearbox center (VERIFY), so the motor hangs below the shaft line (body z 34.5..71.5, under
+  the sleeper, between the rails).
+
+## Axle mounting (rigid v1, designed 2026-12-02)
+
+Four PETG hangers, one each side of each rear axle. Each hanger has two pads on the housing's tube
+flange (the two flange screws go through pad + flange, M2.5 × 12 instead of × 8), a bridge over the
+tube, and a web against the inside of the rail with 2 × M2.5 × 10 through the rail (x = axle ± 8, z 72).
+No suspension in v1: all 10 tires are on a hard floor, and a sprung tandem is listed in
+[Open items](Open-Items.md#future-updates).
+
+**Checked in CAD** (`cad/solidcraft/driveline_assembly.sc`): both housings, motor, mount plate, rails, 4
+hangers, 3 couplers and the prop tube have no interference.
+
 ## Still to design
 
-Propshaft and interaxle couplers (the motor shaft is Ø6 D, VERIFY), motor mount, housing mounts to the frame
-(and suspension), wheel hubs (set the axle shaft length).
+Frame rails and crossmembers (with the hanger and motor-plate holes), wheel hubs (set the axle shaft
+length), TPU tires and rims.

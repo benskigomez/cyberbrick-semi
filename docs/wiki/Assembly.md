@@ -68,3 +68,20 @@ handle the diff as a unit until it is in the housing.
 1. Lower the upper half on, meshing the two spur gears.
 2. Fit the 8 screws and tighten them evenly.
 3. **Check:** turn the input shaft. Both wheel ends should turn the same way, and with one wheel held the other should turn the opposite way, with no tight spots.
+
+## Driveline (couplers, motor, axles into the frame)
+
+**Parts:**
+- Motor mount plate, 4 axle hangers, 6 coupler hubs (1 motor hub), 3 TPU spiders, prop tube
+- JGB37-520 motor
+- 5 mm D-shaft: propshaft rod 65.2
+- 6 × M3 set screws (grub, 5 long), 6 × M3 × 6 (motor; VERIFY the gearbox thread depth)
+- 12 × M2.5 × 10 BHCS (rails), 8 × M2.5 × 12 BHCS (hanger pads; replace the housing's tube-flange screws)
+
+1. Screw the motor to the mount plate (6 × M3 × 6), shaft through the center hole.
+2. Put the motor hub on the motor shaft, set screw on the flat, jaws facing back. Its base starts at the shaft end.
+3. Fit a hub to each end of the propshaft rod (jaws outward) and slide the prop tube on between them.
+4. Fit a hub to the front of each axle's input shaft (jaws forward) and to the rear of axle 1's input shaft (jaws back). Each base starts 1.25 from the housing.
+5. Replace each housing's four tube-flange screws with M2.5 × 12 through a hanger's pads (left hangers on the left, web to the outside).
+6. Put the spiders on the hub jaws. Set the axles and motor plate between the rails, pushing the couplers together, and screw through the rails (M2.5 × 10).
+7. **Check:** turn the motor shaft by hand (or run it slowly). All four wheel ends turn with no tight spots, and each coupler has a little end play.

@@ -1,0 +1,1745 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_M",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "28",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_T",
+    "expression": "15",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_FACE_W",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_T",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_FACE_W",
+    "expression": "3.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_CLR",
+    "expression": "0.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_AXLE_HOLE",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_R",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_END_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_THRUST_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_SWEEP_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_SWEEP_CLR",
+    "expression": "0.35 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_W",
+    "expression": "7.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_DROP",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_PASS",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_RACE_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_END_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CAV_CLR",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "52 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_BELL_D",
+    "expression": "21 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_DN",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_UP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "39.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPUR_FACE_W",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_FLANGE_T",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_HUB_GAP",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "119 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_PINION_OFFSET",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_D",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_FLAT",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_L",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_OFFSET",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_HOLE_PCD",
+    "expression": "31 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_HOLES",
+    "expression": "6",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_BOSS_D",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_PILOT",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_PLATE_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_HUB_L",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_JAW_L",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_CLR",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_SHAFT_GAP",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_HOLE_Z",
+    "expression": "72 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HANGER_W",
+    "expression": "28 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HANGER_WEB_T",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PROP_D",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_GB_D",
+    "expression": "37 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_L",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_GAP",
+    "expression": "62 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_H",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIDE_HEIGHT",
+    "expression": "62 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEELBASE",
+    "expression": "375 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TANDEM_SPACING",
+    "expression": "94 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_OVERHANG",
+    "expression": "71 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BBC",
+    "expression": "230 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_OUT_BEHIND_CAB",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Spider1Sk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.31492,
+      -1.12308
+     ],
+     [
+      3.41733,
+      -0.75619
+     ],
+     [
+      3.47927,
+      -0.38035
+     ],
+     [
+      3.5,
+      0.0
+     ],
+     [
+      3.47927,
+      0.38035
+     ],
+     [
+      3.41733,
+      0.75619
+     ],
+     [
+      3.31492,
+      1.12308
+     ],
+     [
+      7.48224,
+      2.53496
+     ],
+     [
+      7.29984,
+      3.02033
+     ],
+     [
+      7.08598,
+      3.49269
+     ],
+     [
+      6.8416,
+      3.95
+     ],
+     [
+      6.56775,
+      4.3903
+     ],
+     [
+      6.2656,
+      4.81168
+     ],
+     [
+      5.93646,
+      5.21234
+     ],
+     [
+      2.63008,
+      2.30926
+     ],
+     [
+      2.36355,
+      2.5814
+     ],
+     [
+      2.06903,
+      2.82296
+     ],
+     [
+      1.75,
+      3.03109
+     ],
+     [
+      1.41024,
+      3.20331
+     ],
+     [
+      1.05378,
+      3.3376
+     ],
+     [
+      0.68484,
+      3.43235
+     ],
+     [
+      1.54578,
+      7.74729
+     ],
+     [
+      1.03424,
+      7.83201
+     ],
+     [
+      0.51823,
+      7.88298
+     ],
+     [
+      0.0,
+      7.9
+     ],
+     [
+      -0.51823,
+      7.88298
+     ],
+     [
+      -1.03424,
+      7.83201
+     ],
+     [
+      -1.54578,
+      7.74729
+     ],
+     [
+      -0.68484,
+      3.43235
+     ],
+     [
+      -1.05378,
+      3.3376
+     ],
+     [
+      -1.41024,
+      3.20331
+     ],
+     [
+      -1.75,
+      3.03109
+     ],
+     [
+      -2.06903,
+      2.82296
+     ],
+     [
+      -2.36355,
+      2.5814
+     ],
+     [
+      -2.63008,
+      2.30926
+     ],
+     [
+      -5.93646,
+      5.21234
+     ],
+     [
+      -6.2656,
+      4.81168
+     ],
+     [
+      -6.56775,
+      4.3903
+     ],
+     [
+      -6.8416,
+      3.95
+     ],
+     [
+      -7.08598,
+      3.49269
+     ],
+     [
+      -7.29984,
+      3.02033
+     ],
+     [
+      -7.48224,
+      2.53496
+     ],
+     [
+      -3.31492,
+      1.12308
+     ],
+     [
+      -3.41733,
+      0.75619
+     ],
+     [
+      -3.47927,
+      0.38035
+     ],
+     [
+      -3.5,
+      0.0
+     ],
+     [
+      -3.47927,
+      -0.38035
+     ],
+     [
+      -3.41733,
+      -0.75619
+     ],
+     [
+      -3.31492,
+      -1.12308
+     ],
+     [
+      -7.48224,
+      -2.53496
+     ],
+     [
+      -7.29984,
+      -3.02033
+     ],
+     [
+      -7.08598,
+      -3.49269
+     ],
+     [
+      -6.8416,
+      -3.95
+     ],
+     [
+      -6.56775,
+      -4.3903
+     ],
+     [
+      -6.2656,
+      -4.81168
+     ],
+     [
+      -5.93646,
+      -5.21234
+     ],
+     [
+      -2.63008,
+      -2.30926
+     ],
+     [
+      -2.36355,
+      -2.5814
+     ],
+     [
+      -2.06903,
+      -2.82296
+     ],
+     [
+      -1.75,
+      -3.03109
+     ],
+     [
+      -1.41024,
+      -3.20331
+     ],
+     [
+      -1.05378,
+      -3.3376
+     ],
+     [
+      -0.68484,
+      -3.43235
+     ],
+     [
+      -1.54578,
+      -7.74729
+     ],
+     [
+      -1.03424,
+      -7.83201
+     ],
+     [
+      -0.51823,
+      -7.88298
+     ],
+     [
+      -0.0,
+      -7.9
+     ],
+     [
+      0.51823,
+      -7.88298
+     ],
+     [
+      1.03424,
+      -7.83201
+     ],
+     [
+      1.54578,
+      -7.74729
+     ],
+     [
+      0.68484,
+      -3.43235
+     ],
+     [
+      1.05378,
+      -3.3376
+     ],
+     [
+      1.41024,
+      -3.20331
+     ],
+     [
+      1.75,
+      -3.03109
+     ],
+     [
+      2.06903,
+      -2.82296
+     ],
+     [
+      2.36355,
+      -2.5814
+     ],
+     [
+      2.63008,
+      -2.30926
+     ],
+     [
+      5.93646,
+      -5.21234
+     ],
+     [
+      6.2656,
+      -4.81168
+     ],
+     [
+      6.56775,
+      -4.3903
+     ],
+     [
+      6.8416,
+      -3.95
+     ],
+     [
+      7.08598,
+      -3.49269
+     ],
+     [
+      7.29984,
+      -3.02033
+     ],
+     [
+      7.48224,
+      -2.53496
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Spider1Sk",
+    "profiles": [
+     {
+      "point": [
+       0,
+       0
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "new",
+    "name": "Spider1Body",
+    "body_name": "Spider1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Spider2Sk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      23.31492,
+      -1.12308
+     ],
+     [
+      23.41733,
+      -0.75619
+     ],
+     [
+      23.47927,
+      -0.38035
+     ],
+     [
+      23.5,
+      0.0
+     ],
+     [
+      23.47927,
+      0.38035
+     ],
+     [
+      23.41733,
+      0.75619
+     ],
+     [
+      23.31492,
+      1.12308
+     ],
+     [
+      27.48224,
+      2.53496
+     ],
+     [
+      27.29984,
+      3.02033
+     ],
+     [
+      27.08598,
+      3.49269
+     ],
+     [
+      26.8416,
+      3.95
+     ],
+     [
+      26.56775,
+      4.3903
+     ],
+     [
+      26.2656,
+      4.81168
+     ],
+     [
+      25.93646,
+      5.21234
+     ],
+     [
+      22.63008,
+      2.30926
+     ],
+     [
+      22.36355,
+      2.5814
+     ],
+     [
+      22.06903,
+      2.82296
+     ],
+     [
+      21.75,
+      3.03109
+     ],
+     [
+      21.41024,
+      3.20331
+     ],
+     [
+      21.05378,
+      3.3376
+     ],
+     [
+      20.68484,
+      3.43235
+     ],
+     [
+      21.54578,
+      7.74729
+     ],
+     [
+      21.03424,
+      7.83201
+     ],
+     [
+      20.51823,
+      7.88298
+     ],
+     [
+      20.0,
+      7.9
+     ],
+     [
+      19.48177,
+      7.88298
+     ],
+     [
+      18.96576,
+      7.83201
+     ],
+     [
+      18.45422,
+      7.74729
+     ],
+     [
+      19.31516,
+      3.43235
+     ],
+     [
+      18.94622,
+      3.3376
+     ],
+     [
+      18.58976,
+      3.20331
+     ],
+     [
+      18.25,
+      3.03109
+     ],
+     [
+      17.93097,
+      2.82296
+     ],
+     [
+      17.63645,
+      2.5814
+     ],
+     [
+      17.36992,
+      2.30926
+     ],
+     [
+      14.06354,
+      5.21234
+     ],
+     [
+      13.7344,
+      4.81168
+     ],
+     [
+      13.43225,
+      4.3903
+     ],
+     [
+      13.1584,
+      3.95
+     ],
+     [
+      12.91402,
+      3.49269
+     ],
+     [
+      12.70016,
+      3.02033
+     ],
+     [
+      12.51776,
+      2.53496
+     ],
+     [
+      16.68508,
+      1.12308
+     ],
+     [
+      16.58267,
+      0.75619
+     ],
+     [
+      16.52073,
+      0.38035
+     ],
+     [
+      16.5,
+      0.0
+     ],
+     [
+      16.52073,
+      -0.38035
+     ],
+     [
+      16.58267,
+      -0.75619
+     ],
+     [
+      16.68508,
+      -1.12308
+     ],
+     [
+      12.51776,
+      -2.53496
+     ],
+     [
+      12.70016,
+      -3.02033
+     ],
+     [
+      12.91402,
+      -3.49269
+     ],
+     [
+      13.1584,
+      -3.95
+     ],
+     [
+      13.43225,
+      -4.3903
+     ],
+     [
+      13.7344,
+      -4.81168
+     ],
+     [
+      14.06354,
+      -5.21234
+     ],
+     [
+      17.36992,
+      -2.30926
+     ],
+     [
+      17.63645,
+      -2.5814
+     ],
+     [
+      17.93097,
+      -2.82296
+     ],
+     [
+      18.25,
+      -3.03109
+     ],
+     [
+      18.58976,
+      -3.20331
+     ],
+     [
+      18.94622,
+      -3.3376
+     ],
+     [
+      19.31516,
+      -3.43235
+     ],
+     [
+      18.45422,
+      -7.74729
+     ],
+     [
+      18.96576,
+      -7.83201
+     ],
+     [
+      19.48177,
+      -7.88298
+     ],
+     [
+      20.0,
+      -7.9
+     ],
+     [
+      20.51823,
+      -7.88298
+     ],
+     [
+      21.03424,
+      -7.83201
+     ],
+     [
+      21.54578,
+      -7.74729
+     ],
+     [
+      20.68484,
+      -3.43235
+     ],
+     [
+      21.05378,
+      -3.3376
+     ],
+     [
+      21.41024,
+      -3.20331
+     ],
+     [
+      21.75,
+      -3.03109
+     ],
+     [
+      22.06903,
+      -2.82296
+     ],
+     [
+      22.36355,
+      -2.5814
+     ],
+     [
+      22.63008,
+      -2.30926
+     ],
+     [
+      25.93646,
+      -5.21234
+     ],
+     [
+      26.2656,
+      -4.81168
+     ],
+     [
+      26.56775,
+      -4.3903
+     ],
+     [
+      26.8416,
+      -3.95
+     ],
+     [
+      27.08598,
+      -3.49269
+     ],
+     [
+      27.29984,
+      -3.02033
+     ],
+     [
+      27.48224,
+      -2.53496
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Spider2Sk",
+    "profiles": [
+     {
+      "point": [
+       20,
+       0
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "new",
+    "name": "Spider2Body",
+    "body_name": "Spider2"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Spider3Sk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      43.31492,
+      -1.12308
+     ],
+     [
+      43.41733,
+      -0.75619
+     ],
+     [
+      43.47927,
+      -0.38035
+     ],
+     [
+      43.5,
+      0.0
+     ],
+     [
+      43.47927,
+      0.38035
+     ],
+     [
+      43.41733,
+      0.75619
+     ],
+     [
+      43.31492,
+      1.12308
+     ],
+     [
+      47.48224,
+      2.53496
+     ],
+     [
+      47.29984,
+      3.02033
+     ],
+     [
+      47.08598,
+      3.49269
+     ],
+     [
+      46.8416,
+      3.95
+     ],
+     [
+      46.56775,
+      4.3903
+     ],
+     [
+      46.2656,
+      4.81168
+     ],
+     [
+      45.93646,
+      5.21234
+     ],
+     [
+      42.63008,
+      2.30926
+     ],
+     [
+      42.36355,
+      2.5814
+     ],
+     [
+      42.06903,
+      2.82296
+     ],
+     [
+      41.75,
+      3.03109
+     ],
+     [
+      41.41024,
+      3.20331
+     ],
+     [
+      41.05378,
+      3.3376
+     ],
+     [
+      40.68484,
+      3.43235
+     ],
+     [
+      41.54578,
+      7.74729
+     ],
+     [
+      41.03424,
+      7.83201
+     ],
+     [
+      40.51823,
+      7.88298
+     ],
+     [
+      40.0,
+      7.9
+     ],
+     [
+      39.48177,
+      7.88298
+     ],
+     [
+      38.96576,
+      7.83201
+     ],
+     [
+      38.45422,
+      7.74729
+     ],
+     [
+      39.31516,
+      3.43235
+     ],
+     [
+      38.94622,
+      3.3376
+     ],
+     [
+      38.58976,
+      3.20331
+     ],
+     [
+      38.25,
+      3.03109
+     ],
+     [
+      37.93097,
+      2.82296
+     ],
+     [
+      37.63645,
+      2.5814
+     ],
+     [
+      37.36992,
+      2.30926
+     ],
+     [
+      34.06354,
+      5.21234
+     ],
+     [
+      33.7344,
+      4.81168
+     ],
+     [
+      33.43225,
+      4.3903
+     ],
+     [
+      33.1584,
+      3.95
+     ],
+     [
+      32.91402,
+      3.49269
+     ],
+     [
+      32.70016,
+      3.02033
+     ],
+     [
+      32.51776,
+      2.53496
+     ],
+     [
+      36.68508,
+      1.12308
+     ],
+     [
+      36.58267,
+      0.75619
+     ],
+     [
+      36.52073,
+      0.38035
+     ],
+     [
+      36.5,
+      0.0
+     ],
+     [
+      36.52073,
+      -0.38035
+     ],
+     [
+      36.58267,
+      -0.75619
+     ],
+     [
+      36.68508,
+      -1.12308
+     ],
+     [
+      32.51776,
+      -2.53496
+     ],
+     [
+      32.70016,
+      -3.02033
+     ],
+     [
+      32.91402,
+      -3.49269
+     ],
+     [
+      33.1584,
+      -3.95
+     ],
+     [
+      33.43225,
+      -4.3903
+     ],
+     [
+      33.7344,
+      -4.81168
+     ],
+     [
+      34.06354,
+      -5.21234
+     ],
+     [
+      37.36992,
+      -2.30926
+     ],
+     [
+      37.63645,
+      -2.5814
+     ],
+     [
+      37.93097,
+      -2.82296
+     ],
+     [
+      38.25,
+      -3.03109
+     ],
+     [
+      38.58976,
+      -3.20331
+     ],
+     [
+      38.94622,
+      -3.3376
+     ],
+     [
+      39.31516,
+      -3.43235
+     ],
+     [
+      38.45422,
+      -7.74729
+     ],
+     [
+      38.96576,
+      -7.83201
+     ],
+     [
+      39.48177,
+      -7.88298
+     ],
+     [
+      40.0,
+      -7.9
+     ],
+     [
+      40.51823,
+      -7.88298
+     ],
+     [
+      41.03424,
+      -7.83201
+     ],
+     [
+      41.54578,
+      -7.74729
+     ],
+     [
+      40.68484,
+      -3.43235
+     ],
+     [
+      41.05378,
+      -3.3376
+     ],
+     [
+      41.41024,
+      -3.20331
+     ],
+     [
+      41.75,
+      -3.03109
+     ],
+     [
+      42.06903,
+      -2.82296
+     ],
+     [
+      42.36355,
+      -2.5814
+     ],
+     [
+      42.63008,
+      -2.30926
+     ],
+     [
+      45.93646,
+      -5.21234
+     ],
+     [
+      46.2656,
+      -4.81168
+     ],
+     [
+      46.56775,
+      -4.3903
+     ],
+     [
+      46.8416,
+      -3.95
+     ],
+     [
+      47.08598,
+      -3.49269
+     ],
+     [
+      47.29984,
+      -3.02033
+     ],
+     [
+      47.48224,
+      -2.53496
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Spider3Sk",
+    "profiles": [
+     {
+      "point": [
+       40,
+       0
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "new",
+    "name": "Spider3Body",
+    "body_name": "Spider3"
+   }
+  }
+ ]
+}

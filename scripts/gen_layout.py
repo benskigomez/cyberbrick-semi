@@ -21,7 +21,7 @@ NAMES = ["TIRE_OD", "TIRE_W", "TRACK_FRONT", "TRACK_REAR", "REAR_DUALS", "TRACK_
          "FENDER_CLEAR", "FRAME_REAR_OVERHANG", "BATT_L", "BATT_W", "BATT_H",
          "RX_L", "RX_W", "RX_H", "MOTOR_GB_D", "MOTOR_L", "MOTOR_OUT_BEHIND_CAB", "PD_M", "PD_T",
          "PROP_D", "AXLE_HSG_D", "AXLE_HSG_W", "AXLE_TUBE_D", "PD_HSG_W", "PD_HSG_L", "BATT_BOX_GAP",
-         "DIFF_PINION_OFFSET", "PD_HSG_REAR", "HSG_GEAR_CLR", "HSG_WALL"]
+         "DIFF_PINION_OFFSET", "PD_HSG_REAR", "HSG_GEAR_CLR", "HSG_WALL", "MOTOR_SHAFT_OFFSET"]
 cmds = scparams.steps(NAMES, {
     "X_R1": "-(WHEELBASE - TANDEM_SPACING/2)",     # rear axle 1
     "X_R2": "-(WHEELBASE + TANDEM_SPACING/2)",     # rear axle 2
@@ -92,7 +92,8 @@ def cyl(name, base, axis, d, h):
 # The whole driveline runs DIFF_PINION_OFFSET left of center: the ring gear (diff carrier half A) is on
 # the left, and the pinion axis sits that far off the diff center (gen_diff_carrier.py).
 XF = [1, 0, 0]
-cyl("Motor", ["X_MOT1", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "MOTOR_GB_D", "MOTOR_L")
+# the JGB37-520 output shaft is MOTOR_SHAFT_OFFSET above the gearbox center: the motor hangs below the shaft line
+cyl("Motor", ["X_MOT1", "DIFF_PINION_OFFSET", "Z_PROP - MOTOR_SHAFT_OFFSET"], XF, "MOTOR_GB_D", "MOTOR_L")
 cyl("Propshaft", ["X_PD1F", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "PROP_D", "X_MOT1 - X_PD1F")
 for ax in ("R1", "R2"):
     cyl(f"DiffHsg_{ax}", [f"X_{ax}", "-AXLE_HSG_W/2", "AXLE_Z"], [0, 1, 0], "AXLE_HSG_D", "AXLE_HSG_W")
@@ -129,7 +130,7 @@ axl = 2 * (cylv(v["AXLE_HSG_D"], v["AXLE_HSG_W"]) + cylv(v["AXLE_TUBE_D"], tr_ :
            + (v["PD_HSG_L"] + v["PD_HSG_REAR"]) * v["PD_HSG_W"] * pdh)
 total = 10 * tire_v + 2 * rail + hood + cab + slp + fw + bat + rx + mot + prop + axl
 zg = v["TIRE_OD"] / 2 - v["AXLE_HSG_D"] / 2
-print(f"driveline z {zp}; motor x {xm1 - v['MOTOR_L']:.1f}..{xm1:.1f}, z {zp - v['MOTOR_GB_D']/2:.1f}..{zp + v['MOTOR_GB_D']/2:.1f} "
+print(f"driveline z {zp}; motor x {xm1:.1f}..{xm1 + v['MOTOR_L']:.1f}, z {zp - v['MOTOR_SHAFT_OFFSET'] - v['MOTOR_GB_D']/2:.1f}..{zp - v['MOTOR_SHAFT_OFFSET'] + v['MOTOR_GB_D']/2:.1f} "
       f"(rails {v['RIDE_HEIGHT']}..{ztop}); diff ground clearance {zg}; power-divider top {pdtop}")
 assert pdh > 0 and v["MOTOR_GB_D"] < v["FRAME_RAIL_GAP"]
 tr = v["TRACK_REAR_DUAL"] if v["REAR_DUALS"] else v["TRACK_REAR"]

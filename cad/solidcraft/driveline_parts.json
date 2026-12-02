@@ -1,0 +1,4099 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_M",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "28",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_T",
+    "expression": "15",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_FACE_W",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_T",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_FACE_W",
+    "expression": "3.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_CLR",
+    "expression": "0.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_AXLE_HOLE",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_R",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_END_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_THRUST_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_SWEEP_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_SWEEP_CLR",
+    "expression": "0.35 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_W",
+    "expression": "7.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_DROP",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_PASS",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_RACE_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_END_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CAV_CLR",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "52 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_BELL_D",
+    "expression": "21 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_DN",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_UP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "39.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPUR_FACE_W",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_FLANGE_T",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_HUB_GAP",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "119 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_PINION_OFFSET",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_D",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_FLAT",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_L",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_SHAFT_OFFSET",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_HOLE_PCD",
+    "expression": "31 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_HOLES",
+    "expression": "6",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_BOSS_D",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_PILOT",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_PLATE_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_HUB_L",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_JAW_L",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_CLR",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "COUPLER_SHAFT_GAP",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_HOLE_Z",
+    "expression": "72 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HANGER_W",
+    "expression": "28 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HANGER_WEB_T",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PROP_D",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_GB_D",
+    "expression": "37 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_L",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_GAP",
+    "expression": "62 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_H",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIDE_HEIGHT",
+    "expression": "62 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEELBASE",
+    "expression": "375 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TANDEM_SPACING",
+    "expression": "94 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_OVERHANG",
+    "expression": "71 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BBC",
+    "expression": "230 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_OUT_BEHIND_CAB",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -193,
+     -30.75,
+     33.0
+    ],
+    "length": "4.000000 mm",
+    "width": "61.500000 mm",
+    "height": "47.000000 mm",
+    "operation": "new",
+    "name": "MotorMountPlate",
+    "body_name": "MotorMount"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -193,
+     24.75,
+     64
+    ],
+    "length": "16.000000 mm",
+    "width": "6.000000 mm",
+    "height": "16.000000 mm",
+    "operation": "join",
+    "name": "MotorMountTabL",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -193,
+     -30.75,
+     64
+    ],
+    "length": "16.000000 mm",
+    "width": "6.000000 mm",
+    "height": "16.000000 mm",
+    "operation": "join",
+    "name": "MotorMountTabR",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "13.000000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     1.6,
+     60.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountBoss",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     15.0233937586588,
+     60.75
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountM3_0",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     1.600000000000001,
+     68.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountM3_1",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     -11.823393758658801,
+     60.75
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountM3_2",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     -11.8233937586588,
+     45.25
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountM3_3",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     1.5999999999999972,
+     37.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountM3_4",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -194,
+     15.023393758658795,
+     45.24999999999999
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountM3_5",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -183.0,
+     23.75,
+     67
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountRailL0",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -183.0,
+     -31.75,
+     67
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountRailR0",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -183.0,
+     23.75,
+     77
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountRailL1",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -183.0,
+     -31.75,
+     77
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "MotorMountRailR1",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "MotorMount"
+    ],
+    "matrix": [
+     0,
+     0,
+     -1,
+     80,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     193
+    ],
+    "name": "MotorMountToBed"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     8.5,
+     19.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "new",
+    "name": "HangerL1PadF",
+    "body_name": "HangerL1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     19.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "join",
+    "name": "HangerL1PadR",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     19.0,
+     8.5
+    ],
+    "length": "28.000000 mm",
+    "width": "12.000000 mm",
+    "height": "4.000000 mm",
+    "operation": "join",
+    "name": "HangerL1Bridge",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     25.0,
+     12.5
+    ],
+    "length": "28.000000 mm",
+    "width": "6.000000 mm",
+    "height": "30.000000 mm",
+    "operation": "join",
+    "name": "HangerL1Web",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     11.0,
+     22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL1Screw0",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     11.0,
+     22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL1Head0",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     -11.0,
+     22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL1Screw1",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -11.0,
+     22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL1Head1",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     8.0,
+     24.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerL1Rail0",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -8.0,
+     24.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerL1Rail1",
+    "targets": [
+     "HangerL1"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HangerL1"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     70,
+     0,
+     0,
+     1,
+     0,
+     0,
+     -1,
+     0,
+     31.0
+    ],
+    "name": "HangerL1ToBed"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     8.5,
+     19.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "new",
+    "name": "HangerL2PadF",
+    "body_name": "HangerL2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     19.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "join",
+    "name": "HangerL2PadR",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     19.0,
+     8.5
+    ],
+    "length": "28.000000 mm",
+    "width": "12.000000 mm",
+    "height": "4.000000 mm",
+    "operation": "join",
+    "name": "HangerL2Bridge",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     25.0,
+     12.5
+    ],
+    "length": "28.000000 mm",
+    "width": "6.000000 mm",
+    "height": "30.000000 mm",
+    "operation": "join",
+    "name": "HangerL2Web",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     11.0,
+     22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL2Screw0",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     11.0,
+     22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL2Head0",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     -11.0,
+     22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL2Screw1",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -11.0,
+     22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerL2Head1",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     8.0,
+     24.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerL2Rail0",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -8.0,
+     24.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerL2Rail1",
+    "targets": [
+     "HangerL2"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HangerL2"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     106,
+     0,
+     0,
+     1,
+     0,
+     0,
+     -1,
+     0,
+     31.0
+    ],
+    "name": "HangerL2ToBed"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     8.5,
+     -31.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "new",
+    "name": "HangerR1PadF",
+    "body_name": "HangerR1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     -31.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "join",
+    "name": "HangerR1PadR",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     -31.0,
+     8.5
+    ],
+    "length": "28.000000 mm",
+    "width": "12.000000 mm",
+    "height": "4.000000 mm",
+    "operation": "join",
+    "name": "HangerR1Bridge",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     -31.0,
+     12.5
+    ],
+    "length": "28.000000 mm",
+    "width": "6.000000 mm",
+    "height": "30.000000 mm",
+    "operation": "join",
+    "name": "HangerR1Web",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     11.0,
+     -22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR1Screw0",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     11.0,
+     -22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR1Head0",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     -11.0,
+     -22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR1Screw1",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -11.0,
+     -22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR1Head1",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     8.0,
+     -32.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerR1Rail0",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -8.0,
+     -32.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerR1Rail1",
+    "targets": [
+     "HangerR1"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HangerR1"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     142,
+     0,
+     0,
+     -1,
+     50,
+     0,
+     1,
+     0,
+     31.0
+    ],
+    "name": "HangerR1ToBed"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     8.5,
+     -31.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "new",
+    "name": "HangerR2PadF",
+    "body_name": "HangerR2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     -31.0,
+     3
+    ],
+    "length": "5.500000 mm",
+    "width": "12.000000 mm",
+    "height": "5.500000 mm",
+    "operation": "join",
+    "name": "HangerR2PadR",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     -31.0,
+     8.5
+    ],
+    "length": "28.000000 mm",
+    "width": "12.000000 mm",
+    "height": "4.000000 mm",
+    "operation": "join",
+    "name": "HangerR2Bridge",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14.0,
+     -31.0,
+     12.5
+    ],
+    "length": "28.000000 mm",
+    "width": "6.000000 mm",
+    "height": "30.000000 mm",
+    "operation": "join",
+    "name": "HangerR2Web",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     11.0,
+     -22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR2Screw0",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     11.0,
+     -22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR2Head0",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "7.500000 mm",
+    "base": [
+     -11.0,
+     -22.0,
+     2
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR2Screw1",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.500000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -11.0,
+     -22.0,
+     8.5
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HangerR2Head1",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     8.0,
+     -32.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerR2Rail0",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -8.0,
+     -32.0,
+     34.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HangerR2Rail1",
+    "targets": [
+     "HangerR2"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HangerR2"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     178,
+     0,
+     0,
+     -1,
+     50,
+     0,
+     1,
+     0,
+     31.0
+    ],
+    "name": "HangerR2ToBed"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     -20,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "HubMBase",
+    "body_name": "HubM"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "7.000000 mm",
+    "name": "HubMJawSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -12.48665,
+      -57.44123
+     ],
+     [
+      -12.31828,
+      -56.84422
+     ],
+     [
+      -12.19726,
+      -56.23583
+     ],
+     [
+      -12.12435,
+      -55.61983
+     ],
+     [
+      -12.1,
+      -55.0
+     ],
+     [
+      -12.12435,
+      -54.38017
+     ],
+     [
+      -12.19726,
+      -53.76417
+     ],
+     [
+      -12.31828,
+      -53.15578
+     ],
+     [
+      -12.48665,
+      -52.55877
+     ],
+     [
+      -16.43354,
+      -53.84119
+     ],
+     [
+      -16.35361,
+      -54.12458
+     ],
+     [
+      -16.29617,
+      -54.41337
+     ],
+     [
+      -16.26156,
+      -54.70578
+     ],
+     [
+      -16.25,
+      -55.0
+     ],
+     [
+      -16.26156,
+      -55.29422
+     ],
+     [
+      -16.29617,
+      -55.58663
+     ],
+     [
+      -16.35361,
+      -55.87542
+     ],
+     [
+      -16.43354,
+      -56.15881
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -21.6425,
+      -47.27263
+     ],
+     [
+      -22.24372,
+      -47.42532
+     ],
+     [
+      -22.83111,
+      -47.62471
+     ],
+     [
+      -23.40104,
+      -47.86958
+     ],
+     [
+      -23.95,
+      -48.1584
+     ],
+     [
+      -24.47461,
+      -48.4894
+     ],
+     [
+      -24.97163,
+      -48.86055
+     ],
+     [
+      -25.438,
+      -49.26954
+     ],
+     [
+      -25.87084,
+      -49.71387
+     ],
+     [
+      -22.78679,
+      -52.49076
+     ],
+     [
+      -22.58133,
+      -52.27985
+     ],
+     [
+      -22.35995,
+      -52.0857
+     ],
+     [
+      -22.12402,
+      -51.90953
+     ],
+     [
+      -21.875,
+      -51.7524
+     ],
+     [
+      -21.61442,
+      -51.61531
+     ],
+     [
+      -21.34388,
+      -51.49907
+     ],
+     [
+      -21.06506,
+      -51.40443
+     ],
+     [
+      -20.77967,
+      -51.33195
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -25.87084,
+      -60.28613
+     ],
+     [
+      -25.438,
+      -60.73046
+     ],
+     [
+      -24.97163,
+      -61.13945
+     ],
+     [
+      -24.47461,
+      -61.5106
+     ],
+     [
+      -23.95,
+      -61.8416
+     ],
+     [
+      -23.40104,
+      -62.13042
+     ],
+     [
+      -22.83111,
+      -62.37529
+     ],
+     [
+      -22.24372,
+      -62.57468
+     ],
+     [
+      -21.6425,
+      -62.72737
+     ],
+     [
+      -20.77967,
+      -58.66805
+     ],
+     [
+      -21.06506,
+      -58.59557
+     ],
+     [
+      -21.34388,
+      -58.50093
+     ],
+     [
+      -21.61442,
+      -58.38469
+     ],
+     [
+      -21.875,
+      -58.2476
+     ],
+     [
+      -22.12402,
+      -58.09047
+     ],
+     [
+      -22.35995,
+      -57.9143
+     ],
+     [
+      -22.58133,
+      -57.72015
+     ],
+     [
+      -22.78679,
+      -57.50924
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "HubMJawSk",
+    "profiles": [
+     {
+      "point": [
+       -14.175,
+       -55.0
+      ]
+     },
+     {
+      "point": [
+       -22.912499999999998,
+       -49.955402022955646
+      ]
+     },
+     {
+      "point": [
+       -22.9125,
+       -60.044597977044354
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "join",
+    "targets": [
+     "HubM"
+    ],
+    "name": "HubMJaws"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "6.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     -20,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "HubMBore",
+    "targets": [
+     "HubM"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -17.425,
+     -58.375,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "6.750000 mm",
+    "height": "7.000000 mm",
+    "operation": "join",
+    "name": "HubMDFlat",
+    "targets": [
+     "HubM"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.500000 mm",
+    "height": "6.425000 mm",
+    "base": [
+     -17.425,
+     -55,
+     3.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "HubMSetScrew",
+    "targets": [
+     "HubM"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     0,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "Hub5_1Base",
+    "body_name": "Hub5_1"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "7.000000 mm",
+    "name": "Hub5_1JawSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.51335,
+      -57.44123
+     ],
+     [
+      7.68172,
+      -56.84422
+     ],
+     [
+      7.80274,
+      -56.23583
+     ],
+     [
+      7.87565,
+      -55.61983
+     ],
+     [
+      7.9,
+      -55.0
+     ],
+     [
+      7.87565,
+      -54.38017
+     ],
+     [
+      7.80274,
+      -53.76417
+     ],
+     [
+      7.68172,
+      -53.15578
+     ],
+     [
+      7.51335,
+      -52.55877
+     ],
+     [
+      3.56646,
+      -53.84119
+     ],
+     [
+      3.64639,
+      -54.12458
+     ],
+     [
+      3.70383,
+      -54.41337
+     ],
+     [
+      3.73844,
+      -54.70578
+     ],
+     [
+      3.75,
+      -55.0
+     ],
+     [
+      3.73844,
+      -55.29422
+     ],
+     [
+      3.70383,
+      -55.58663
+     ],
+     [
+      3.64639,
+      -55.87542
+     ],
+     [
+      3.56646,
+      -56.15881
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1.6425,
+      -47.27263
+     ],
+     [
+      -2.24372,
+      -47.42532
+     ],
+     [
+      -2.83111,
+      -47.62471
+     ],
+     [
+      -3.40104,
+      -47.86958
+     ],
+     [
+      -3.95,
+      -48.1584
+     ],
+     [
+      -4.47461,
+      -48.4894
+     ],
+     [
+      -4.97163,
+      -48.86055
+     ],
+     [
+      -5.438,
+      -49.26954
+     ],
+     [
+      -5.87084,
+      -49.71387
+     ],
+     [
+      -2.78679,
+      -52.49076
+     ],
+     [
+      -2.58133,
+      -52.27985
+     ],
+     [
+      -2.35995,
+      -52.0857
+     ],
+     [
+      -2.12402,
+      -51.90953
+     ],
+     [
+      -1.875,
+      -51.7524
+     ],
+     [
+      -1.61442,
+      -51.61531
+     ],
+     [
+      -1.34388,
+      -51.49907
+     ],
+     [
+      -1.06506,
+      -51.40443
+     ],
+     [
+      -0.77967,
+      -51.33195
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -5.87084,
+      -60.28613
+     ],
+     [
+      -5.438,
+      -60.73046
+     ],
+     [
+      -4.97163,
+      -61.13945
+     ],
+     [
+      -4.47461,
+      -61.5106
+     ],
+     [
+      -3.95,
+      -61.8416
+     ],
+     [
+      -3.40104,
+      -62.13042
+     ],
+     [
+      -2.83111,
+      -62.37529
+     ],
+     [
+      -2.24372,
+      -62.57468
+     ],
+     [
+      -1.6425,
+      -62.72737
+     ],
+     [
+      -0.77967,
+      -58.66805
+     ],
+     [
+      -1.06506,
+      -58.59557
+     ],
+     [
+      -1.34388,
+      -58.50093
+     ],
+     [
+      -1.61442,
+      -58.38469
+     ],
+     [
+      -1.875,
+      -58.2476
+     ],
+     [
+      -2.12402,
+      -58.09047
+     ],
+     [
+      -2.35995,
+      -57.9143
+     ],
+     [
+      -2.58133,
+      -57.72015
+     ],
+     [
+      -2.78679,
+      -57.50924
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Hub5_1JawSk",
+    "profiles": [
+     {
+      "point": [
+       5.825,
+       -55.0
+      ]
+     },
+     {
+      "point": [
+       -2.9124999999999988,
+       -49.955402022955646
+      ]
+     },
+     {
+      "point": [
+       -2.9125000000000028,
+       -60.044597977044354
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "join",
+    "targets": [
+     "Hub5_1"
+    ],
+    "name": "Hub5_1Jaws"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     0,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Hub5_1Bore",
+    "targets": [
+     "Hub5_1"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     2.075,
+     -57.875,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "5.750000 mm",
+    "height": "7.000000 mm",
+    "operation": "join",
+    "name": "Hub5_1DFlat",
+    "targets": [
+     "Hub5_1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.500000 mm",
+    "height": "6.925000 mm",
+    "base": [
+     2.075,
+     -55,
+     3.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "Hub5_1SetScrew",
+    "targets": [
+     "Hub5_1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     20,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "Hub5_2Base",
+    "body_name": "Hub5_2"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "7.000000 mm",
+    "name": "Hub5_2JawSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      27.51335,
+      -57.44123
+     ],
+     [
+      27.68172,
+      -56.84422
+     ],
+     [
+      27.80274,
+      -56.23583
+     ],
+     [
+      27.87565,
+      -55.61983
+     ],
+     [
+      27.9,
+      -55.0
+     ],
+     [
+      27.87565,
+      -54.38017
+     ],
+     [
+      27.80274,
+      -53.76417
+     ],
+     [
+      27.68172,
+      -53.15578
+     ],
+     [
+      27.51335,
+      -52.55877
+     ],
+     [
+      23.56646,
+      -53.84119
+     ],
+     [
+      23.64639,
+      -54.12458
+     ],
+     [
+      23.70383,
+      -54.41337
+     ],
+     [
+      23.73844,
+      -54.70578
+     ],
+     [
+      23.75,
+      -55.0
+     ],
+     [
+      23.73844,
+      -55.29422
+     ],
+     [
+      23.70383,
+      -55.58663
+     ],
+     [
+      23.64639,
+      -55.87542
+     ],
+     [
+      23.56646,
+      -56.15881
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.3575,
+      -47.27263
+     ],
+     [
+      17.75628,
+      -47.42532
+     ],
+     [
+      17.16889,
+      -47.62471
+     ],
+     [
+      16.59896,
+      -47.86958
+     ],
+     [
+      16.05,
+      -48.1584
+     ],
+     [
+      15.52539,
+      -48.4894
+     ],
+     [
+      15.02837,
+      -48.86055
+     ],
+     [
+      14.562,
+      -49.26954
+     ],
+     [
+      14.12916,
+      -49.71387
+     ],
+     [
+      17.21321,
+      -52.49076
+     ],
+     [
+      17.41867,
+      -52.27985
+     ],
+     [
+      17.64005,
+      -52.0857
+     ],
+     [
+      17.87598,
+      -51.90953
+     ],
+     [
+      18.125,
+      -51.7524
+     ],
+     [
+      18.38558,
+      -51.61531
+     ],
+     [
+      18.65612,
+      -51.49907
+     ],
+     [
+      18.93494,
+      -51.40443
+     ],
+     [
+      19.22033,
+      -51.33195
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      14.12916,
+      -60.28613
+     ],
+     [
+      14.562,
+      -60.73046
+     ],
+     [
+      15.02837,
+      -61.13945
+     ],
+     [
+      15.52539,
+      -61.5106
+     ],
+     [
+      16.05,
+      -61.8416
+     ],
+     [
+      16.59896,
+      -62.13042
+     ],
+     [
+      17.16889,
+      -62.37529
+     ],
+     [
+      17.75628,
+      -62.57468
+     ],
+     [
+      18.3575,
+      -62.72737
+     ],
+     [
+      19.22033,
+      -58.66805
+     ],
+     [
+      18.93494,
+      -58.59557
+     ],
+     [
+      18.65612,
+      -58.50093
+     ],
+     [
+      18.38558,
+      -58.38469
+     ],
+     [
+      18.125,
+      -58.2476
+     ],
+     [
+      17.87598,
+      -58.09047
+     ],
+     [
+      17.64005,
+      -57.9143
+     ],
+     [
+      17.41867,
+      -57.72015
+     ],
+     [
+      17.21321,
+      -57.50924
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Hub5_2JawSk",
+    "profiles": [
+     {
+      "point": [
+       25.825,
+       -55.0
+      ]
+     },
+     {
+      "point": [
+       17.087500000000002,
+       -49.955402022955646
+      ]
+     },
+     {
+      "point": [
+       17.0875,
+       -60.044597977044354
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "join",
+    "targets": [
+     "Hub5_2"
+    ],
+    "name": "Hub5_2Jaws"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     20,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Hub5_2Bore",
+    "targets": [
+     "Hub5_2"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     22.075,
+     -57.875,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "5.750000 mm",
+    "height": "7.000000 mm",
+    "operation": "join",
+    "name": "Hub5_2DFlat",
+    "targets": [
+     "Hub5_2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.500000 mm",
+    "height": "6.925000 mm",
+    "base": [
+     22.075,
+     -55,
+     3.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "Hub5_2SetScrew",
+    "targets": [
+     "Hub5_2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     40,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "Hub5_3Base",
+    "body_name": "Hub5_3"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "7.000000 mm",
+    "name": "Hub5_3JawSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      47.51335,
+      -57.44123
+     ],
+     [
+      47.68172,
+      -56.84422
+     ],
+     [
+      47.80274,
+      -56.23583
+     ],
+     [
+      47.87565,
+      -55.61983
+     ],
+     [
+      47.9,
+      -55.0
+     ],
+     [
+      47.87565,
+      -54.38017
+     ],
+     [
+      47.80274,
+      -53.76417
+     ],
+     [
+      47.68172,
+      -53.15578
+     ],
+     [
+      47.51335,
+      -52.55877
+     ],
+     [
+      43.56646,
+      -53.84119
+     ],
+     [
+      43.64639,
+      -54.12458
+     ],
+     [
+      43.70383,
+      -54.41337
+     ],
+     [
+      43.73844,
+      -54.70578
+     ],
+     [
+      43.75,
+      -55.0
+     ],
+     [
+      43.73844,
+      -55.29422
+     ],
+     [
+      43.70383,
+      -55.58663
+     ],
+     [
+      43.64639,
+      -55.87542
+     ],
+     [
+      43.56646,
+      -56.15881
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      38.3575,
+      -47.27263
+     ],
+     [
+      37.75628,
+      -47.42532
+     ],
+     [
+      37.16889,
+      -47.62471
+     ],
+     [
+      36.59896,
+      -47.86958
+     ],
+     [
+      36.05,
+      -48.1584
+     ],
+     [
+      35.52539,
+      -48.4894
+     ],
+     [
+      35.02837,
+      -48.86055
+     ],
+     [
+      34.562,
+      -49.26954
+     ],
+     [
+      34.12916,
+      -49.71387
+     ],
+     [
+      37.21321,
+      -52.49076
+     ],
+     [
+      37.41867,
+      -52.27985
+     ],
+     [
+      37.64005,
+      -52.0857
+     ],
+     [
+      37.87598,
+      -51.90953
+     ],
+     [
+      38.125,
+      -51.7524
+     ],
+     [
+      38.38558,
+      -51.61531
+     ],
+     [
+      38.65612,
+      -51.49907
+     ],
+     [
+      38.93494,
+      -51.40443
+     ],
+     [
+      39.22033,
+      -51.33195
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      34.12916,
+      -60.28613
+     ],
+     [
+      34.562,
+      -60.73046
+     ],
+     [
+      35.02837,
+      -61.13945
+     ],
+     [
+      35.52539,
+      -61.5106
+     ],
+     [
+      36.05,
+      -61.8416
+     ],
+     [
+      36.59896,
+      -62.13042
+     ],
+     [
+      37.16889,
+      -62.37529
+     ],
+     [
+      37.75628,
+      -62.57468
+     ],
+     [
+      38.3575,
+      -62.72737
+     ],
+     [
+      39.22033,
+      -58.66805
+     ],
+     [
+      38.93494,
+      -58.59557
+     ],
+     [
+      38.65612,
+      -58.50093
+     ],
+     [
+      38.38558,
+      -58.38469
+     ],
+     [
+      38.125,
+      -58.2476
+     ],
+     [
+      37.87598,
+      -58.09047
+     ],
+     [
+      37.64005,
+      -57.9143
+     ],
+     [
+      37.41867,
+      -57.72015
+     ],
+     [
+      37.21321,
+      -57.50924
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Hub5_3JawSk",
+    "profiles": [
+     {
+      "point": [
+       45.825,
+       -55.0
+      ]
+     },
+     {
+      "point": [
+       37.0875,
+       -49.955402022955646
+      ]
+     },
+     {
+      "point": [
+       37.0875,
+       -60.044597977044354
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "join",
+    "targets": [
+     "Hub5_3"
+    ],
+    "name": "Hub5_3Jaws"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     40,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Hub5_3Bore",
+    "targets": [
+     "Hub5_3"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     42.075,
+     -57.875,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "5.750000 mm",
+    "height": "7.000000 mm",
+    "operation": "join",
+    "name": "Hub5_3DFlat",
+    "targets": [
+     "Hub5_3"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.500000 mm",
+    "height": "6.925000 mm",
+    "base": [
+     42.075,
+     -55,
+     3.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "Hub5_3SetScrew",
+    "targets": [
+     "Hub5_3"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     60,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "Hub5_4Base",
+    "body_name": "Hub5_4"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "7.000000 mm",
+    "name": "Hub5_4JawSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      67.51335,
+      -57.44123
+     ],
+     [
+      67.68172,
+      -56.84422
+     ],
+     [
+      67.80274,
+      -56.23583
+     ],
+     [
+      67.87565,
+      -55.61983
+     ],
+     [
+      67.9,
+      -55.0
+     ],
+     [
+      67.87565,
+      -54.38017
+     ],
+     [
+      67.80274,
+      -53.76417
+     ],
+     [
+      67.68172,
+      -53.15578
+     ],
+     [
+      67.51335,
+      -52.55877
+     ],
+     [
+      63.56646,
+      -53.84119
+     ],
+     [
+      63.64639,
+      -54.12458
+     ],
+     [
+      63.70383,
+      -54.41337
+     ],
+     [
+      63.73844,
+      -54.70578
+     ],
+     [
+      63.75,
+      -55.0
+     ],
+     [
+      63.73844,
+      -55.29422
+     ],
+     [
+      63.70383,
+      -55.58663
+     ],
+     [
+      63.64639,
+      -55.87542
+     ],
+     [
+      63.56646,
+      -56.15881
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      58.3575,
+      -47.27263
+     ],
+     [
+      57.75628,
+      -47.42532
+     ],
+     [
+      57.16889,
+      -47.62471
+     ],
+     [
+      56.59896,
+      -47.86958
+     ],
+     [
+      56.05,
+      -48.1584
+     ],
+     [
+      55.52539,
+      -48.4894
+     ],
+     [
+      55.02837,
+      -48.86055
+     ],
+     [
+      54.562,
+      -49.26954
+     ],
+     [
+      54.12916,
+      -49.71387
+     ],
+     [
+      57.21321,
+      -52.49076
+     ],
+     [
+      57.41867,
+      -52.27985
+     ],
+     [
+      57.64005,
+      -52.0857
+     ],
+     [
+      57.87598,
+      -51.90953
+     ],
+     [
+      58.125,
+      -51.7524
+     ],
+     [
+      58.38558,
+      -51.61531
+     ],
+     [
+      58.65612,
+      -51.49907
+     ],
+     [
+      58.93494,
+      -51.40443
+     ],
+     [
+      59.22033,
+      -51.33195
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      54.12916,
+      -60.28613
+     ],
+     [
+      54.562,
+      -60.73046
+     ],
+     [
+      55.02837,
+      -61.13945
+     ],
+     [
+      55.52539,
+      -61.5106
+     ],
+     [
+      56.05,
+      -61.8416
+     ],
+     [
+      56.59896,
+      -62.13042
+     ],
+     [
+      57.16889,
+      -62.37529
+     ],
+     [
+      57.75628,
+      -62.57468
+     ],
+     [
+      58.3575,
+      -62.72737
+     ],
+     [
+      59.22033,
+      -58.66805
+     ],
+     [
+      58.93494,
+      -58.59557
+     ],
+     [
+      58.65612,
+      -58.50093
+     ],
+     [
+      58.38558,
+      -58.38469
+     ],
+     [
+      58.125,
+      -58.2476
+     ],
+     [
+      57.87598,
+      -58.09047
+     ],
+     [
+      57.64005,
+      -57.9143
+     ],
+     [
+      57.41867,
+      -57.72015
+     ],
+     [
+      57.21321,
+      -57.50924
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Hub5_4JawSk",
+    "profiles": [
+     {
+      "point": [
+       65.825,
+       -55.0
+      ]
+     },
+     {
+      "point": [
+       57.0875,
+       -49.955402022955646
+      ]
+     },
+     {
+      "point": [
+       57.0875,
+       -60.044597977044354
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "join",
+    "targets": [
+     "Hub5_4"
+    ],
+    "name": "Hub5_4Jaws"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     60,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Hub5_4Bore",
+    "targets": [
+     "Hub5_4"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     62.075,
+     -57.875,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "5.750000 mm",
+    "height": "7.000000 mm",
+    "operation": "join",
+    "name": "Hub5_4DFlat",
+    "targets": [
+     "Hub5_4"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.500000 mm",
+    "height": "6.925000 mm",
+    "base": [
+     62.075,
+     -55,
+     3.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "Hub5_4SetScrew",
+    "targets": [
+     "Hub5_4"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     80,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "Hub5_5Base",
+    "body_name": "Hub5_5"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "7.000000 mm",
+    "name": "Hub5_5JawSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      87.51335,
+      -57.44123
+     ],
+     [
+      87.68172,
+      -56.84422
+     ],
+     [
+      87.80274,
+      -56.23583
+     ],
+     [
+      87.87565,
+      -55.61983
+     ],
+     [
+      87.9,
+      -55.0
+     ],
+     [
+      87.87565,
+      -54.38017
+     ],
+     [
+      87.80274,
+      -53.76417
+     ],
+     [
+      87.68172,
+      -53.15578
+     ],
+     [
+      87.51335,
+      -52.55877
+     ],
+     [
+      83.56646,
+      -53.84119
+     ],
+     [
+      83.64639,
+      -54.12458
+     ],
+     [
+      83.70383,
+      -54.41337
+     ],
+     [
+      83.73844,
+      -54.70578
+     ],
+     [
+      83.75,
+      -55.0
+     ],
+     [
+      83.73844,
+      -55.29422
+     ],
+     [
+      83.70383,
+      -55.58663
+     ],
+     [
+      83.64639,
+      -55.87542
+     ],
+     [
+      83.56646,
+      -56.15881
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      78.3575,
+      -47.27263
+     ],
+     [
+      77.75628,
+      -47.42532
+     ],
+     [
+      77.16889,
+      -47.62471
+     ],
+     [
+      76.59896,
+      -47.86958
+     ],
+     [
+      76.05,
+      -48.1584
+     ],
+     [
+      75.52539,
+      -48.4894
+     ],
+     [
+      75.02837,
+      -48.86055
+     ],
+     [
+      74.562,
+      -49.26954
+     ],
+     [
+      74.12916,
+      -49.71387
+     ],
+     [
+      77.21321,
+      -52.49076
+     ],
+     [
+      77.41867,
+      -52.27985
+     ],
+     [
+      77.64005,
+      -52.0857
+     ],
+     [
+      77.87598,
+      -51.90953
+     ],
+     [
+      78.125,
+      -51.7524
+     ],
+     [
+      78.38558,
+      -51.61531
+     ],
+     [
+      78.65612,
+      -51.49907
+     ],
+     [
+      78.93494,
+      -51.40443
+     ],
+     [
+      79.22033,
+      -51.33195
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      74.12916,
+      -60.28613
+     ],
+     [
+      74.562,
+      -60.73046
+     ],
+     [
+      75.02837,
+      -61.13945
+     ],
+     [
+      75.52539,
+      -61.5106
+     ],
+     [
+      76.05,
+      -61.8416
+     ],
+     [
+      76.59896,
+      -62.13042
+     ],
+     [
+      77.16889,
+      -62.37529
+     ],
+     [
+      77.75628,
+      -62.57468
+     ],
+     [
+      78.3575,
+      -62.72737
+     ],
+     [
+      79.22033,
+      -58.66805
+     ],
+     [
+      78.93494,
+      -58.59557
+     ],
+     [
+      78.65612,
+      -58.50093
+     ],
+     [
+      78.38558,
+      -58.38469
+     ],
+     [
+      78.125,
+      -58.2476
+     ],
+     [
+      77.87598,
+      -58.09047
+     ],
+     [
+      77.64005,
+      -57.9143
+     ],
+     [
+      77.41867,
+      -57.72015
+     ],
+     [
+      77.21321,
+      -57.50924
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Hub5_5JawSk",
+    "profiles": [
+     {
+      "point": [
+       85.825,
+       -55.0
+      ]
+     },
+     {
+      "point": [
+       77.0875,
+       -49.955402022955646
+      ]
+     },
+     {
+      "point": [
+       77.08749999999999,
+       -60.044597977044354
+      ]
+     }
+    ],
+    "distance": "5.000000 mm",
+    "operation": "join",
+    "targets": [
+     "Hub5_5"
+    ],
+    "name": "Hub5_5Jaws"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     80,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Hub5_5Bore",
+    "targets": [
+     "Hub5_5"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     82.075,
+     -57.875,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "5.750000 mm",
+    "height": "7.000000 mm",
+    "operation": "join",
+    "name": "Hub5_5DFlat",
+    "targets": [
+     "Hub5_5"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.500000 mm",
+    "height": "6.925000 mm",
+    "base": [
+     82.075,
+     -55,
+     3.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "Hub5_5SetScrew",
+    "targets": [
+     "Hub5_5"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "10.000000 mm",
+    "height": "48.250000 mm",
+    "base": [
+     110,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "new",
+    "name": "PropTubeBody",
+    "body_name": "PropTube"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "5.150000 mm",
+    "height": "48.250000 mm",
+    "base": [
+     110,
+     -55,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "PropTubeBore",
+    "targets": [
+     "PropTube"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     112.075,
+     -57.875,
+     0
+    ],
+    "length": "1.500000 mm",
+    "width": "5.750000 mm",
+    "height": "48.250000 mm",
+    "operation": "join",
+    "name": "PropTubeDFlat",
+    "targets": [
+     "PropTube"
+    ]
+   }
+  }
+ ]
+}
