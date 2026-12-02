@@ -16,7 +16,7 @@ Print details are on [Printing](Printing.md).
 | Frame rails (3 pieces per side) + 4 crossmembers | 1 | `scripts/gen_frame.py` | `cad/solidcraft/parts/frame_rails.sc`, `parts/frame_crossmembers.sc`; frame + driveline fit check `cad/solidcraft/frame_assembly.sc` | `export/print/frame_rails.3mf`, `frame_crossmembers.3mf` | Designed, interference-checked with the driveline; rails get more holes from later parts |
 | Wheel rims (10 identical), rear hubs, TPU tires (8 drive, 2 steer) | 1 | `scripts/gen_wheels.py` | `cad/solidcraft/parts/wheel_rims.sc`, `wheel_hubs.sc`, `tires_drive.sc`, `tires_steer.sc`; wheel-end fit check `cad/solidcraft/wheel_assembly.sc` | `export/print/wheel_rims.3mf`, `wheel_hubs.3mf`, `tires_drive.3mf`, `tires_steer.3mf` | Designed, interference-checked on a rear axle; front hubs come with the steering |
 | Battery box | 1 | — | — | — | Planned |
-| Front axle + steering | 2 | — | — | — | Planned |
+| Front axle beam, 2 knuckles, 2 front hubs + caps + spacers, tie rod, drag link, servo crossmember | 2 | `scripts/gen_front_axle.py` | `cad/solidcraft/parts/front_axle.sc`, `parts/steering_parts.sc`; fit checks `cad/solidcraft/front_axle_assembly.sc`, `front_axle_lock_left.sc`, `front_axle_lock_right.sc` | `export/print/front_axle.3mf`, `steering_parts.3mf` | Designed, interference-checked straight and at both full locks |
 | Electronics mounts | 3 | — | — | — | Planned |
 | Hood, cab, sleeper, tanks, steps | 4 | — | — | — | Planned |
 | Fifth wheel | 5 | — | — | — | Planned |

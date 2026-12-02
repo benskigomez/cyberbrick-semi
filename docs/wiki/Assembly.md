@@ -111,3 +111,26 @@ handle the diff as a unit until it is in the housing.
 4. Put the inner rim on the hub, disc outward (its flange toward the housing), then the outer rim disc to disc. Line up the lug holes.
 5. Drive the 10 M2.5 × 10 screws through both discs into the hub flange, tightening across the circle like real lug nuts.
 6. **Check:** the duals turn freely, the two tires don't touch each other, and the inner tire clears the housing bell.
+
+## Front axle and steering
+
+**Parts:**
+- Front axle beam, 2 knuckles, 2 front hubs, 2 caps, 2 race spacers, tie rod, drag link, servo crossmember
+- 4 × 6700ZZ
+- 2 × M3 × 18 (kingpins)
+- 8 × M2.5 × 10 (beam brackets and servo crossmember through the rails)
+- 4 × M2.5 × 8 (2 tie rod, 2 caps)
+- 21 × M2.5 × 6 (20 lugs, drag link to knuckle)
+- 1 × M2 × 5 (horn to drag link)
+- 2 servo tab screws (VERIFY)
+
+**Steps:**
+1. Run an M3 screw through each knuckle's lower arm once to cut the thread.
+2. Slide each knuckle's fork over a beam boss and drive the M3 × 18 kingpin down through it: upper arm, boss, lower arm. The knuckle should swing freely; if it binds, ream the boss (`KP_HOLE`).
+3. Press 2 bearings into each hub. Slide the hub onto the spindle with the spacer between the inner races. Put on the cap and clamp it with an M2.5 × 8 into the spindle end. The hub should spin freely.
+4. Screw the tie rod to both lower arms with M2.5 × 8 (eyes on top of the arms). Leave the screws just loose enough for the eyes to turn.
+5. Screw the beam brackets to the front rail pieces with 4 × M2.5 × 10 from outside.
+6. Drop the servo into the crossmember (output down), screw its tabs on, and screw the crossmember between the rails with 4 × M2.5 × 10.
+7. Center the servo from the app first. Then drill the horn's hole at r 10.75 out to Ø2.2 and fit the horn pointing straight forward. Join the drag link: M2 × 5 through the horn into the drag link, and M2.5 × 6 through the drag link into the left knuckle's upper arm.
+8. Bolt the wheels on (10 × M2.5 × 6 each).
+9. **Check:** in the app, set the steering endpoints so the inside wheel reaches 30° and the servo never stalls at either lock. The wheels should point straight with the stick centered (trim it).

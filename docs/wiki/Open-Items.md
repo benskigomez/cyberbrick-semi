@@ -19,6 +19,8 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 | Heat-set insert hole (`INSERT_HOLE`), only if inserts are used | 3.6 | lids |
 | 5 mm D-shaft: across the flat (`SHAFT_FLAT`) | 4.5 | every D-bore (gears, sleeves) |
 | 6700ZZ inner-race shoulder Ø (`BRG_RACE_D`) | 12.0 (flange / collar must not touch the outer race) | sleeves, stub collars |
+| Servo tab screws: size and pilot (`SERVO_TAB_PILOT`) | M2, pilot 1.6 | servo crossmember |
+| Steering servo: does it turn the wheels on the floor with the truck's weight on them (kit 9g ≈ 1 kgf·cm, clutch slips ≈ 0.9) | test after assembly | steering |
 
 ## Decide
 
@@ -36,6 +38,7 @@ sleeves are printed: `SHAFT_BORE` / `PINION_BORE` / `SIDE_BORE` 5.15 (D-bore fit
 After the couplers are printed: `COUPLER_CLR` 0.1 (jaw-to-spider fit), `M3_PILOT` 2.5 (set screw thread).
 After the rails are printed: `RAIL_JOINT_GAP` 0.25 (halved splice fit).
 After the first tire and rim: `TIRE_STRETCH` 0.4 (tire-on-rim grip), `RIM_RIDGE_H` 0.5 (lock ridge).
+After the front axle and steering parts: `KP_HOLE` 3.2 (kingpin turning in the boss), `M2_PILOT` 1.6 (horn screw into the drag link).
 
 ## Future updates
 
@@ -44,6 +47,7 @@ Improvements to make if testing shows the need, not needed for v1.
 | Item | Why | Change |
 |---|---|---|
 | Sprung tandem | The v1 hangers are rigid; on uneven ground a wheel can lift | Walking-beam or leaf-spring hangers on a pivot between the axles, using the kit springs |
+| Stronger steering servo | If the kit 9g can't steer the loaded truck | A standard-size servo in a larger crossmember, or a longer horn radius with a matching arm; the linkage geometry is all parameters |
 | Side gear with a hub through the carrier end wall | The side gears' D-bore is only 2 mm long (the gear is thin), so it may wear loose on the axle shaft | Lengthen the side gear's bore with a hub that runs through the carrier's end wall and bearing; the carrier's axle passage and bearing seat grow to suit |
 
 ## Optional, later (Phase 7: trailer)

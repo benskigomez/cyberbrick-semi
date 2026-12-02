@@ -36,16 +36,19 @@ contents list before ordering extras.
 | Printed TPU tires Ø75 × 20 (2 front + 8 rear duals) | 10 | 20 | 0 | print | TPU filament |
 | Printed rims (`wheel_rims.3mf`, all 10 identical) | 10 | 20 | 0 | print | PETG |
 | Printed rear wheel hubs (`wheel_hubs.3mf`) | 4 | 8 | 0 | print | PETG |
-| 6700ZZ bearings 10×15×4 (11 per rear axle: 2 carrier, 4 wheel end, 2 pinion, 3 input; front axle later) | 22 | 44 | 0 | **44+** | Bambu b-ea032 |
+| 6700ZZ bearings 10×15×4 (11 per rear axle: 2 carrier, 4 wheel end, 2 pinion, 3 input; 2 per front hub) | 26 | 52 | 0 | **52+** | Bambu b-ea032 |
 | 5 mm steel D-shaft (flat 0.5 deep) for axle, pinion, input and propshaft (≈ 610 mm per tractor) | 3 × 300 mm | 5 × 300 mm | 0 | **5 rods** | common (3D-printer parts) |
 | 3 mm steel rod, spider cross pin, cut to 27.5 mm (one per diff) | 2 | 4 | 0 | **1 rod** | common |
 | Printed diff per axle: carrier A (with ring gear) + carrier B (`diff_carrier.3mf`), pinion + 2 side + 2 spider (`diff_gears.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
 | Printed axle housing upper + lower (`axle_housing.3mf`) and spur gears + sleeves (`axle_internals.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
-| M2.5×8 BHCS (axle housings: 4 each) | 8 | 16 | 0 | **1 pack** | common |
+| M2.5×8 BHCS (axle housings: 4 each; tie rod 2; front hub caps 2) | 12 | 24 | 0 | **1 pack** | common |
 | M2.5×12 BHCS (axle housing tube flanges through the hangers: 4 each) | 8 | 16 | 0 | **1 pack** | common |
-| M2.5×10 BHCS (frame: 24 for the rail splices and end crossmembers, 12 for the hangers and motor plate; wheels: 40 lug screws, 10 per rear dual) | 76 | 152 | 0 | **2 packs (100)** | common |
+| M2.5×10 BHCS (frame: 24 for the rail splices and end crossmembers, 12 for the hangers and motor plate, 8 for the front axle brackets and servo crossmember; wheels: 40 lug screws, 10 per rear dual) | 84 | 168 | 0 | **2 packs (100)** | common |
 | M3×6 screws (motor to mount plate; VERIFY thread depth) | 6 | 12 | 0 | **1 pack** | common |
 | M3×5 set screws (grub, cup point): 6 coupler hubs, 4 rear wheel hubs | 10 | 20 | 0 | **1 pack** | common |
+| M3×18 screws (kingpins) | 2 | 4 | 0 | **1 pack** | common |
+| M2.5×6 BHCS for the front wheels: 20 lug screws, 1 drag link to knuckle (from the M2.5×6 pack below) | 21 | 42 | — | — | Kit / common |
+| M2×5 screw (servo horn to drag link) + servo tab screws (usually supplied with the servo; VERIFY) | 1 + 2 | 2 + 4 | VERIFY | **1 small pack** | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
 | 4×2 mm magnets | 12–16 | 24–32 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
@@ -57,7 +60,7 @@ contents list before ordering extras.
 - Powered trailer (lights/landing gear): +1 core + 1 receiver each. None are spare with 2 remotes.
 
 ## Shopping list (beyond the Ultimate kit)
-- 2 × JGB37-520 12 V/200 rpm motors, 2 × 3S 18650 packs + a 3S charger, TPU filament, 44+ 6700ZZ bearings, 5 × 300 mm 5 mm D-shaft, M2.5×8 / ×10 / ×12 BHCS, M3×6 screws, M3×5 set screws
+- 2 × JGB37-520 12 V/200 rpm motors, 2 × 3S 18650 packs + a 3S charger, TPU filament, 52+ 6700ZZ bearings, 5 × 300 mm 5 mm D-shaft, M2.5×8 / ×10 / ×12 BHCS, M3×6 screws, M3×5 set screws, M3×18 screws (kingpins), M2×5 screws
 - 1 × 9g 180° servo
 - 6 × WS2812 LED, 2 × LED hub
 - 2 × 3×AAA battery case (XA012)

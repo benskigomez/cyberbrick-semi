@@ -17,11 +17,13 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Axle internals](#axle-internals-spur-gears-and-sleeves) | `axle_internals.3mf` | PETG | Ready once the D-shaft is measured |
 | [Driveline parts](#driveline-parts-couplers-prop-tube-motor-mount-axle-hangers) | `driveline_parts.3mf` | PETG | Wait for the motor measurements (shaft, holes, offset) |
 | [Coupler spiders](#coupler-spiders-tpu) | `coupler_spiders.3mf` | TPU | Ready |
-| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the front axle, battery box and fifth wheel add their holes |
+| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the battery box and fifth wheel add their holes (front axle holes are in) |
 | [Frame crossmembers](#frame-crossmembers) | `frame_crossmembers.3mf` | PETG | Ready |
 | [Wheel rims](#wheel-rims) | `wheel_rims.3mf` | PETG | Ready |
 | [Rear wheel hubs](#rear-wheel-hubs) | `wheel_hubs.3mf` | PETG | Ready once the D-shaft is measured |
 | [Tires](#tires-tpu) | `tires_drive.3mf`, `tires_steer.3mf` | TPU | Print one first and tune `TIRE_STRETCH` on a rim |
+| [Front axle](#front-axle) | `front_axle.3mf` | PETG | Ready (check the kingpin fit) |
+| [Steering parts](#steering-parts) | `steering_parts.3mf` | PETG | Ready; servo tab screw size VERIFY |
 
 ## Printer and general settings
 
@@ -195,8 +197,8 @@ with `COUPLER_CLR` 0.15.
 | Supports | None |
 | Plate settings | Brim 3 mm (long thin parts), or glue stick on the textured plate |
 
-**Hold this print** until the front axle, battery box and fifth wheel are designed: they add their own
-holes to the rails. The generator puts them in automatically.
+**Hold this print** until the battery box and fifth wheel are designed: they add their own
+holes to the rails (the front axle's 8 holes per front piece are already in). The generator puts them in automatically.
 
 **Check after printing:**
 - Each piece is straight (lay it on the glass or a flat table).
@@ -267,5 +269,42 @@ holes to the rails. The generator puts them in automatically.
 **Print one tire first.** It should push onto the rim seat (bore 0.4 under the seat, `TIRE_STRETCH`, TUNE)
 and its bore groove should snap over the rim's ridge. If it spins on the rim, raise `TIRE_STRETCH`; if it
 won't go on, lower it. Then print the plates.
+
+### Front axle
+
+| | |
+|---|---|
+| File | `export/print/front_axle.3mf` (generator `scripts/gen_front_axle.py`) |
+| Plate holds | The front axle beam: I-beam (8 × 7.5) with a kingpin boss (Ø9 × 10) at each end and a bracket under each rail |
+| Quantity per truck | 1 |
+| Material | PETG |
+| Layer height | 0.2 mm |
+| Walls / infill | **5 walls**, 40 % gyroid |
+| Orientation | As exported: standing on its bottom face, so the kingpin bores are vertical and round |
+| Supports | None (the bracket undersides are 45° chamfers) |
+
+**Check after printing:**
+- An M3 screw turns freely in each kingpin boss (`KP_HOLE` 3.2, TUNE) without wobble.
+- M2.5 × 10 screws thread into the 4 bracket pilots from outside the rails.
+
+### Steering parts
+
+| | |
+|---|---|
+| File | `export/print/steering_parts.3mf` (generator `scripts/gen_front_axle.py`) |
+| Plate holds | 2 knuckles (left has the drag-link arm), 2 front hubs, 2 hub caps, 2 race spacers, tie rod, drag link, servo crossmember |
+| Quantity per truck | 1 plate |
+| Material | PETG |
+| Layer height | 0.2 mm (0.12 mm for the knuckles if the spindle looks rough) |
+| Walls / infill | **5 walls**, 50 % gyroid (the knuckles and links carry all the steering load) |
+| Orientation | As exported. Knuckles lie on their front face with the spindle along the bed, so its layers run along the spindle (strong in bending) |
+| Supports | None expected. If the slicer flags the knuckle spindle's underside, use supports on the build plate only |
+
+**Check after printing:**
+- Two 6700ZZ press into each hub (bearing seats Ø15.05) and the lip between them stops both.
+- The hub with its bearings slides onto the knuckle spindle (Ø9.95) by hand.
+- An M3 screw passes the upper fork arm freely (`M3_CLEAR` 3.4) and threads into the lower arm (`M3_PILOT` 2.5).
+- The tie rod and drag link eyes pass an M2.5 screw freely; the drag link's servo-end eye takes an M2 screw (`M2_PILOT` 1.6, TUNE).
+- The servo drops into the crossmember cutout and its tabs sit flat on the plate.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

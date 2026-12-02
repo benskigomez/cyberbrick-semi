@@ -133,4 +133,25 @@ hangers, 3 couplers and the prop tube have no interference.
 
 ## Still to design
 
-Front hubs (bearing type) with the steering in Phase 2; the front wheels use the same rim.
+Nothing in the driveline. The front hubs are done with the steering (see [Steering](#front-axle-and-steering)).
+
+## Front axle and steering
+
+Generator `scripts/gen_front_axle.py`. Rigid v1, like the rear.
+
+- **Axle beam:** I-beam across the frame at wheel-center height, a kingpin boss at each end (y ±64.5),
+  and a bracket under each rail held by 2 × M2.5 × 10 through the rail.
+- **Knuckles:** real-truck layout. A fork goes around the boss and an M3 × 18 kingpin runs through it
+  (clearance in the upper arm, threaded into the lower arm). The kingpin is 8.5 inside the wheel center,
+  so the scrub radius is small; the kit servo is weak (≈ 1 kgf·cm). The spindle is printed (Ø9.95).
+- **Front hubs:** two 6700ZZ on the spindle, the same 10-lug circle as the rear (so the same rim), and
+  M2.5 × 6 lugs. The cap is clamped by an M2.5 × 8 into the spindle end, so the inner races are clamped
+  and the cap doesn't turn.
+- **Ackermann:** the tie-rod arms point at the tandem center. A tie rod behind the axle joins the lower arms.
+- **Servo:** the kit 180° servo hangs between the rails behind the axle, hidden under the hood, output down.
+  It sits on a crossmember plate. Its horn drives a drag link to the left knuckle's upper arm.
+- **Lock:** 30° on the inside wheel. The outside wheel turns 27.2° (left lock) or 33.7° (right lock);
+  the horn turns −28° / +38°. Set the servo endpoints in the app so it never pushes past this.
+- **Checked in CAD:** straight and at both full locks (`front_axle_assembly.sc`, `front_axle_lock_left.sc`,
+  `front_axle_lock_right.sc`, render `export/renders/front_axle_assembly.png`). Nothing interferes except
+  the tire-on-rim press fits.
