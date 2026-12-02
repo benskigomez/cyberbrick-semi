@@ -76,6 +76,16 @@
     "PD_HSG_W": {"value": 34, "status": "SET", "note": "power-divider housing envelope width (across): placeholder"},
     "PD_HSG_L": {"value": 30, "status": "SET", "note": "power-divider housing envelope length (along the frame): placeholder"},
     "MOTOR_OUT_BEHIND_CAB": {"value": 30, "status": "SET", "note": "motor output end this far behind the cab back (motor sits under the sleeper like a transmission)"},
-    "BATT_BOX_GAP": {"value": 2, "status": "SET", "note": "battery box inner wall clearance outside the left rail; pack stands on edge (W vertical, H across)"}
+    "BATT_BOX_GAP": {"value": 2, "status": "SET", "note": "battery box inner wall clearance outside the left rail; pack stands on edge (W vertical, H across)"},
+    "DIFF_FACE_W": {"value": 6, "status": "SET", "note": "ring/pinion face width along the cone (<= cone distance 18.8 / 3)"},
+    "SPIDER_M": {"value": 1.5, "status": "SET", "note": "diff side/spider bevel module"},
+    "SIDE_T": {"value": 14, "status": "SET", "note": "diff side gear teeth (one per axle shaft)"},
+    "SPIDER_T": {"value": 10, "status": "SET", "note": "diff spider gear teeth (2 per diff)"},
+    "SPIDER_FACE_W": {"value": 4, "status": "SET", "note": "side/spider face width (<= cone distance 12.9 / 3)"},
+    "BEVEL_PA_DEG": {"value": 20, "status": "SET", "note": "bevel pressure angle"},
+    "BEVEL_CLR": {"value": 0.15, "status": "TUNE", "note": "tooth thinning on the pitch circle (both flanks together), each bevel gear"},
+    "PINION_BORE": {"value": 5.2, "status": "VERIFY", "note": "pinion bore on its shaft (SHAFT_D + clearance); keyed later"},
+    "SIDE_BORE": {"value": 5.2, "status": "VERIFY", "note": "side gear bore for the axle shaft; keyed later"},
+    "SPIDER_BORE": {"value": 3.2, "status": "VERIFY", "note": "spider gears turn on a 3 mm steel cross pin"}
   }
 }

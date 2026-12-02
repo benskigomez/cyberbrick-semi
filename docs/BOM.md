@@ -35,6 +35,8 @@ contents list before ordering extras.
 | Printed TPU tires Ø75 × 20 (2 front + 8 rear duals) | 10 | 20 | 0 | print | TPU filament |
 | Printed rims | 10 | 20 | 0 | print | PETG |
 | 6700ZZ bearings 10×15×4 (count once the drivetrain is designed; Goral uses ~20) | ~20 | ~40 | 0 | VERIFY | Bambu b-ea032 |
+| 3 mm steel rod, spider cross pin (~20 long, VERIFY with the carrier) | 2 | 4 | 0 | **1 rod** | common |
+| Printed bevel gears: ring + pinion + 2 side + 2 spider per axle (`export/print/diff_gears.3mf` holds one of each) | 2 axles | 4 axles | 0 | print | PETG |
 | M2.5 BHCS 8–12 (rails, housings) | VERIFY | | 0 | after Phase 1 | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
