@@ -159,14 +159,14 @@
    "command": "parameters.add",
    "params": {
     "name": "HOOD_W",
-    "expression": "94 mm"
+    "expression": "150 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "HOOD_H",
-    "expression": "148 mm"
+    "expression": "157 mm"
    }
   },
   {

@@ -1012,7 +1012,7 @@
    "command": "parameters.add",
    "params": {
     "name": "BODY_EDGE_R",
-    "expression": "6 mm"
+    "expression": "10 mm"
    }
   },
   {
@@ -1034,6 +1034,13 @@
    "params": {
     "name": "CAB_WS_LEAN_DEG",
     "expression": "12 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_V",
+    "expression": "6 mm"
    }
   },
   {
@@ -1061,7 +1068,7 @@
    "command": "parameters.add",
    "params": {
     "name": "CAB_NECK_D",
-    "expression": "6.5 mm"
+    "expression": "10.5 mm"
    }
   },
   {
@@ -11969,10 +11976,182 @@
    }
   },
   {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "42.500000 mm",
+    "name": "CabBodyVLSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -63.27632,
+      -161.3
+     ],
+     [
+      -80.64219,
+      -243
+     ],
+     [
+      -23,
+      -243
+     ],
+     [
+      -23,
+      -161.3
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "CabBodyVLSk",
+    "distance": "105.000000 mm",
+    "direction": "symmetric",
+    "operation": "new",
+    "name": "CabBodyVL",
+    "body_name": "CabBodyVL"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "CabBodyVL"
+    ],
+    "matrix": [
+     0.9970840596950614,
+     -0.07630854308130895,
+     -0.000619802245252782,
+     -0.08453587997068723,
+     0.07630854308130895,
+     0.9969523166608951,
+     0.016219881543411786,
+     2.2122571671765785,
+     -0.000619802245252782,
+     -0.016219881543411786,
+     0.9998682569658337,
+     -0.01796865598430486
+    ],
+    "name": "CabBodyVLTurn"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "CabBody",
+    "tools": [
+     "CabBodyVL"
+    ],
+    "operation": "cut",
+    "name": "CabBodyVLCut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "offset": "-42.500000 mm",
+    "name": "CabBodyVRSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -63.27632,
+      -161.3
+     ],
+     [
+      -80.64219,
+      -243
+     ],
+     [
+      -23,
+      -243
+     ],
+     [
+      -23,
+      -161.3
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "CabBodyVRSk",
+    "distance": "105.000000 mm",
+    "direction": "symmetric",
+    "operation": "new",
+    "name": "CabBodyVR",
+    "body_name": "CabBodyVR"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "CabBodyVR"
+    ],
+    "matrix": [
+     0.9970840596950614,
+     0.07630854308130895,
+     -0.000619802245252782,
+     -0.08453587997068723,
+     -0.07630854308130895,
+     0.9969523166608951,
+     -0.016219881543411786,
+     -2.2122571671765785,
+     -0.000619802245252782,
+     0.016219881543411786,
+     0.9998682569658337,
+     -0.01796865598430486
+    ],
+    "name": "CabBodyVRTurn"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "CabBody",
+    "tools": [
+     "CabBodyVR"
+    ],
+    "operation": "cut",
+    "name": "CabBodyVRCut"
+   }
+  },
+  {
    "command": "solid.fillet",
    "params": {
     "edges": [
      [
+      -120.22692309678075,
+      75.0,
+      228
+     ],
+     [
+      -120.22692309678075,
+      -75.0,
+      228
+     ],
+     [
       -157.0,
       75.0,
       156.25
@@ -11983,47 +12162,22 @@
       156.25
      ],
      [
-      -117.22692309678075,
-      75.0,
-      228.0
-     ],
-     [
-      -117.22692309678075,
-      -75.0,
-      228.0
-     ],
-     [
-      -70.22692309678075,
-      75.0,
-      194.0
-     ],
-     [
-      -70.22692309678075,
-      -75.0,
-      194.0
-     ],
-     [
-      -63.0,
-      75.0,
-      122.25
-     ],
-     [
-      -63.0,
-      -75.0,
-      122.25
-     ],
-     [
       -157.0,
       0.0,
       228
      ],
      [
-      -77.4538461935615,
-      0.0,
-      228
+      -76.36508486186626,
+      75.0,
+      194.65
+     ],
+     [
+      -76.36508486186626,
+      -75.0,
+      194.65
      ]
     ],
-    "radius": "6.000000 mm",
+    "radius": "10.000000 mm",
     "body": "CabBody",
     "name": "CabBodyRound"
    }
@@ -12049,12 +12203,12 @@
    "params": {
     "corner": [
      -158.0,
-     -66.5,
+     -62.5,
      83.5
     ],
     "length": "4.000000 mm",
-    "width": "133.000000 mm",
-    "height": "136.000000 mm",
+    "width": "125.000000 mm",
+    "height": "132.000000 mm",
     "operation": "cut",
     "name": "CabBodyNeckOpen",
     "targets": [
@@ -12154,7 +12308,7 @@
       228
      ]
     ],
-    "radius": "6.000000 mm",
+    "radius": "10.000000 mm",
     "body": "Sleeper",
     "name": "SleeperRound"
    }
@@ -12180,12 +12334,12 @@
    "params": {
     "corner": [
      -164.0,
-     -66.5,
+     -62.5,
      83.5
     ],
     "length": "4.000000 mm",
-    "width": "133.000000 mm",
-    "height": "136.000000 mm",
+    "width": "125.000000 mm",
+    "height": "132.000000 mm",
     "operation": "cut",
     "name": "SleeperNeckOpen",
     "targets": [
@@ -12210,12 +12364,12 @@
    "params": {
     "corner": [
      -162.0,
-     66.5,
+     62.5,
      84.5
     ],
     "length": "6.000000 mm",
     "width": "2.000000 mm",
-    "height": "137.000000 mm",
+    "height": "133.000000 mm",
     "operation": "join",
     "name": "CabBodyNeckL",
     "targets": [
@@ -12228,12 +12382,12 @@
    "params": {
     "corner": [
      -162.0,
-     -68.5,
+     -64.5,
      84.5
     ],
     "length": "6.000000 mm",
     "width": "2.000000 mm",
-    "height": "137.000000 mm",
+    "height": "133.000000 mm",
     "operation": "join",
     "name": "CabBodyNeckR",
     "targets": [
@@ -12246,11 +12400,11 @@
    "params": {
     "corner": [
      -162.0,
-     -68.5,
-     219.5
+     -64.5,
+     215.5
     ],
     "length": "6.000000 mm",
-    "width": "137.000000 mm",
+    "width": "129.000000 mm",
     "height": "2.000000 mm",
     "operation": "join",
     "name": "CabBodyNeckTop",
@@ -12263,7 +12417,7 @@
    "command": "sketch.create",
    "params": {
     "plane": "XZ",
-    "offset": "34.250000 mm",
+    "offset": "32.250000 mm",
     "name": "CabBodyWsLSk"
    }
   },
@@ -12299,20 +12453,52 @@
    "command": "solid.extrude",
    "params": {
     "sketch": "CabBodyWsLSk",
-    "distance": "64.500000 mm",
+    "distance": "60.500000 mm",
     "direction": "symmetric",
-    "operation": "cut",
+    "operation": "new",
     "name": "CabBodyWsL",
-    "targets": [
-     "CabBody"
-    ]
+    "body_name": "CabBodyWsL"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "CabBodyWsL"
+    ],
+    "matrix": [
+     0.9970840596950614,
+     -0.07630854308130895,
+     -0.000619802245252782,
+     -0.08453587997068723,
+     0.07630854308130895,
+     0.9969523166608951,
+     0.016219881543411786,
+     2.2122571671765785,
+     -0.000619802245252782,
+     -0.016219881543411786,
+     0.9998682569658337,
+     -0.01796865598430486
+    ],
+    "name": "CabBodyWsLTurn"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "CabBody",
+    "tools": [
+     "CabBodyWsL"
+    ],
+    "operation": "cut",
+    "name": "CabBodyWsLCut"
    }
   },
   {
    "command": "sketch.create",
    "params": {
     "plane": "XZ",
-    "offset": "-34.250000 mm",
+    "offset": "-32.250000 mm",
     "name": "CabBodyWsRSk"
    }
   },
@@ -12348,13 +12534,45 @@
    "command": "solid.extrude",
    "params": {
     "sketch": "CabBodyWsRSk",
-    "distance": "64.500000 mm",
+    "distance": "60.500000 mm",
     "direction": "symmetric",
-    "operation": "cut",
+    "operation": "new",
     "name": "CabBodyWsR",
-    "targets": [
-     "CabBody"
-    ]
+    "body_name": "CabBodyWsR"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "CabBodyWsR"
+    ],
+    "matrix": [
+     0.9970840596950614,
+     0.07630854308130895,
+     -0.000619802245252782,
+     -0.08453587997068723,
+     -0.07630854308130895,
+     0.9969523166608951,
+     -0.016219881543411786,
+     -2.2122571671765785,
+     -0.000619802245252782,
+     0.016219881543411786,
+     0.9998682569658337,
+     -0.01796865598430486
+    ],
+    "name": "CabBodyWsRTurn"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "CabBody",
+    "tools": [
+     "CabBodyWsR"
+    ],
+    "operation": "cut",
+    "name": "CabBodyWsRCut"
    }
   },
   {
@@ -12370,7 +12588,7 @@
    "params": {
     "points": [
      [
-      -84.45385,
+      -94.45385,
       -228
      ],
      [
@@ -12390,7 +12608,7 @@
       -226.0
      ],
      [
-      -84.45385,
+      -94.45385,
       -226.0
      ]
     ],
@@ -12427,23 +12645,23 @@
    "params": {
     "points": [
      [
-      -149.0,
+      -146.0,
       -92.0
      ],
      [
-      -71,
+      -75,
       -92.0
      ],
      [
-      -71,
+      -75,
       -160
      ],
      [
-      -82.05294,
+      -92.05294,
       -212.0
      ],
      [
-      -149.0,
+      -146.0,
       -212.0
      ]
     ],
@@ -12480,23 +12698,23 @@
    "params": {
     "points": [
      [
-      -148.2,
+      -145.2,
       -92.8
      ],
      [
-      -71.8,
+      -75.8,
       -92.8
      ],
      [
-      -71.8,
-      -159.91592
+      -75.8,
+      -159.87217
      ],
      [
-      -82.70077,
+      -92.63251,
       -211.2
      ],
      [
-      -148.2,
+      -145.2,
       -211.2
      ]
     ],
@@ -12631,7 +12849,7 @@
    "params": {
     "points": [
      [
-      -143.0,
+      -140.0,
       -166.0
      ],
      [
@@ -12643,7 +12861,7 @@
       -206.0
      ],
      [
-      -143.0,
+      -140.0,
       -206.0
      ]
     ],
@@ -12684,11 +12902,11 @@
       -166.0
      ],
      [
-      -78.27534,
+      -88.27534,
       -166.0
      ],
      [
-      -86.7776,
+      -96.7776,
       -206.0
      ],
      [
@@ -12778,23 +12996,23 @@
    "params": {
     "points": [
      [
-      -149.0,
+      -146.0,
       -92.0
      ],
      [
-      -71,
+      -75,
       -92.0
      ],
      [
-      -71,
+      -75,
       -160
      ],
      [
-      -82.05294,
+      -92.05294,
       -212.0
      ],
      [
-      -149.0,
+      -146.0,
       -212.0
      ]
     ],
@@ -12831,23 +13049,23 @@
    "params": {
     "points": [
      [
-      -148.2,
+      -145.2,
       -92.8
      ],
      [
-      -71.8,
+      -75.8,
       -92.8
      ],
      [
-      -71.8,
-      -159.91592
+      -75.8,
+      -159.87217
      ],
      [
-      -82.70077,
+      -92.63251,
       -211.2
      ],
      [
-      -148.2,
+      -145.2,
       -211.2
      ]
     ],
@@ -12982,7 +13200,7 @@
    "params": {
     "points": [
      [
-      -143.0,
+      -140.0,
       -166.0
      ],
      [
@@ -12994,7 +13212,7 @@
       -206.0
      ],
      [
-      -143.0,
+      -140.0,
       -206.0
      ]
     ],
@@ -13035,11 +13253,11 @@
       -166.0
      ],
      [
-      -78.27534,
+      -88.27534,
       -166.0
      ],
      [
-      -86.7776,
+      -96.7776,
       -206.0
      ],
      [

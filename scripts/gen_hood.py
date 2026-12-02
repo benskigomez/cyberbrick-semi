@@ -1,5 +1,5 @@
-"""Body: classic square hood with a vertical-bar grille, separate elliptical fenders with twin-lamp headlight
-pods, on 4 magnet pads
+"""Body: classic hood as wide as the cab, with a vertical-bar grille and twin-lamp headlight pods, separate
+elliptical fenders, on 4 magnet pads
 -> cad/solidcraft/hood.json (print plate: hood standing on its rear face, both fenders on their inner faces, 4 pads)
    hood_assembly.json, hood_lock_left.json, hood_lock_right.json (vehicle-frame fit checks: front frame, front axle
    and steering straight / at full left / right lock, cab shell, hood, fenders, pads)
@@ -7,18 +7,19 @@ pods, on 4 magnet pads
 
 Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 
-Hood: a 94-wide hollow 2 mm box from the cab front (0.5 gap) to the grille at x 60, top 148 at the cowl and
-145 at the front, top edges and nose rounded. Its side walls run down to z 70; the end walls are notched over
-the rails and hood pads (the bumper hides the front notch). Grille: a surround standing 2 proud of the front
-face with 23 vertical slots cut through the wall inside it (generic, no brand shape).
+Hood: a 150-wide (as wide as the cab) hollow 2 mm box from the cab front (0.5 gap) to the grille at x 60, top
+157 at the cowl (just under the windshield) and 154 at the front, its top edges and corners rounded r 12. The
+side walls run down to z 70 with the wheel arches cut through them (the tyres sit partly under the hood); the
+end walls are notched over the rails and hood pads (the bumper hides the front notch). Grille: a surround
+standing 2 proud of the front face with vertical slots cut through the wall inside it (generic, no brand shape).
 
-Fenders: like real bolt-on fenders, separate parts glued to the hood sides. Side profile: an ellipse about
-the front axle (65.5 long, 80 high: crown 117.5, sweeping down to the grille and to the step box), cut at
-z 70, with the r 46 wheel arch. The crown rolls over to the outer side with an r 10 round. Solid (print with
-sparse infill), so they print on their flat inner face with no supports.
+Headlights: a pod on the hood front each side of the grille with twin rectangular lamp windows and a light
+cavity; one WS2812 bead glued inside the hood behind a hole in the front wall lights both lamps.
 
-Headlights: a pod on each fender nose with twin rectangular lamp windows; one WS2812 bead in the cavity
-behind them lights both. The bead goes in through a square channel from the fender bottom.
+Fenders: like real bolt-on fenders, separate parts glued to the hood sides. Side profile: an ellipse about the
+front axle (70 long, 62.5 high: crown 100, sweeping down to the grille and the step box), cut at z 70, with the
+r 46 wheel arch; the crown rolls over to the outer side with an r 8 round. Solid (print with sparse infill),
+so they print on their flat inner face with no supports.
 
 Mounting: 2 bars inside the hood at y +-33 carry 4 magnets onto 4 identical pads screwed to the rail tops
 (front crossmember and steering servo crossmember flange-top pilots). Lift the hood (with its fenders)
@@ -39,9 +40,9 @@ E = H.E
 NAMES = list(dict.fromkeys(GB.NAMES + [
     "HOOD_W", "HOOD_H", "HOOD_X1", "HOOD_H_FRONT", "HOOD_Z0", "HOOD_NOTCH_Z", "HOOD_NOTCH_Y", "HOOD_BAR_Z0",
     "HOOD_EDGE_R", "FENDER_Y1", "FENDER_A", "FENDER_B", "FENDER_Z0", "FENDER_ARCH_R", "FENDER_EDGE_R", "GRILLE_W",
-    "GRILLE_Z0", "GRILLE_Z1", "GRILLE_FRAME", "GRILLE_PROUD", "GRILLE_SLOT", "GRILLE_PITCH", "HL_POD_X0", "HL_POD_X1",
+    "GRILLE_Z0", "GRILLE_Z1", "GRILLE_FRAME", "GRILLE_PROUD", "GRILLE_SLOT", "GRILLE_PITCH", "HL_POD_D",
     "HL_POD_Y0", "HL_POD_Y1", "HL_POD_Z0", "HL_POD_Z1", "HL_LAMP_W", "HL_LAMP_H", "HL_LAMP_Y0", "HL_LAMP_Y1",
-    "HL_WALL", "HL_CHANNEL", "HOOD_MAG_Y", "HOOD_PAD_L", "HOOD_PAD_Y1", "STEER_LOCK_DEG"]))
+    "HL_WALL", "LED_POCKET", "HOOD_MAG_Y", "HOOD_PAD_L", "HOOD_PAD_Y1", "STEER_LOCK_DEG"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz, offset, area, kf, turn = GB.prism_xz, GB.offset, GB.area, GB.kf, GB.turn
 
@@ -65,15 +66,17 @@ AR = P["FENDER_ARCH_R"]
 FR = P["FENDER_EDGE_R"]
 FX_END = FA_ * math.sqrt(1 - ((FZ0 - WCZ) / FB) ** 2)  # ellipse meets the fender bottom at x +-FX_END
 ARCH_X = math.sqrt(AR ** 2 - (FZ0 - WCZ) ** 2)
-# headlight pods
-PX0, PX1, PY0, PY1, PZ0, PZ1 = (P[k] for k in ("HL_POD_X0", "HL_POD_X1", "HL_POD_Y0", "HL_POD_Y1", "HL_POD_Z0", "HL_POD_Z1"))
-HLW, CH = P["HL_WALL"], P["HL_CHANNEL"]
+# headlight pods on the hood front (x: back face inside the front wall, past the corner round)
+PD = P["HL_POD_D"]
+PY0, PY1, PZ0, PZ1 = (P[k] for k in ("HL_POD_Y0", "HL_POD_Y1", "HL_POD_Z0", "HL_POD_Z1"))
+PX0, PX1 = XF - T - 3, XF + PD                     # back face reaches past the corner round's set-back
+HLW = P["HL_WALL"]
 LAMPS = (P["HL_LAMP_Y0"], P["HL_LAMP_Y1"])
 LW, LH = P["HL_LAMP_W"], P["HL_LAMP_H"]
 LZ = (PZ0 + PZ1) / 2
-CAV = (PX0 + 2, PX1 - 2, PY0 + HLW, PY1 - HLW, PZ0 + HLW, PZ1 - HLW)
-CHX = (PX0 + 2, PX0 + 2 + CH)
-CHY = ((PY0 + PY1) / 2 - CH / 2, (PY0 + PY1) / 2 + CH / 2)
+CAV = (XF, PX1 - HLW, PY0 + HLW, PY1 - HLW, PZ0 + HLW, PZ1 - HLW)
+BEAD = P["LED_POCKET"]                              # square hole through the front wall for the bead's light
+BEAD_Y = (PY0 + PY1) / 2
 # grille
 GW, GZ0, GZ1, GF, GP = P["GRILLE_W"], P["GRILLE_Z0"], P["GRILLE_Z1"], P["GRILLE_FRAME"], P["GRILLE_PROUD"]
 GS, GPI = P["GRILLE_SLOT"], P["GRILLE_PITCH"]
@@ -86,6 +89,18 @@ SCREW_Y = FA.HOOD_PILOTS[0][1]
 PAD_L, PAD_Y0, PAD_Y1 = P["HOOD_PAD_L"], FA.PLY - FA.WEB_T, P["HOOD_PAD_Y1"]
 ZP0, ZP1 = FA.CMZ1 + 1, BZ0                         # pads on the rail tops (82), up to the bar bottoms
 MAG_R, MAG_DEP = GB.MAG_R, GB.MAG_DEP
+
+
+def pod_fill():
+    """Pod volume behind the hood front face: into the void behind the wall, plus the corner round's set-back."""
+    n, a = 400, 0.0
+    dy = (PY1 - PY0) / n
+    for i in range(n):
+        y = PY0 + (i + 0.5) * dy
+        d = y - (HWC - R)
+        back = 0.0 if d <= 0 else R - math.sqrt(max(R * R - d * d, 0.0))
+        a += (XF - PX0 - T + back) * dy
+    return a * (PZ1 - PZ0)
 
 
 def top_in(x):
@@ -114,6 +129,12 @@ def hood():
     inner = offset(CENTER, [T, T, T, 0.0])
     v = area(CENTER) * 2 * HWC - 2 * sides * k - (2 * HWC - 2 * R) * R * R * kf(phi)
     v -= area(inner) * (2 * HWC - 2 * T) - 2 * sides * ki - (2 * HWC - 2 * R) * (R - T) ** 2 * kf(phi)
+    # wheel arches through the side walls (the tyres sit partly under the hood)
+    seg = AR ** 2 * math.acos((HZ0 - WCZ) / AR) - (HZ0 - WCZ) * math.sqrt(AR ** 2 - (HZ0 - WCZ) ** 2)
+    for s, sg in (("L", 1), ("R", -1)):
+        c.append(cyl(f"{nm}Arch{s}", [0, sg * (HWC - T - 1) if sg > 0 else -HWC - 1, WCZ], Y, 2 * AR, T + 2, op="cut",
+                     target=nm))
+        v -= T * seg
     # end-wall notches over the rails
     c.append(box(f"{nm}NotchF", XF - T - 1, XF + 1, -NY, NY, HZ0 - 1, NZ, op="cut", target=nm))
     c.append(box(f"{nm}NotchR", XR - 1, XR + T + 1, -NY, NY, HZ0 - 1, NZ, op="cut", target=nm))
@@ -127,6 +148,24 @@ def hood():
         ya = y0 + i * GPI
         c.append(box(f"{nm}Slot{i}", XF - T - 1, XF + 0.5, ya, ya + GS, GZ0 + GF + 1, GZ1 - GF - 1, op="cut", target=nm))
         v -= T * GS * (GZ1 - GZ0 - 2 * GF - 2)
+    # headlight pods: twin lamp windows into a light cavity; the bead's light comes through the front wall
+    for s, sg in (("L", 1), ("R", -1)):
+        ya, yb = sorted((sg * PY0, sg * PY1))
+        c.append(box(f"{nm}Pod{s}", PX0, PX1, ya, yb, PZ0, PZ1, target=nm))
+        v += PD * (PY1 - PY0) * (PZ1 - PZ0) + pod_fill()
+        cx0, cx1, cy0, cy1, cz0, cz1 = CAV
+        ca, cb = sorted((sg * cy0, sg * cy1))
+        c.append(box(f"{nm}Cavity{s}", cx0, cx1, ca, cb, cz0, cz1, op="cut", target=nm))
+        v -= (cx1 - cx0) * (cy1 - cy0) * (cz1 - cz0)
+        for i, ly in enumerate(LAMPS):
+            y = sg * ly
+            c.append(box(f"{nm}Lamp{s}{i}", cx1 - 0.5, PX1 + 1, y - LW / 2, y + LW / 2, LZ - LH / 2, LZ + LH / 2,
+                         op="cut", target=nm))
+            v -= HLW * LW * LH
+        y = sg * BEAD_Y
+        c.append(box(f"{nm}BeadHole{s}", PX0 - 0.5, XF + 0.5, y - BEAD / 2, y + BEAD / 2, LZ - BEAD / 2,
+                     LZ + BEAD / 2, op="cut", target=nm))
+        v -= (XF - PX0) * BEAD * BEAD
     # magnet bars with a rib up to the hood top
     rib = [(XR + 1, BZ1 - 0.5), (XR + 1, top_in(XR + 1) + 1), (XF - 12, top_in(XF - 12) + 1), (XF - 12, BZ1 - 0.5)]
     for s, sg in (("L", 1), ("R", -1)):
@@ -180,27 +219,10 @@ def fender(side):
     c.append({"command": "solid.fillet", "params": {"edges": [[0.0, sg * FY1, WCZ + FB]], "radius": E(FR), "body": nm,
                                                     "name": f"{nm}Round"}})
     v = fender_area() * (FY1 - FY0) - ellipse_len(-FX_END, FX_END) * FR * FR * (1 - math.pi / 4)
-    # headlight pod, light cavity, lamp windows, bead channel
-    ya, yb = sorted((sg * PY0, sg * PY1))
-    c.append(box(f"{nm}Pod", PX0, PX1, ya, yb, PZ0, PZ1, target=nm))
-    n, dx, ov = 2000, (PX1 - PX0) / 2000, 0.0
-    for i in range(n):
-        x = PX0 + (i + 0.5) * dx
-        ov += min(max(z_ell(x) - PZ0, 0.0), PZ1 - PZ0) * dx
-    v += ((PX1 - PX0) * (PZ1 - PZ0) - ov) * (PY1 - PY0)
-    cx0, cx1, cy0, cy1, cz0, cz1 = CAV
-    ca, cb = sorted((sg * cy0, sg * cy1))
-    c.append(box(f"{nm}Cavity", cx0, cx1, ca, cb, cz0, cz1, op="cut", target=nm))
-    v -= (cx1 - cx0) * (cy1 - cy0) * (cz1 - cz0)
-    for i, ly in enumerate(LAMPS):
-        y = sg * ly
-        c.append(box(f"{nm}Lamp{i}", cx1 - 0.5, PX1 + 1, y - LW / 2, y + LW / 2, LZ - LH / 2, LZ + LH / 2, op="cut",
-                     target=nm))
-        v -= (PX1 - cx1) * LW * LH
-    ha, hb = sorted((sg * CHY[0], sg * CHY[1]))
-    c.append(box(f"{nm}Channel", CHX[0], CHX[1], ha, hb, FZ0 - 1, cz0 + 0.5, op="cut", target=nm))
-    v -= CH * CH * (cz0 - FZ0)
     return nm, c, v
+
+
+# ---------------- pads ----------------    return nm, c, v
 
 
 # ---------------- pads ----------------
@@ -244,19 +266,19 @@ def checks():
     for z in [FZ0 + 0.5 * i for i in range(int((WCZ + ro - FZ0) / 0.5) + 1)]:
         hx = math.sqrt(max(ro ** 2 - (z - WCZ) ** 2, 0.0))
         assert math.hypot(hx, dy) + 2.0 < math.sqrt(AR ** 2 - (z - WCZ) ** 2), f"tire hits the arch at z {z}"
-        # the tire's inner face, turned to full lock, stays clear of the hood side wall
-        d_in = FA.KY - (FA.YW - P["TIRE_W"] / 2)
-        assert FA.KY - (hx * math.sin(th) + d_in * math.cos(th)) > HWC + 2, f"tire hits the hood side at z {z}"
+        # the arch runs through the hood side walls too, so the tyre under the hood only has to clear the bars and
+        # pads (z >= HOOD_BAR_Z0 - 2.5 = pad tops at 84.5 - 2.5): the tyre top is 75
+    assert WCZ + ro + 3 < ZP0
     assert WCZ + AR + 1 < WCZ + FB - FR and FX_END <= XF + 0.01 and -FX_END > XR
     # fender crown under the hood top; front end over the arch meets the skirt
     assert WCZ + FB < HHF - R and ARCH_X < FX_END - 10
     # grille on the flat front face
     assert GW / 2 < HWC - R - 0.5 and GZ1 < HHF - R and GZ0 > NZ + 1
-    # pod: lamps inside the cavity outline, channel inside the fender and under the pod, pod over the fender nose
+    # pods: lamps inside the cavity outline, beside the grille, inside the hood width, over the notch
     for ly in LAMPS:
         assert CAV[2] <= ly - LW / 2 and ly + LW / 2 <= CAV[3] and CAV[4] <= LZ - LH / 2 and LZ + LH / 2 <= CAV[5]
-    assert z_ell(CHX[1]) > PZ0 and CHX[1] <= CAV[1] and CHY[0] >= CAV[2] and CHY[1] <= CAV[3]
-    assert z_ell(PX0) >= PZ1 - 1 and PY1 < FY1 - FR and PY0 > FY0 + 1
+    assert PY0 > GW / 2 + 1 and PY1 < HWC - 1 and PY0 > NY and PZ1 < GZ1
+    assert BEAD_Y - BEAD / 2 >= CAV[2] and BEAD_Y + BEAD / 2 <= CAV[3] and BEAD < CAV[5] - CAV[4]
     # magnets on the pads, clear of the screw heads, under the hood bars; pads under the end-wall notch
     assert MY - MAG_R > SCREW_Y + 2.5 and MY + MAG_R < PAD_Y1 - 0.5 and MY + BAR_W / 2 < HWC - T
     for x, _ in PADS:
@@ -264,7 +286,8 @@ def checks():
     assert PAD_Y1 < NY and NZ > ZP1 + 1 and NY < HWC - T - 1
     assert PAD_Y0 > P["SERVO_TAB_L"] / 2
     # print bed
-    assert XF - XR <= P["PRINT_BED"] and 2 * HWC + 2 * (2 * FX_END + PX1 - FX_END) <= 2 * P["PRINT_BED"]
+    assert XF + PD - XR <= P["PRINT_BED"] and 2 * HWC + 20 <= P["PRINT_BED"]
+    assert 10 + HH - HZ0 + 12 + 2 * (WCZ + FB - FZ0) + 8 + 10 <= P["PRINT_BED"] and 2 * FX_END + 22 + 72 <= P["PRINT_BED"]
 
 
 def plate():
@@ -274,15 +297,15 @@ def plate():
     # hood on its rear face: (x, y, z) -> (y + 10 + HWC, z - HZ0 + 10, x - XR)
     c.append(mv("Hood", [0, 1, 0, 10 + HWC, 0, 0, 1, 10 - HZ0, 1, 0, 0, -XR]))
     # fenders on their inner faces, beside the hood
-    fx = 10 + 2 * HWC + 12
-    c.append(mv("FenderL", [-1, 0, 0, fx + PX1, 0, 0, 1, 10 - FZ0, 0, 1, 0, -FY0]))
-    c.append(mv("FenderR", [1, 0, 0, fx + FX_END, 0, 0, 1, 70 - FZ0, 0, -1, 0, -FY0]))
+    fy = 10 + HH - HZ0 + 12                         # fenders in rows below the hood
+    c.append(mv("FenderL", [-1, 0, 0, 10 + FX_END, 0, 0, 1, fy - FZ0, 0, 1, 0, -FY0]))
+    c.append(mv("FenderR", [1, 0, 0, 10 + FX_END, 0, 0, 1, fy + WCZ + FB - FZ0 + 8 - FZ0, 0, -1, 0, -FY0]))
     pc, pv, names = pads()
     c += pc
     for i, (n, x0, sg) in enumerate(names):
-        tx = 10 + 18 * i + PAD_L / 2
-        m = [1, 0, 0, tx - x0, 0, 1, 0, 130 - PAD_Y0, 0, 0, 1, -ZP0] if sg > 0 else \
-            [-1, 0, 0, tx + x0, 0, -1, 0, 130 - PAD_Y0, 0, 0, 1, -ZP0]
+        tx = 2 * FX_END + 22 + 18 * i + PAD_L / 2
+        m = [1, 0, 0, tx - x0, 0, 1, 0, fy - PAD_Y0, 0, 0, 1, -ZP0] if sg > 0 else \
+            [-1, 0, 0, tx + x0, 0, -1, 0, fy - PAD_Y0, 0, 0, 1, -ZP0]
         c.append(mv(n, m))
     return c, vh, vf, pv
 

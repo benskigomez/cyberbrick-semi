@@ -33,7 +33,7 @@ H = FA.H
 E = H.E
 NAMES = list(dict.fromkeys(EB.NAMES + [
     "BODY_W", "FRONT_OVERHANG", "BBC", "CAB_L", "SLEEPER_L", "CAB_ROOF_H", "BODY_WALL", "BODY_EDGE_R", "CAB_WS_Z0",
-    "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_VISOR_L", "CAB_VISOR_D", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
+    "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_WS_V", "CAB_VISOR_L", "CAB_VISOR_D", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
     "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz = FW.prism_xz
@@ -102,10 +102,43 @@ def kf(phi):
     return math.tan(phi / 2) - phi / 2
 
 
+# ---- 2-pane windshield: each half of the glass plane turned about the centre-post line (in the plane) ----
+_L = math.hypot(X_WT - X_CF, ZR - WZ0)
+UX, UZ = (X_WT - X_CF) / _L, (ZR - WZ0) / _L       # windshield direction, up the glass
+SV = P["CAB_WS_V"]
+TA = SV * UZ / HW                                   # tan of the pane turn
+ALPHA = math.atan(TA)
+ZC = WZ0 + 1.3                                      # tool bottom: keeps the cut on the glass at the centre post
+
+
+def plane_x(y, z):
+    """x of the windshield pane surface at (y, z)."""
+    return x_ws(z) - abs(y) * TA / UZ
+
+
+def ws_rot(beta):
+    """Rotation by beta about the centre-post line (through (X_CF, 0, WZ0) along the glass), as a 3x4 matrix."""
+    u = (UX, 0.0, UZ)
+    cb, sb = math.cos(beta), math.sin(beta)
+    K = [[0, -u[2], u[1]], [u[2], 0, -u[0]], [-u[1], u[0], 0]]
+    Rm = [[cb * (i == j) + sb * K[i][j] + (1 - cb) * u[i] * u[j] for j in range(3)] for i in range(3)]
+    A = (X_CF, 0.0, WZ0)
+    tv = [A[i] - sum(Rm[i][j] * A[j] for j in range(3)) for i in range(3)]
+    return [Rm[0][0], Rm[0][1], Rm[0][2], tv[0], Rm[1][0], Rm[1][1], Rm[1][2], tv[1], Rm[2][0], Rm[2][1], Rm[2][2], tv[2]]
+
+
+def on_pane(name, pts, y0, y1, sg, target):
+    """An (x, z) slab drawn on the flat glass plane, turned onto the left (sg 1) or right pane, then cut."""
+    return prism_xz(name, pts, y0, y1, "new", name) + [
+        {"command": "solid.move", "params": {"bodies": [name], "matrix": ws_rot(sg * ALPHA), "name": f"{name}Turn"}},
+        {"command": "solid.combine", "params": {"target": target, "tools": [name], "operation": "cut",
+                                                "name": f"{name}Cut"}}]
+
+
 # ---- side detail (x, z) polygons, on both sides ----
-DOOR = [(-149.0, 92.0), (X_CF - 8, 92.0), (X_CF - 8, WZ0), (x_ws(212) - 8, 212.0), (-149.0, 212.0)]
-DOOR_WIN = [(-143.0, 166.0), (-111.0, 166.0), (-111.0, 206.0), (-143.0, 206.0)]
-VENT_WIN = [(-107.0, 166.0), (x_ws(166) - 14, 166.0), (x_ws(206) - 14, 206.0), (-107.0, 206.0)]
+DOOR = [(-146.0, 92.0), (X_CF - 12, 92.0), (X_CF - 12, WZ0), (plane_x(HW, 212) - 12, 212.0), (-146.0, 212.0)]
+DOOR_WIN = [(-140.0, 166.0), (-111.0, 166.0), (-111.0, 206.0), (-140.0, 206.0)]
+VENT_WIN = [(-107.0, 166.0), (plane_x(HW, 166) - 18, 166.0), (plane_x(HW, 206) - 18, 206.0), (-107.0, 206.0)]
 BAG_DOOR = [(-205.0, 92.0), (-172.0, 92.0), (-172.0, 140.0), (-205.0, 140.0)]
 SLP_WIN = [(-268.0, 178.0), (-226.0, 178.0), (-226.0, 202.0), (-268.0, 202.0)]
 GROOVES = {"Door": DOOR, "BagDoor": BAG_DOOR}
@@ -134,13 +167,42 @@ def rounded_volume(prof, trans, r, w):
     return v
 
 
+# Rounded: roof sides, rear corners, roof-rear edge, A-pillars. SolidCraft refuses the V roof-front edge (the
+# visor covers it) and cannot shell with the lower front corners rounded (they are hidden behind the hood).
+CAB_EDGE_SETS = {"full": ("roof", "rear", "roof_rear", "pillar")}
+CAB_EDGES = "full"
+
+
+def cab_outer(nm):
+    """Cab prism, its glass turned into 2 panes (a V in plan, meeting at the centre post), then rounded."""
+    tool = [(x_ws(ZC), ZC), (x_ws(ZR + 15), ZR + 15), (X_CF + 40, ZR + 15), (X_CF + 40, ZC)]
+    c = prism_xz(f"{nm}Outer", CAB, -HW, HW, "new", nm)
+    c += on_pane(f"{nm}VL", tool, -10, HW + 20, 1, nm)
+    c += on_pane(f"{nm}VR", tool, -(HW + 20), 10, -1, nm)
+    zm = (ZC + ZR) / 2
+    picks = {
+        "roof": [[(XJC + plane_x(HW, ZR)) / 2, s * HW, ZR] for s in (1, -1)],
+        "rear": [[XJC, s * HW, (Z0 + ZR) / 2] for s in (1, -1)],
+        "front": [[X_CF, s * HW, (Z0 + WZ0) / 2] for s in (1, -1)],
+        "pillar": [[plane_x(HW, zm), s * HW, zm] for s in (1, -1)],
+        "roof_front": [[plane_x(HW / 2, ZR), s * HW / 2, ZR] for s in (1, -1)],
+        "roof_rear": [[XJC, 0.0, ZR]],
+    }
+    edges = [e for k in CAB_EDGE_SETS[CAB_EDGES] for e in picks[k]]
+    c.append({"command": "solid.fillet", "params": {"edges": edges, "radius": E(R), "body": nm, "name": f"{nm}Round"}})
+    return c
+
+
 def shell():
     """Cab and sleeper boxes, each rounded on its own, joined by the recessed neck, then shelled."""
     nm = "CabBody"
     c = []
     hn, zn1 = HW - NK, ZR - NK
     for b, prof, trans, x0 in ((nm, CAB, [1, 2], XJC), ("Sleeper", SLEEPER, [1, 2], XJS)):
-        c += rounded_box(b, prof, trans)
+        if b == nm:
+            c += cab_outer(nm)
+        else:
+            c += rounded_box(b, prof, trans)
         c.append({"command": "solid.shell", "params": {"faces": [[(prof[0][0] + prof[-1][0]) / 2, 0.0, Z0]],
                                                         "thickness": E(T), "direction": "inside", "body": b,
                                                         "name": f"{b}Shell"}})
@@ -174,12 +236,12 @@ def details(nm):
     s0, s1 = 8.0, (WZ1 - WZ0) / u[1]
     ws = [pt(s0, -RD), pt(s1, -RD), pt(s1, 5.0), pt(s0, 5.0)]
     y_in, y_out = 2.0, HW - R - 2.5
-    for s, (a, b) in (("L", (y_in, y_out)), ("R", (-y_out, -y_in))):
-        c += prism_xz(f"{nm}Ws{s}", ws, a, b, "cut", nm)
-        v -= (s1 - s0) * RD * (b - a)
+    for s, sg, (a, b) in (("L", 1, (y_in, y_out)), ("R", -1, (-y_out, -y_in))):
+        c += on_pane(f"{nm}Ws{s}", ws, a, b, sg, nm)
+        v -= (s1 - s0) * RD * (b - a) / math.cos(ALPHA)
     # sun visor: solid wedge off the roof edge, its underside sloping back down to the glass
     zb = ZR - VD
-    xr = X_WT - R - 1.0                               # starts on the flat roof, covering the rounded roof edge
+    xr = X_WT - SV - R - 1.0                          # starts on the flat roof, covering the rounded roof edge
     visor = [(xr, ZR), (X_WT + VL, ZR), (X_WT + VL, ZR - 2.0), (x_ws(zb) - 1.0, zb), (x_ws(ZR - T) - 1.0, ZR - T),
              (xr, ZR - T)]
     c += prism_xz(f"{nm}Visor", visor, -(HW - 1.0), HW - 1.0, "join", nm)
@@ -248,7 +310,7 @@ def checks():
             if prof is SLEEPER:
                 assert x <= x_hi - R - 1, (x, z)
             elif z > WZ0:
-                assert x <= x_ws(z) - (R + 1) / math.cos(math.radians(P["CAB_WS_LEAN_DEG"])), (x, z)
+                assert x <= plane_x(HW, z) - (R + 1) / math.cos(math.radians(P["CAB_WS_LEAN_DEG"])), (x, z)
     # fits the bed upside down
     assert X_WT + VL - X_SR <= P["PRINT_BED"] - 20 and W <= P["PRINT_BED"] - 20 and ZR - Z0 <= P["PRINT_BED"]
 
@@ -271,7 +333,7 @@ def main():
     scparams.write("body_cab_assembly", scparams.steps(NAMES) + assembly())
     print(f"cab {[(round(x, 3), round(z, 3)) for x, z in CAB]}, sleeper {SLEEPER}")
     print(f"windshield meets the roof at x {X_WT:.3f}, visor tip x {X_WT + VL:.3f}; columns {COLS}")
-    print(f"expect body_cab: 1 body, volume ~{v:.1f} (estimate: tol 0.01), "
+    print(f"expect body_cab: 1 body, volume ~{v:.1f} (estimate, the V glass not counted: tol 0.02), "
           f"bbox [10, 10, 0]..[{10 + X_CF - X_SR}, {10 + W}, {ZR - Z0}]")
     print("expect body_cab_assembly: 45 + 1 = 46 bodies")
 
