@@ -35,6 +35,7 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 sleeves are printed: `SHAFT_BORE` / `PINION_BORE` / `SIDE_BORE` 5.15 (D-bore fit), `BRG_SEAT_CLR` 0.05.
 After the couplers are printed: `COUPLER_CLR` 0.1 (jaw-to-spider fit), `M3_PILOT` 2.5 (set screw thread).
 After the rails are printed: `RAIL_JOINT_GAP` 0.25 (halved splice fit).
+After the first tire and rim: `TIRE_STRETCH` 0.4 (tire-on-rim grip), `RIM_RIDGE_H` 0.5 (lock ridge).
 
 ## Future updates
 

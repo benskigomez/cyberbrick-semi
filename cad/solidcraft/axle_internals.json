@@ -372,6 +372,27 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "TIRE_W",
     "expression": "20 mm"
    }
@@ -3433,7 +3454,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "9.950000 mm",
-    "height": "8.010000 mm",
+    "height": "13.810000 mm",
     "base": [
      75.0,
      -24.5,
@@ -3455,7 +3476,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "SHAFT_BORE",
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "base": [
      75.0,
      -24.5,
@@ -3483,12 +3504,34 @@
     ],
     "length": 1.5,
     "width": 5.75,
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "operation": "join",
     "targets": [
      "SleeveW1"
     ],
     "name": "SleeveW1DFlat"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "5.975000 mm",
+    "base": [
+     76.0,
+     -24.5,
+     11.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "SleeveW1Set",
+    "targets": [
+     "SleeveW1"
+    ]
    }
   },
   {
@@ -3515,7 +3558,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "9.950000 mm",
-    "height": "8.010000 mm",
+    "height": "13.810000 mm",
     "base": [
      90.0,
      -24.5,
@@ -3537,7 +3580,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "SHAFT_BORE",
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "base": [
      90.0,
      -24.5,
@@ -3565,12 +3608,34 @@
     ],
     "length": 1.5,
     "width": 5.75,
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "operation": "join",
     "targets": [
      "SleeveW2"
     ],
     "name": "SleeveW2DFlat"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "5.975000 mm",
+    "base": [
+     91.0,
+     -24.5,
+     11.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "SleeveW2Set",
+    "targets": [
+     "SleeveW2"
+    ]
    }
   }
  ]

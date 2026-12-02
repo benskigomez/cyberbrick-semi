@@ -14,7 +14,7 @@ Print details are on [Printing](Printing.md).
 | Couplers (hubs), prop tube, motor mount, axle hangers | 1 | `scripts/gen_driveline.py` | `cad/solidcraft/parts/driveline_parts.sc`; vehicle fit check `cad/solidcraft/driveline_assembly.sc` | `export/print/driveline_parts.3mf` | Designed, interference-checked in the frame; motor dims VERIFY |
 | Coupler spiders (TPU) | 1 | `scripts/gen_driveline.py` | `cad/solidcraft/parts/coupler_spiders.sc` | `export/print/coupler_spiders.3mf` | Designed |
 | Frame rails (3 pieces per side) + 4 crossmembers | 1 | `scripts/gen_frame.py` | `cad/solidcraft/parts/frame_rails.sc`, `parts/frame_crossmembers.sc`; frame + driveline fit check `cad/solidcraft/frame_assembly.sc` | `export/print/frame_rails.3mf`, `frame_crossmembers.3mf` | Designed, interference-checked with the driveline; rails get more holes from later parts |
-| TPU tires + rims | 1 | — | — | — | **Next** |
+| Wheel rims (10 identical), rear hubs, TPU tires (8 drive, 2 steer) | 1 | `scripts/gen_wheels.py` | `cad/solidcraft/parts/wheel_rims.sc`, `wheel_hubs.sc`, `tires_drive.sc`, `tires_steer.sc`; wheel-end fit check `cad/solidcraft/wheel_assembly.sc` | `export/print/wheel_rims.3mf`, `wheel_hubs.3mf`, `tires_drive.3mf`, `tires_steer.3mf` | Designed, interference-checked on a rear axle; front hubs come with the steering |
 | Battery box | 1 | — | — | — | Planned |
 | Front axle + steering | 2 | — | — | — | Planned |
 | Electronics mounts | 3 | — | — | — | Planned |

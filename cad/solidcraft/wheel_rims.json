@@ -1,0 +1,1151 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_M",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "28",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_T",
+    "expression": "15",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_FACE_W",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_T",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_FACE_W",
+    "expression": "3.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_CLR",
+    "expression": "0.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_AXLE_HOLE",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_R",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_END_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_THRUST_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_SWEEP_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_SWEEP_CLR",
+    "expression": "0.35 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_W",
+    "expression": "7.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_DROP",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_PASS",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_RACE_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_END_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CAV_CLR",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "52 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_BELL_D",
+    "expression": "21 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_DN",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_UP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "39.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPUR_FACE_W",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_FLANGE_T",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_HUB_GAP",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "119 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_PINION_OFFSET",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_SEAT_D",
+    "expression": "41 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DUAL_GAP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_STRETCH",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_SHOULDER_R",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TREAD_DEPTH",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_DEPTH",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_W",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_L",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_COUNT",
+    "expression": "30",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_FLANGE_D",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_DISC_T",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_RIDGE_H",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HAND_HOLE_D",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_PCD",
+    "expression": "24 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_LUGS",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_FLANGE_D",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_FLANGE_T",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_CAP",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_PILOT",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "RimSk"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      8.125,
+      0
+     ],
+     [
+      22.5,
+      0
+     ],
+     [
+      22.5,
+      -1.5
+     ],
+     [
+      20.5,
+      -1.5
+     ],
+     [
+      20.5,
+      -18.0
+     ],
+     [
+      21.0,
+      -18.5
+     ],
+     [
+      21.0,
+      -19.5
+     ],
+     [
+      20.5,
+      -20.0
+     ],
+     [
+      20.5,
+      -21.5
+     ],
+     [
+      18.1,
+      -21.5
+     ],
+     [
+      18.1,
+      -4.4
+     ],
+     [
+      16.1,
+      -2.4
+     ],
+     [
+      8.125,
+      -2.4
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "sketch": "RimSk",
+    "axis": "Z",
+    "operation": "new",
+    "name": "Rim",
+    "body_name": "Rim"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     12.0,
+     0.0,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug0",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     9.70820393249937,
+     7.053423027509678,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug1",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     3.7082039324993694,
+     11.412678195541842,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug2",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -3.708203932499368,
+     11.412678195541844,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug3",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -9.708203932499368,
+     7.0534230275096785,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug4",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -12.0,
+     1.4695761589768238e-15,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug5",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -9.70820393249937,
+     -7.053423027509677,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug6",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -3.7082039324993707,
+     -11.412678195541842,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug7",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     3.7082039324993668,
+     -11.412678195541844,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug8",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     9.708203932499368,
+     -7.05342302750968,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimLug9",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.500000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     13.31479122813215,
+     4.326237921249263,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimHand0",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.500000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     8.572527594031472e-16,
+     14.0,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimHand1",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.500000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -13.31479122813215,
+     4.326237921249265,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimHand2",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.500000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     -8.228993532094625,
+     -11.326237921249263,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimHand3",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.500000 mm",
+    "height": "4.400000 mm",
+    "base": [
+     8.22899353209462,
+     -11.326237921249266,
+     -1
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "RimHand4",
+    "targets": [
+     "Rim"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     50,
+     0,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_2"
+    ],
+    "name": "CopyRim_2"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     100,
+     0,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_3"
+    ],
+    "name": "CopyRim_3"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     150,
+     0,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_4"
+    ],
+    "name": "CopyRim_4"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     0,
+     50,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_5"
+    ],
+    "name": "CopyRim_5"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     50,
+     50,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_6"
+    ],
+    "name": "CopyRim_6"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     100,
+     50,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_7"
+    ],
+    "name": "CopyRim_7"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     150,
+     50,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_8"
+    ],
+    "name": "CopyRim_8"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     0,
+     100,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_9"
+    ],
+    "name": "CopyRim_9"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "Rim"
+    ],
+    "translate": [
+     50,
+     100,
+     0
+    ],
+    "copy": true,
+    "body_names": [
+     "Rim_10"
+    ],
+    "name": "CopyRim_10"
+   }
+  }
+ ]
+}

@@ -372,6 +372,27 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "TIRE_W",
     "expression": "20 mm"
    }
@@ -995,6 +1016,50 @@
     ],
     "operation": "cut",
     "name": "WheelBrgR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.400000 mm",
+    "height": "1.010000 mm",
+    "base": [
+     0,
+     39.5,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "WheelLipL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.400000 mm",
+    "height": "1.010000 mm",
+    "base": [
+     0,
+     -40.51,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "WheelLipR",
     "targets": [
      "AxleHsg"
     ]

@@ -60,7 +60,7 @@ handle the diff as a unit until it is in the housing.
 2. Slide on the long sleeve (flange away from the pinion), a bearing, the second spur gear, a short sleeve (flange toward the gear) and a bearing.
 3. Lay this pinion assembly in its half-seats.
 4. Lay the diff on the stub half-cylinders (bearings in the seats, ring gear on the left side), meshing the ring with the pinion.
-5. Put two bearings into each wheel-end seat and a wheel sleeve into them, flange outward.
+5. Slide two bearings onto each wheel sleeve from its long end (flange inboard, the M3 hole outboard) and lay the pair in the wheel-end seat, with the flange in the small relief inboard of the bearings.
 6. Slide each axle shaft in from its wheel end through the sleeve, the tube and the stub, into the side gear's D-bore.
 7. Grease all gear teeth.
 
@@ -98,4 +98,16 @@ handle the diff as a unit until it is in the housing.
 3. Screw the front crossmember at the frame horns and the rear crossmember at the frame end (2 screws each side).
 4. Put the driveline in (see [Driveline](#driveline-couplers-motor-axles-into-the-frame)): the motor plate tabs and axle hangers screw through the rails the same way.
 5. **Check:** the frame sits flat on a table with all four corners down, and the rails are parallel (measure across at the front and rear: 62 inside).
+## Wheels (per rear wheel end)
 
+**Parts:**
+- 1 rear hub, 2 rims, 2 drive tires
+- 1 × M3 × 5 set screw (cup point)
+- 10 × M2.5 × 10 BHCS
+
+1. Push each tire onto a rim from the barrel end until its bore groove snaps over the ridge. Warming the TPU in hot water helps.
+2. Slide the hub onto the axle shaft, nub first, over the wheel sleeve's outer end, with the set-screw hole on the flat side.
+3. Push the hub in until its nub touches the outer bearing, then tighten the M3 set screw through the hub and the sleeve onto the flat. The shaft should turn freely with no end play.
+4. Put the inner rim on the hub, disc outward (its flange toward the housing), then the outer rim disc to disc. Line up the lug holes.
+5. Drive the 10 M2.5 × 10 screws through both discs into the hub flange, tightening across the circle like real lug nuts.
+6. **Check:** the duals turn freely, the two tires don't touch each other, and the inner tire clears the housing bell.

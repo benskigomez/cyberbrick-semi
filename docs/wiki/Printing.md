@@ -19,6 +19,9 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Coupler spiders](#coupler-spiders-tpu) | `coupler_spiders.3mf` | TPU | Ready |
 | [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the front axle, battery box and fifth wheel add their holes |
 | [Frame crossmembers](#frame-crossmembers) | `frame_crossmembers.3mf` | PETG | Ready |
+| [Wheel rims](#wheel-rims) | `wheel_rims.3mf` | PETG | Ready |
+| [Rear wheel hubs](#rear-wheel-hubs) | `wheel_hubs.3mf` | PETG | Ready once the D-shaft is measured |
+| [Tires](#tires-tpu) | `tires_drive.3mf`, `tires_steer.3mf` | TPU | Print one first and tune `TIRE_STRETCH` on a rim |
 
 ## Printer and general settings
 
@@ -129,7 +132,7 @@ Measure the bought D-shaft's across-flat size first (`SHAFT_FLAT`, now 4.5) and 
 | | |
 |---|---|
 | File | `export/print/axle_internals.3mf` (generator `scripts/gen_axle_housing.py`) |
-| Plate holds | One axle's set: 2 spur gears (18T m1.25, 5.8 wide), 1 long pinion sleeve (`SleeveP`), 4 short sleeves (`SleeveS`), 2 wheel sleeves (`SleeveW`, 8 long) |
+| Plate holds | One axle's set: 2 spur gears (18T m1.25, 5.8 wide), 1 long pinion sleeve (`SleeveP`), 4 short sleeves (`SleeveS`), 2 wheel sleeves (`SleeveW`, 13.8 long, with an M3 clearance hole for the hub set screw) |
 | Quantity per truck | 2 plates |
 | Material | PETG |
 | Layer height | **0.12 mm** |
@@ -214,5 +217,55 @@ holes to the rails. The generator puts them in automatically.
 | Supports | None. The arch (Ø20) top bridges |
 
 **Check after printing:** M2.5 × 10 BHCS thread into the flange pilots (`SCREW_PILOT`) without splitting the flange.
+
+### Wheel rims
+
+| | |
+|---|---|
+| File | `export/print/wheel_rims.3mf` (generator `scripts/gen_wheels.py`) |
+| Plate holds | 10 identical disc rims (8 rear duals + 2 front), Ø45 flange, 21.5 wide |
+| Quantity per truck | 1 plate |
+| Material | PETG |
+| Layer height | 0.2 mm |
+| Walls / infill | 4 walls, 30 % gyroid (≈ 70 g for the plate) |
+| Orientation | As exported: mounting face (disc) on the bed, barrel up |
+| Supports | None. The disc-to-barrel corner has a 45° chamfer inside, and the tire-lock ridge has 45° sides |
+
+**Check after printing:** an M2.5 screw passes every lug hole freely; the rim slides over the hub (Ø16) with no play you can feel.
+
+### Rear wheel hubs
+
+| | |
+|---|---|
+| File | `export/print/wheel_hubs.3mf` (generator `scripts/gen_wheels.py`) |
+| Plate holds | 4 rear hubs (one per rear wheel end) |
+| Quantity per truck | 1 plate |
+| Material | PETG |
+| Layer height | 0.12 mm (the D-bore and sleeve bore fit) |
+| Walls / infill | 100 % infill |
+| Orientation | As exported: small inner end (the nub) on the bed, hub cap up. The flange sits on a 45° cone |
+| Supports | None |
+
+**Check after printing:**
+- The hub slides onto the wheel sleeve's outer end (bore Ø10.05) and onto the D-shaft with the flat engaged.
+- The M3 set screw threads into the radial hole (cut the thread first with a tap or an M3 screw).
+- 10 M2.5 × 10 BHCS thread into the flange pilots without splitting it.
+
+### Tires (TPU)
+
+| | |
+|---|---|
+| Files | `export/print/tires_drive.3mf` (8 lugged drive tires), `export/print/tires_steer.3mf` (2 ribbed steer tires); generator `scripts/gen_wheels.py` |
+| Quantity per truck | 1 plate of each |
+| Material | TPU (95A) |
+| Layer height | 0.2 mm |
+| Walls / infill | 3 walls, 15 % gyroid (≈ 250 g for both plates). More infill = harder tire |
+| Orientation | As exported: on a sidewall. The 3 mm shoulder radius and the lug grooves print without supports |
+| Supports | None |
+| Plate settings | Bambu Studio TPU profile, external spool (not through the AMS), slow outer walls |
+
+**Print one tire first.** It should push onto the rim seat (bore 0.4 under the seat, `TIRE_STRETCH`, TUNE)
+and its bore groove should snap over the rim's ridge. If it spins on the rim, raise `TIRE_STRETCH`; if it
+won't go on, lower it. Then print the plates.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

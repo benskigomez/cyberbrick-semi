@@ -372,6 +372,27 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "TIRE_W",
     "expression": "20 mm"
    }
@@ -8770,6 +8791,50 @@
   {
    "command": "solid.cylinder",
    "params": {
+    "diameter": "12.400000 mm",
+    "height": "1.010000 mm",
+    "base": [
+     0,
+     39.5,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "WheelLipL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.400000 mm",
+    "height": "1.010000 mm",
+    "base": [
+     0,
+     -40.51,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "WheelLipR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
     "diameter": "9.950000 mm",
     "height": "4.210000 mm",
     "base": [
@@ -12444,7 +12509,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "9.950000 mm",
-    "height": "8.010000 mm",
+    "height": "13.810000 mm",
     "base": [
      0,
      0,
@@ -12466,7 +12531,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "SHAFT_BORE",
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "base": [
      0,
      0,
@@ -12494,12 +12559,34 @@
     ],
     "length": 1.5,
     "width": 5.75,
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "operation": "join",
     "targets": [
      "SlWL"
     ],
     "name": "SlWLDFlat"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "5.975000 mm",
+    "base": [
+     1.0,
+     0,
+     11.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "SlWLSet",
+    "targets": [
+     "SlWL"
+    ]
    }
   },
   {
@@ -12515,10 +12602,10 @@
      0,
      0,
      0,
-     -1,
-     49.0,
-     0,
      1,
+     40.0,
+     0,
+     -1,
      0,
      0
     ],
@@ -12549,7 +12636,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "9.950000 mm",
-    "height": "8.010000 mm",
+    "height": "13.810000 mm",
     "base": [
      0,
      0,
@@ -12571,7 +12658,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "SHAFT_BORE",
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "base": [
      0,
      0,
@@ -12599,12 +12686,34 @@
     ],
     "length": 1.5,
     "width": 5.75,
-    "height": "8.500000 mm",
+    "height": "14.300000 mm",
     "operation": "join",
     "targets": [
      "SlWR"
     ],
     "name": "SlWRDFlat"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.400000 mm",
+    "height": "5.975000 mm",
+    "base": [
+     1.0,
+     0,
+     11.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "SlWRSet",
+    "targets": [
+     "SlWR"
+    ]
    }
   },
   {
@@ -12620,10 +12729,10 @@
      0,
      0,
      0,
-     1,
-     -49.0,
-     0,
      -1,
+     -40.0,
+     0,
+     1,
      0,
      0
     ],

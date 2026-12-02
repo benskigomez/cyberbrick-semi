@@ -38,7 +38,7 @@ P = G.P
 NAMES = C.NAMES + ["SHAFT_BORE", "SHAFT_PASS", "BRG_ID", "BRG_SEAT_CLR", "BRG_RACE_D", "BRG_LIP_HOLE",
                    "HSG_WALL", "HSG_END_GAP", "HSG_CAV_CLR", "HSG_GEAR_CLR", "AXLE_HSG_D", "AXLE_TUBE_D",
                    "AXLE_BELL_D", "HSG_FLANGE_DN", "HSG_FLANGE_UP", "PD_HSG_W", "PD_HSG_L", "PD_HSG_REAR",
-                   "PD_M", "PD_T", "SPUR_FACE_W", "SLEEVE_FLANGE_T", "WHEEL_HUB_GAP", "TRACK_REAR_DUAL",
+                   "PD_M", "PD_T", "SPUR_FACE_W", "SLEEVE_FLANGE_T", "WHEEL_HUB_GAP", "TRACK_REAR_DUAL", "SLEEVE_W_EXT", "HUB_SET_DY", "M3_CLEAR",
                    "TIRE_W", "SCREW_PILOT", "SCREW_CLEAR", "DIFF_PINION_OFFSET"]
 E = lambda v: f"{v:.6f} mm"
 
@@ -143,7 +143,10 @@ def housing():
     c += [cut("InputPass", [X_RB + BW - 0.01, YP, ZI], X, P["SHAFT_PASS"], X_NF - X_RB - BW + 1),
           cut("BrgI3", [X_RB - 1, YP, ZI], X, PKT, BW + 1),
           cut("WheelBrgL", [0, Y_BELL + 0.5, 0], Y, PKT, Y_END - Y_BELL),
-          cut("WheelBrgR", [0, -Y_END - 0.5, 0], Y, PKT, Y_END - Y_BELL)]
+          cut("WheelBrgR", [0, -Y_END - 0.5, 0], Y, PKT, Y_END - Y_BELL),
+          # relief behind the inner wheel bearing: its inner race runs clear, and the wheel sleeve's flange sits here
+          cut("WheelLipL", [0, Y_BELL - 0.5, 0], Y, P["BRG_LIP_HOLE"], 1.01),
+          cut("WheelLipR", [0, -Y_BELL - 0.51, 0], Y, P["BRG_LIP_HOLE"], 1.01)]
     # ---- carrier bearing stubs (inner-race collar), then the axle bore through everything ----
     stub_tip = C.ZC - BW + 0.3
     for s, sg in (("L", 1), ("R", -1)):
@@ -182,16 +185,31 @@ def spur(name, x0, y0, phase=0.0):
     return c + bc, G.area(SP_PTS) * P["SPUR_FACE_W"] - bv
 
 
-def sleeve(name, x0, y0, body_len):
+def set_hole_vol(rh, r_out, x_in_fn, n=4000):
+    """Volume of a radial hole (radius rh, along X) through material between x_in(y) and sqrt(r_out^2 - y^2)."""
+    v, dy = 0.0, 2 * rh / n
+    for i in range(n):
+        y = -rh + (i + 0.5) * dy
+        v += 2 * math.sqrt(rh * rh - y * y) * max(0.0, math.sqrt(r_out * r_out - y * y) - x_in_fn(y)) * dy
+    return v
+
+
+def sleeve(name, x0, y0, body_len, hole_z=None):
+    """Flanged sleeve. hole_z: a radial M3 clearance hole on the flat side (wheel sleeve: the hub set screw goes through it)."""
     c = [cyl(f"{name}Flange", [x0, y0, 0], Z, P["BRG_RACE_D"], FL, op="new", body=name),
          cyl(f"{name}Body", [x0, y0, FL - 0.01], Z, SEAT, body_len + 0.01, target=name)]
     h = FL + body_len
     bc, bv = G.bore_steps(name, "SHAFT_BORE", [x0, y0, 0], h)
     v = math.pi * (P["BRG_RACE_D"] / 2) ** 2 * FL + math.pi * (SEAT / 2) ** 2 * body_len - bv
+    if hole_z is not None:
+        f = G.d_flat_dist(P["SHAFT_BORE"])
+        bc.append(cyl(f"{name}Set", [x0 + 1.0, y0, hole_z], X, P["M3_CLEAR"], SEAT / 2 + 1, op="cut", target=name))
+        v -= set_hole_vol(P["M3_CLEAR"] / 2, SEAT / 2, lambda y: f)     # after the bore: the D-flat key would refill it
     return c + bc, v
 
 
-SLEEVES = [("SleeveP", X_GC0 - PX, 1), ("SleeveS", BW, 4), ("SleeveW", 2 * BW, 2)]   # name, body length, qty per axle
+SLEEVES = [("SleeveP", X_GC0 - PX, 1), ("SleeveS", BW, 4), ("SleeveW", 2 * BW + P["SLEEVE_W_EXT"], 2)]
+W_HOLE_Z = FL + 2 * BW + P["HUB_SET_DY"]          # wheel sleeve: flange in the lip relief, set-screw hole in the hub   # name, body length, qty per axle
 
 
 def internals_plate():
@@ -202,7 +220,7 @@ def internals_plate():
     x = 0.0
     for nm, L, q in SLEEVES:
         for k in range(q):
-            s, sv = sleeve(f"{nm}{k + 1}", x, -(SPUR_OD + 12), L)
+            s, sv = sleeve(f"{nm}{k + 1}", x, -(SPUR_OD + 12), L, W_HOLE_Z if nm == "SleeveW" else None)
             c += s; v += sv
             x += P["BRG_RACE_D"] + 3
     return c, v
@@ -248,10 +266,11 @@ def assembly():
         parts.append((f"Sl{t}1", rear_len, to_x(X_GC0 + FL, YP, zc, -1)))
         parts.append((f"Sl{t}2", BW, to_x(X_GC1 - FL, YP, zc, 1)))
     parts.append(("SlI3", BW, to_x(X_RB - FL, YP, ZI, 1)))
-    parts.append(("SlWL", 2 * BW, to_y(Y_END + FL, -1)))
-    parts.append(("SlWR", 2 * BW, to_y(-Y_END - FL, 1)))
+    # wheel sleeves: flange inward in the lip relief behind the inner bearing, body out into the hub
+    parts.append(("SlWL", 2 * BW + P["SLEEVE_W_EXT"], to_y(Y_BELL, 1)))
+    parts.append(("SlWR", 2 * BW + P["SLEEVE_W_EXT"], to_y(-Y_BELL, -1)))
     for nm, L, m in parts:
-        s, _ = sleeve(nm, 0, 0, L)
+        s, _ = sleeve(nm, 0, 0, L, W_HOLE_Z if nm.startswith("SlW") else None)
         a += s
         a.append({"command": "solid.move", "params": {"bodies": [nm], "matrix": m, "name": f"Place{nm}"}})
     brg = [("BrP1", to_x(X_B1, YP, 0, 1)), ("BrP2", to_x(X_GC1, YP, 0, 1)), ("BrI1", to_x(X_B1, YP, ZI, 1)),

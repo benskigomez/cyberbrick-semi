@@ -372,6 +372,27 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "TIRE_W",
     "expression": "20 mm"
    }
@@ -445,13 +466,6 @@
    "params": {
     "name": "MOTOR_BOSS_D",
     "expression": "12 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "M3_CLEAR",
-    "expression": "3.4 mm"
    }
   },
   {

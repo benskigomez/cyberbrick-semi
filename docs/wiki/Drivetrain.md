@@ -61,7 +61,7 @@ All shafts are **5 mm steel D-shaft** (flat 0.5 deep, `SHAFT_FLAT` VERIFY). Prin
 
 | Shaft | Length (cut) | Bearings | Carries |
 |---|---|---|---|
-| Axle shaft (×4) | ≈ 85, set with the wheel hubs | 2 at the tube end (+ the side gear in the carrier) | side gear → wheel hub |
+| Axle shaft (×4) | 57.5 (side gear D-bore to 0.5 short of the hub's D-bore end) | 2 at the tube end (+ the side gear in the carrier) | side gear → wheel hub |
 | Pinion shaft (×2) | ≈ 20.5 | 2 (one each side of the spur gear) | pinion, lower spur gear |
 | Input shaft, axle 1 | 87.5 | 3 (two at the spur gear, one in the rear block) | upper spur gear; C2 hub at the front, C3 hub at the rear |
 | Input shaft, axle 2 | 79.25 | 3 | upper spur gear; C3 hub at the front |
@@ -114,7 +114,23 @@ No suspension in v1: all 10 tires are on a hard floor, and a sprung tandem is li
 **Checked in CAD** (`cad/solidcraft/driveline_assembly.sc`): both housings, motor, mount plate, rails, 4
 hangers, 3 couplers and the prop tube have no interference.
 
+## Wheel ends (designed 2026-12-02)
+
+- **Rims** (`scripts/gen_wheels.py`): one design for all 10 wheels, like a real truck's disc wheels. Disc
+  (2.4 thick) at the mounting end with 10 lug holes on a Ø24 circle and 5 hand holes, barrel 21.5 wide, tire
+  seat Ø41 with a 0.5 lock ridge near the free end, Ø45 × 1.5 flange at the disc end. Rear duals mount back
+  to back: the two flanges make the 3 mm gap between the tires. Dual centers at y ±71, outside width 185.
+- **Rear hub**: on the D-shaft outboard of the wheel bearings. Its nub bears on the outer bearing's inner
+  race; the wheel sleeve (now flange *inward*, behind the inner bearing) runs 5.8 out into the hub, and the
+  hub's M3 × 5 set screw goes through the sleeve onto the shaft's flat. That clamps both bearings between the
+  sleeve flange and the hub, so the axle shaft is held both ways. 10 × M2.5 × 10 BHCS through both rim discs
+  into the hub flange: the heads are the lug nuts. The hub cap (Ø16) sticks out 12 past the outer disc.
+- **Tires**: printed TPU, Ø75 × 20, bore 0.4 under the seat (`TIRE_STRETCH`, TUNE) with a groove that
+  snaps over the rim ridge. Drive tires: 30 lugs per shoulder (2.5 wide × 2 deep × 7 long), the second row
+  offset half a pitch. Steer tires: 3 circumferential ribs.
+- **Checked in CAD** (`cad/solidcraft/wheel_assembly.sc`, render `export/renders/wheel_assembly.png`): a rear
+  axle with hubs, 4 rims and 4 tires has no interference except the intended tire-on-rim press fits.
+
 ## Still to design
 
-Wheel hubs (set the axle shaft length), TPU tires and rims. The frame is done (`scripts/gen_frame.py`):
-the hangers and motor plate screw to it, and `cad/solidcraft/frame_assembly.sc` checks the whole driveline in it.
+Front hubs (bearing type) with the steering in Phase 2; the front wheels use the same rim.
