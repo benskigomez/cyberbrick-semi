@@ -4,8 +4,8 @@ The practical reference for building the truck: what to print and how, what to b
 goes together, and what still needs measuring. It is updated in the same commit as every part change.
 
 **Status (2026-12-02):** 1:14 scale. Driveline layout done; diff, axle housing (power divider
-built in), spur gears, bearing sleeves, jaw couplers, motor mount, axle hangers, frame rails and crossmembers, rims, rear hubs, TPU tires, front axle, steering, battery box, fifth wheel and electronics tray designed and fit-checked.
-Next: the body (hood, cab, sleeper, tanks, steps; light housings in the body). Waiting on motor measurements (see [Open items](Open-Items.md)).
+built in), spur gears, bearing sleeves, jaw couplers, motor mount, axle hangers, frame rails and crossmembers, rims, rear hubs, TPU tires, front axle, steering, battery box, fifth wheel, electronics tray and cab/sleeper shell designed and fit-checked.
+Next: the hood (fenders, grille, headlights), then tanks, steps, stacks, mirrors and lights. Waiting on motor measurements (see [Open items](Open-Items.md)).
 
 ## Pages
 

@@ -913,8 +913,50 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "RAIL_SPLIT_1",
+    "expression": "-100 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "RAIL_SPLIT_2",
     "expression": "-260 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_D",
+    "expression": "4.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_DEPTH",
+    "expression": "2.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_Y",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_X_REAR",
+    "expression": "-270 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_L",
+    "expression": "20 mm"
    }
   },
   {
@@ -1324,6 +1366,50 @@
    }
   },
   {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -270,
+     20,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "ElecTrayMag0",
+    "targets": [
+     "ElecTray"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -270,
+     -20,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "ElecTrayMag1",
+    "targets": [
+     "ElecTray"
+    ]
+   }
+  },
+  {
    "command": "solid.move",
    "params": {
     "bodies": [
@@ -1344,6 +1430,133 @@
      -82
     ],
     "name": "ElecTrayToBed"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -110.0,
+     -35.0,
+     82
+    ],
+    "length": "20.000000 mm",
+    "width": "70.000000 mm",
+    "height": "2.500000 mm",
+    "operation": "new",
+    "name": "CabMountPlate",
+    "body_name": "CabMount"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -100,
+     27.75,
+     81
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CabMountScrew0",
+    "targets": [
+     "CabMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -100,
+     -27.75,
+     81
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CabMountScrew1",
+    "targets": [
+     "CabMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -100,
+     20,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CabMountMag0",
+    "targets": [
+     "CabMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "4.200000 mm",
+    "height": "3.100000 mm",
+    "base": [
+     -100,
+     -20,
+     82.4
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CabMountMag1",
+    "targets": [
+     "CabMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "CabMount"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     240.0,
+     0,
+     1,
+     0,
+     45.0,
+     0,
+     0,
+     1,
+     -82
+    ],
+    "name": "CabMountToBed"
    }
   }
  ]

@@ -258,6 +258,19 @@
     "RX_HOLE_W": {"value": 24.0, "status": "OFFICIAL", "note": "hole spacing along the 30 side"},
     "RX_X": {"value": -215, "status": "SET", "note": "receiver center on the tray"},
     "RX_STANDOFF": {"value": 12, "status": "SET", "note": "posts under the shield holes, core board hanging between them (core reaches 10.65 below the board; the official Truck uses the same 4 posts)"},
-    "EB_WIRE_SLOT_W": {"value": 28, "status": "SET", "note": "front / rear wire slot width across the frame"}
+    "EB_WIRE_SLOT_W": {"value": 28, "status": "SET", "note": "front / rear wire slot width across the frame"},
+    "BODY_WALL": {"value": 2.0, "status": "SET", "note": "body shell wall (5 perimeters at 0.4)"},
+    "BODY_EDGE_R": {"value": 6, "status": "SET", "note": "outer edge rounds on the cab/sleeper shell"},
+    "CAB_WS_Z0": {"value": 160, "status": "SET", "note": "windshield base height (cowl, just above the hood top HOOD_H 156)"},
+    "CAB_WS_Z1": {"value": 232, "status": "SET", "note": "windshield top (real ~1.0 m tall glass)"},
+    "CAB_WS_LEAN_DEG": {"value": 21, "status": "SET", "note": "windshield lean back from vertical; also <45 deg overhang printed upside down"},
+    "CAB_ROOF_CAP_L": {"value": 39, "status": "SET", "note": "high-roof cap: windshield top to the flat roof (x); keeps the cap under 45 deg from vertical for printing"},
+    "BODY_COL": {"value": 7, "status": "SET", "note": "square magnet columns inside the body shell, roof to mount"},
+    "CAB_MOUNT_Y": {"value": 20, "status": "SET", "note": "body magnets at y +-20 (clear of the tray/mount screws at +-27.75)"},
+    "CAB_MOUNT_X_REAR": {"value": -270, "status": "SET", "note": "rear body magnets (in the electronics tray), behind the splice-2 screws"},
+    "CAB_MOUNT_L": {"value": 20, "status": "SET", "note": "front cab-mount plate length (x), centred on the splice-1 crossmember"},
+    "BODY_GROOVE_W": {"value": 0.8, "status": "SET", "note": "panel-line groove width (2 extrusion widths)"},
+    "BODY_GROOVE_D": {"value": 0.5, "status": "SET", "note": "panel-line groove depth"},
+    "BODY_RECESS_D": {"value": 0.6, "status": "SET", "note": "window recess depth (paint or tint film)"}
   }
 }

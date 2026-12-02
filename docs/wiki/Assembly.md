@@ -187,5 +187,18 @@ handle the diff as a unit until it is in the housing.
 2. Screw the receiver onto the 4 posts with the core board **down**, hanging between the posts, and the connectors up. 4 × M2.5 × 6.
 3. Feed the cables down through the tray: motor, servo and front lights through the front slot; tail lights through the rear slot (then down through the splice-2 crossmember's arch); battery cable through the small left slot.
 4. Lay the tray on the rail tops behind the cab and drive 4 × M2.5 × 10 down into the splice-2 crossmember flanges and the motor-plate tabs.
+   Screw the cab mount onto the rail tops over the splice-1 crossmember with 2 × M2.5 × 10.
 5. Zip-tie the front and rear bundles flat through the tie slot pairs, leaving each plug enough slack to unplug.
 6. **Check:** every plug can be pulled out from above with the sleeper off, and nothing touches the propshaft below.
+
+## Cab and sleeper
+
+**Parts:**
+- Cab + sleeper shell
+- 8 × 4 × 2 magnets (4 in the shell's column feet, 2 in the tray, 2 in the cab mount)
+- CA glue
+
+**Steps:**
+1. Glue a magnet into each tray and cab-mount pocket, all with the **same pole up**.
+2. Put a magnet on top of each frame magnet (they snap on the right way round), dab glue on its top face, and lower the shell onto them so each column foot picks its magnet up. Lift the shell off once the glue has set; the magnets now attract.
+3. **Check:** the shell drops into place by hand and lifts straight off. Lifting it off gives full access to the receiver and the tray.

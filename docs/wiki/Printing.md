@@ -26,7 +26,8 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Steering parts](#steering-parts) | `steering_parts.3mf` | PETG | Ready; servo tab screw size VERIFY |
 | [Battery box](#battery-box) | `battery_box.3mf` | PETG (+ red handle) | Hold until the 3S pack is measured |
 | [Fifth wheel](#fifth-wheel) | `fifth_wheel.3mf` | PETG | Ready; check the kit spring's solid length first |
-| [Electronics tray](#electronics-tray) | `electronics_tray.3mf` | PETG | Ready |
+| [Electronics tray](#electronics-tray) | `electronics_tray.3mf` | PETG | Ready (holds the tray and the cab mount) |
+| [Cab and sleeper](#cab-and-sleeper) | `body_cab.3mf` | PLA (body colour) | Ready; tune `MAGNET_D` on the fit coupon first |
 
 ## Printer and general settings
 
@@ -224,7 +225,7 @@ generator puts them in automatically; a later part that needs rail holes regener
 | Supports | None. The arch (Ø20) top bridges |
 
 **Check after printing:** M2.5 × 10 BHCS thread into the flange pilots (`SCREW_PILOT`) without splitting the flange.
-Splice 2 also has 2 vertical pilots in its flange tops for the electronics tray screws.
+Splices 1 and 2 also have 2 vertical pilots in their flange tops (cab mount and electronics tray screws).
 
 ### Wheel rims
 
@@ -358,7 +359,7 @@ won't go on, lower it. Then print the plates.
 | | |
 |---|---|
 | File | `export/print/electronics_tray.3mf` (generator `scripts/gen_electronics_bay.py`) |
-| Plate holds | The tray: flat plate with 4 receiver posts, wire slots and zip-tie slots |
+| Plate holds | The tray (flat plate with 4 receiver posts, wire slots, zip-tie slots, 2 body-magnet pockets) and the cab mount (small plate with 2 body-magnet pockets) |
 | Quantity per truck | 1 |
 | Material | PETG |
 | Layer height | 0.2 mm |
@@ -370,5 +371,25 @@ won't go on, lower it. Then print the plates.
 - The receiver's 4 corner holes sit on the posts, with the core board hanging between the posts without touching them.
 - An M2.5 × 6 threads into each post (`SCREW_PILOT`) without splitting it.
 - The tray lies flat across both rail tops, and its 4 clearance holes line up with the pilots in the splice-2 crossmember flanges and the motor-plate tabs.
+- The cab mount's 2 holes line up with the pilots in the splice-1 crossmember flange tops.
+- The magnet pockets (tray rear, cab mount) take a 4 × 2 magnet flush.
+
+### Cab and sleeper
+
+| | |
+|---|---|
+| File | `export/print/body_cab.3mf` (generator `scripts/gen_body_cab.py`) |
+| Plate holds | The cab + high-roof sleeper shell (one piece, 227 × 185 × 200.5) |
+| Quantity per truck | 1 |
+| Material | PLA (body colour). About 395 cm³ (≈ 490 g PLA): a long print |
+| Layer height | 0.2 mm (0.16 if you want the window and door lines crisper) |
+| Walls / infill | **5 walls** (the 2 mm shell is all wall), 15 % infill for the 4 magnet columns |
+| Orientation | As exported: **upside down on the flat roof**. The windshield and roof cap overhang under 45°, the bottom is open and faces up |
+| Supports | None |
+
+**Check after printing:**
+- The 4 magnet pockets in the column feet take a 4 × 2 magnet flush (`MAGNET_D`, `MAGNET_DEPTH`).
+- Set on the frame, the body sits level on the tray and the cab mount with all 4 columns touching (the side walls stay 2.5 above the rails).
+- Paint the window recesses (or stick dark tint film in them) before fitting.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->
