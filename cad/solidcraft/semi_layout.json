@@ -96,14 +96,14 @@
    "command": "parameters.add",
    "params": {
     "name": "BODY_W",
-    "expression": "185 mm"
+    "expression": "150 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "CAB_ROOF_H",
-    "expression": "285 mm"
+    "expression": "228 mm"
    }
   },
   {
@@ -117,14 +117,14 @@
    "command": "parameters.add",
    "params": {
     "name": "FIFTH_WHEEL_H",
-    "expression": "87 mm"
+    "expression": "98 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "FIFTH_WHEEL_W",
-    "expression": "64 mm"
+    "expression": "76 mm"
    }
   },
   {
@@ -159,14 +159,14 @@
    "command": "parameters.add",
    "params": {
     "name": "HOOD_W",
-    "expression": "142 mm"
+    "expression": "94 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "HOOD_H",
-    "expression": "156 mm"
+    "expression": "148 mm"
    }
   },
   {
@@ -208,14 +208,14 @@
    "command": "parameters.add",
    "params": {
     "name": "RX_L",
-    "expression": "30.0 mm"
+    "expression": "29.0 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "RX_W",
-    "expression": "29.0 mm"
+    "expression": "30.0 mm"
    }
   },
   {

@@ -998,6 +998,50 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
+     -82.2,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLFH19",
+    "targets": [
+     "RailLF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -73.2,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLFH20",
+    "targets": [
+     "RailLF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
      62,
      30.0,
      72
@@ -1285,6 +1329,50 @@
     ],
     "operation": "cut",
     "name": "RailRFH17",
+    "targets": [
+     "RailRF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -82.2,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRFH19",
+    "targets": [
+     "RailRF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -73.2,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRFH20",
     "targets": [
      "RailRF"
     ]

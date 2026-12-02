@@ -2562,6 +2562,50 @@
    }
   },
   {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -188,
+     27.75,
+     73.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "MotorMountTop0",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -188,
+     -27.75,
+     73.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "MotorMountTop1",
+    "targets": [
+     "MotorMount"
+    ]
+   }
+  },
+  {
    "command": "solid.box",
    "params": {
     "corner": [
@@ -7202,6 +7246,50 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
+     -82.2,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLFH19",
+    "targets": [
+     "RailLF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -73.2,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLFH20",
+    "targets": [
+     "RailLF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
      62,
      30.0,
      72
@@ -7489,6 +7577,50 @@
     ],
     "operation": "cut",
     "name": "RailRFH17",
+    "targets": [
+     "RailRF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -82.2,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRFH19",
+    "targets": [
+     "RailRF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -73.2,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRFH20",
     "targets": [
      "RailRF"
     ]
@@ -7816,7 +7948,7 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
-     -208.0,
+     -133.0,
      30.0,
      72
     ],
@@ -7827,50 +7959,6 @@
     ],
     "operation": "cut",
     "name": "RailLMH18",
-    "targets": [
-     "RailLM"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "2.700000 mm",
-    "height": "6.000000 mm",
-    "base": [
-     -165.2,
-     30.0,
-     72
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "operation": "cut",
-    "name": "RailLMH19",
-    "targets": [
-     "RailLM"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "2.700000 mm",
-    "height": "6.000000 mm",
-    "base": [
-     -151.2,
-     30.0,
-     72
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "operation": "cut",
-    "name": "RailLMH20",
     "targets": [
      "RailLM"
     ]
@@ -8110,7 +8198,7 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
-     -208.0,
+     -133.0,
      -36.0,
      72
     ],
@@ -8121,50 +8209,6 @@
     ],
     "operation": "cut",
     "name": "RailRMH18",
-    "targets": [
-     "RailRM"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "2.700000 mm",
-    "height": "6.000000 mm",
-    "base": [
-     -165.2,
-     -36.0,
-     72
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "operation": "cut",
-    "name": "RailRMH19",
-    "targets": [
-     "RailRM"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "2.700000 mm",
-    "height": "6.000000 mm",
-    "base": [
-     -151.2,
-     -36.0,
-     72
-    ],
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "operation": "cut",
-    "name": "RailRMH20",
     "targets": [
      "RailRM"
     ]
@@ -9413,6 +9457,50 @@
    }
   },
   {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     54,
+     27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMFrontTop0",
+    "targets": [
+     "CMFront"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     54,
+     -27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMFrontTop1",
+    "targets": [
+     "CMFront"
+    ]
+   }
+  },
+  {
    "command": "solid.box",
    "params": {
     "corner": [
@@ -9663,6 +9751,50 @@
    }
   },
   {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -100,
+     27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMSplice1Top0",
+    "targets": [
+     "CMSplice1"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -100,
+     -27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMSplice1Top1",
+    "targets": [
+     "CMSplice1"
+    ]
+   }
+  },
+  {
    "command": "solid.box",
    "params": {
     "corner": [
@@ -9907,6 +10039,50 @@
     ],
     "operation": "cut",
     "name": "CMSplice2PR3",
+    "targets": [
+     "CMSplice2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -260,
+     27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMSplice2Top0",
+    "targets": [
+     "CMSplice2"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -260,
+     -27.75,
+     74.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "CMSplice2Top1",
     "targets": [
      "CMSplice2"
     ]

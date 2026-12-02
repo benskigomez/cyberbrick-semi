@@ -382,12 +382,12 @@ won't go on, lower it. Then print the plates.
 | | |
 |---|---|
 | File | `export/print/body_cab.3mf` (generator `scripts/gen_body_cab.py`) |
-| Plate holds | The cab + high-roof sleeper shell (one piece, 227 × 185 × 200.5) |
+| Plate holds | The classic cab + flat-top sleeper shell (one piece, 227 × 150 × 143.5): two separately rounded boxes joined by a recessed neck |
 | Quantity per truck | 1 |
-| Material | PLA (body colour). About 395 cm³ (≈ 490 g PLA): a long print |
+| Material | PLA (body colour). About 307 cm³ (≈ 380 g PLA) |
 | Layer height | 0.2 mm (0.16 if you want the window and door lines crisper) |
 | Walls / infill | **5 walls** (the 2 mm shell is all wall), 15 % infill for the 4 magnet columns |
-| Orientation | As exported: **upside down on the flat roof**. The windshield and roof cap overhang under 45°, the bottom is open and faces up |
+| Orientation | As exported: **upside down on the flat roof**. The windshield leans 12°; the visor's underside and the neck roof (a 4 mm bridge) face up; the bottom is open and faces up |
 | Supports | None |
 
 **Check after printing:**
@@ -400,17 +400,19 @@ won't go on, lower it. Then print the plates.
 | | |
 |---|---|
 | File | `export/print/hood.3mf` (generator `scripts/gen_hood.py`) |
-| Plate holds | The hood (centre hood + both fenders, one hollow piece, 185 × 86 × 122.5 as printed) and 4 identical hood pads |
+| Plate holds | The hood (hollow, 94 wide, with the grille), the left and right fenders (with the headlight pods) and 4 identical hood pads |
 | Quantity per truck | 1 plate |
 | Material | Hood: PLA (body colour). Pads: PETG |
 | Layer height | 0.2 mm (0.16 for a finer grille) |
-| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; pads 4 walls, 100 % |
-| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; pads flat |
-| Supports | None. The front of each wheel arch overhangs about 47° at its lowest point; if your printer curls there, turn on "supports on build plate only" |
+| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; fenders are solid: **3 walls, 10–15 % gyroid** (≈ 50 g each); pads 4 walls, 100 % |
+| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; fenders **on their flat inner faces** (the glue faces); pads flat |
+| Supports | None. The light cavity and bead channel in each pod are short bridges |
 
 **Check after printing:**
 - The 4 magnet pockets under the hood bars and the 4 in the pads take a 4 × 2 magnet flush.
-- Each headlight window is open (5 × 5) and a WS2812 bead (6 × 6) covers it from inside.
+- The grille slots are open through the front wall.
+- Each pod's 2 lamp windows open into the light cavity, and a WS2812 bead (6 × 6) slides up the square channel from the fender bottom into it.
+- Each fender's inner face lies flat against the hood side, with the bottoms (z 70) and rear faces flush.
 - Set on the frame with the pads fitted, the hood sits on all 4 pads and clears the cab front by 0.5 mm.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

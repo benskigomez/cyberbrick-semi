@@ -5,8 +5,8 @@
 
 Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 
-Where real trucks carry batteries: a box hung on the outside of the left rail, under the sleeper / cab
-joint, ahead of the drive tandem. The 3S pack stands on edge (BATT_W vertical, BATT_H across). The
+Where classic long-nose trucks carry batteries: a step box hung on the outside of the left rail, right
+under the cab door and behind the front fender (the fuel tank goes behind it, under the sleeper). The 3S pack stands on edge (BATT_W vertical, BATT_H across). The
 box's inner wall lies flat on the rail's outer face and is held by 3 x M2.5 x 8 driven from inside the
 rail (heads hidden between the rails); pockets in that wall clear the bolt heads and rivets already on
 the rail. The top stays under the body (frame top - FIT_LOOSE).
@@ -37,7 +37,7 @@ NAMES = list(dict.fromkeys(FA.NAMES + [
     "BATT_LEAD_SPACE", "BATT_BOX_FLANGE", "BATT_COVER_T", "BATT_STEP_D", "SW_PCB_L", "SW_PCB_W", "SW_PCB_T",
     "SW_BODY_H", "SW_KNOB", "SW_KNOB_H", "SW_KNOB_U", "SW_TRAVEL", "SW_HOLE_U", "SW_PEG_U", "SW_PIN_L",
     "SW_STANDOFF", "SW_CAP_W", "SW_CAP_PROUD", "WIRE_HOLE_D", "MAGNET_D", "MAGNET_DEPTH", "FIT_LOOSE",
-    "FIT_PRESS", "RIVET_D", "RIVET_H", "RAIL_HOLE_Z"]))
+    "FIT_PRESS", "RIVET_D", "RIVET_H", "RAIL_HOLE_Z", "RAIL_SPLIT_1", "RAIL_SPLIT_2", "RAIL_LAP"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 Xn, Yn = [-1, 0, 0], [0, -1, 0]
 
@@ -94,7 +94,10 @@ WIRE_X, WIRE_Z = (XW + X_PCB_F) / 2, D.Z_RAIL0 - P["WIRE_HOLE_D"] / 2 - 4   # un
 
 # ---- box screws through the rail (from inside), clear of the motor plate tabs and existing holes ----
 ZH = P["RAIL_HOLE_Z"]
-SCREW_X = [X_PK0 + 6, XF - W - 22, XF - W - 8]
+SCREW_X = [X_PK0 + 6, XF - W - 14, XF - W - 5]
+LAPS = [(P[k] - P["RAIL_LAP"] / 2, P[k] + P["RAIL_LAP"] / 2) for k in ("RAIL_SPLIT_1", "RAIL_SPLIT_2")]
+for x in SCREW_X:                          # a hole in a halved splice would split across the two rail pieces
+    assert all(not (a - P["SCREW_CLEAR"] / 2 - 1 < x < b + P["SCREW_CLEAR"] / 2 + 1) for a, b in LAPS), f"box screw at x {x} in a rail lap"
 RAIL_HOLES = [(x, ZH) for x in SCREW_X]
 MOTOR_TAB = (D.PL_X0 - 4, D.PL_X1 + D.TAB_L + 4)
 for x in SCREW_X:

@@ -37,7 +37,8 @@
 - Tray wire slots: **front** (x −186 … −176: motor leads, steering servo and front lights come up between the
   rails ahead of the motor plate), **rear** (x −256 … −246: tail lights, down through the splice-2 arch),
   **left** (battery cable from the switch). Zip-tie slot pairs hold the front and rear bundles.
-- Battery: side battery box outside the left rail under the sleeper/cab joint (x −248 … −141), standing on edge.
+- Battery: step box outside the left rail right under the cab door, behind the front fender (x −173 … −66), standing on edge.
+  The disconnect handle comes out of its rear wall; the fuel tank behind it must leave room for it.
   The cover is magnet-held: pull it off to swap the pack.
 - Power switch: the CyberBrick power switch board is screwed inside the box's rear end. A printed red
   "battery disconnect" handle on its slide knob sticks out of the box's back wall, like the cut-off
