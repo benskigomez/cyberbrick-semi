@@ -14,8 +14,10 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 | Gearbox face: screw holes count, PCD and thread (`MOTOR_HOLES`, `MOTOR_HOLE_PCD`), center boss Ø (`MOTOR_BOSS_D`) | 6 × M3 on 31, boss 12 | motor mount |
 | JGB37-520 **stall current** (label or seller spec) | unknown | receiver port is rated 1 A; may need a different motor or a driver |
 | 3S pack L × W × H (`BATT_L/W/H`) | 70 × 57 × 20 | battery box |
+| 3S pack: which end the lead leaves, lead length (`BATT_LEAD_SPACE`) | rear end, 10 mm space | battery box |
+| Power switch knob travel (`SW_TRAVEL`) and which end is ON | 2 (from the STEP) | disconnect handle slot |
+| XH2.54 cable length, switch to receiver | ≈ 120 needed; the kit cable is 100 | wiring (a longer XH2.54 cable or an extension) |
 | WS2812 lead exit and slot size (`LED_LEAD_SLOT_W/H`) | 4 × 2.5 | light housings |
-| Power switch mounting holes | unknown | switch mount |
 | Heat-set insert hole (`INSERT_HOLE`), only if inserts are used | 3.6 | lids |
 | 5 mm D-shaft: across the flat (`SHAFT_FLAT`) | 4.5 | every D-bore (gears, sleeves) |
 | 6700ZZ inner-race shoulder Ø (`BRG_RACE_D`) | 12.0 (flange / collar must not touch the outer race) | sleeves, stub collars |

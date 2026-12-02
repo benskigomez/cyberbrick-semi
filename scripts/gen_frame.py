@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scparams
 import gen_driveline as D
 import gen_front_axle as FA
+import gen_battery_box as BB
 
 P = D.P
 H = D.H
@@ -63,6 +64,8 @@ for hx, hz in D.TAB_HOLES:                         # motor mount tabs
 for s in (S1, S2):                                 # splices
     HOLES += [(s + dx, ZM + dz) for dx in (-SPL_DX, SPL_DX) for dz in (-SPL_DZ, SPL_DZ)]
 for hx, hz in FA.RAIL_HOLES:                       # front axle brackets, steering servo crossmember
+    HOLES.append((hx, hz))
+for hx, hz in BB.RAIL_HOLES:                       # battery box (screws from inside the rail)
     HOLES.append((hx, hz))
 END_X = {"CMFront": (X_FRONT - 6, X_FRONT - 18), "CMRear": (X_REAR + 6, X_REAR + 18)}
 for xs in END_X.values():

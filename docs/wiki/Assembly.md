@@ -134,3 +134,21 @@ handle the diff as a unit until it is in the housing.
 7. Center the servo from the app first. Then drill the horn's hole at r 10.75 out to Ø2.2 and fit the horn pointing straight forward. Join the drag link: M2 × 5 through the horn into the drag link, and M2.5 × 6 through the drag link into the left knuckle's upper arm.
 8. Bolt the wheels on (10 × M2.5 × 6 each).
 9. **Check:** in the app, set the steering endpoints so the inside wheel reaches 30° and the servo never stalls at either lock. The wheels should point straight with the stick centered (trim it).
+
+## Battery box
+
+**Parts:**
+- Battery box, cover, disconnect handle
+- CyberBrick power switch module
+- 8 × 4×2 magnets
+- 4 × M2.5 × 8 BHCS (3 box to rail, 1 switch board)
+- XH2.54 cable, switch to receiver (≈ 120 mm needed)
+
+**Steps:**
+1. Press 4 magnets into the box's end pads and 4 into the cover. Check that the cover snaps on before you glue them (CA).
+2. Plug the receiver cable into the switch board's top connector. Seat the board on the two pegs (switch knob toward the back wall) and screw it down with an M2.5 × 8.
+3. Push the red handle onto the knob through the slot in the back wall. Slide it end to end: it should switch cleanly.
+4. Feed the receiver cable out through the hole in the inner wall. Hold the box against the left rail's outer face (between the front tires and the drive axles) and drive 3 × M2.5 × 8 from **inside** the rail into the box.
+5. Run the cable under the rail and up between the rails to the receiver.
+6. Put the pack in on edge with its lead at the rear and the plug in the lead space. Plug it into the switch's bottom connector, then put the cover on.
+7. **Check:** handle at one end = off, the other = on (mark it). The cover pulls off and snaps back without tools.

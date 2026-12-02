@@ -32,8 +32,14 @@
 ## Where things go (hidden, per the scale-look rule)
 
 - Receiver + core board: in the sleeper.
-- Battery: side battery box outside the left rail, standing on edge.
-- Power switch: reached through a battery-box or fuel-tank detail.
+- Battery: side battery box outside the left rail under the sleeper/cab joint (x −248 … −141), standing on edge.
+  The cover is magnet-held: pull it off to swap the pack.
+- Power switch: the CyberBrick power switch board is screwed inside the box's rear end. A printed red
+  "battery disconnect" handle on its slide knob sticks out of the box's back wall, like the cut-off
+  switch on a real truck, so you switch on without opening anything.
+- Power path: pack lead → switch (inside the box) → XH cable out through the hole in the box's inner wall
+  below the rail → up between the rails → receiver in the sleeper. That run is ≈ 120 mm, longer than the
+  kit's 100 mm XH cable (see [Open items](Open-Items.md)).
 - Wires: inside the rails and body.
 
 ## Board safety rules (never break these)

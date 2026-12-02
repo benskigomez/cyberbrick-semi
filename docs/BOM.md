@@ -28,6 +28,7 @@ contents list before ordering extras.
 | WS2812 LED hub | 2 | 4 | 2 | **2** | CyberBrick |
 | Remote power: 3×AAA case XA012 | 1 | 2 | 0 | **2** (+ AAA cells) | CyberBrick |
 | Power switch module (truck) | 1 | 2 | VERIFY | **2 if not in kit** | CyberBrick |
+| XH2.54 2-pin cable ≈ 150 mm, switch to receiver (the kit's are 100 mm; VERIFY the run) | 1 | 2 | 0 | **2** | common |
 
 ## Wheels, fasteners, consumables
 
@@ -41,7 +42,7 @@ contents list before ordering extras.
 | 3 mm steel rod, spider cross pin, cut to 27.5 mm (one per diff) | 2 | 4 | 0 | **1 rod** | common |
 | Printed diff per axle: carrier A (with ring gear) + carrier B (`diff_carrier.3mf`), pinion + 2 side + 2 spider (`diff_gears.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
 | Printed axle housing upper + lower (`axle_housing.3mf`) and spur gears + sleeves (`axle_internals.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
-| M2.5×8 BHCS (axle housings: 4 each; tie rod 2; front hub caps 2) | 12 | 24 | 0 | **1 pack** | common |
+| M2.5×8 BHCS (axle housings: 4 each; tie rod 2; front hub caps 2; battery box to rail 3; power switch board 1) | 16 | 32 | 0 | **1 pack** | common |
 | M2.5×12 BHCS (axle housing tube flanges through the hangers: 4 each) | 8 | 16 | 0 | **1 pack** | common |
 | M2.5×10 BHCS (frame: 24 for the rail splices and end crossmembers, 12 for the hangers and motor plate, 8 for the front axle brackets and servo crossmember; wheels: 40 lug screws, 10 per rear dual) | 84 | 168 | 0 | **2 packs (100)** | common |
 | M3×6 screws (motor to mount plate; VERIFY thread depth) | 6 | 12 | 0 | **1 pack** | common |
@@ -51,7 +52,7 @@ contents list before ordering extras.
 | M2×5 screw (servo horn to drag link) + servo tab screws (usually supplied with the servo; VERIFY) | 1 + 2 | 2 + 4 | VERIFY | **1 small pack** | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
-| 4×2 mm magnets | 12–16 | 24–32 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
+| 4×2 mm magnets (8 for the battery box cover, the rest for the body) | 20–24 | 40–48 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
 | Springs 0.5×5×20, 0.6×8×20 | fifth-wheel latch | | VERIFY | VERIFY | Kit |
 | Optional: 3 mm steel rod, 683ZZ bearings, M2.5 heat-set inserts | | | 0 | optional | common |
 

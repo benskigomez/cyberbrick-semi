@@ -17,13 +17,14 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Axle internals](#axle-internals-spur-gears-and-sleeves) | `axle_internals.3mf` | PETG | Ready once the D-shaft is measured |
 | [Driveline parts](#driveline-parts-couplers-prop-tube-motor-mount-axle-hangers) | `driveline_parts.3mf` | PETG | Wait for the motor measurements (shaft, holes, offset) |
 | [Coupler spiders](#coupler-spiders-tpu) | `coupler_spiders.3mf` | TPU | Ready |
-| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the battery box and fifth wheel add their holes (front axle holes are in) |
+| [Frame rails](#frame-rails) | `frame_rails.3mf` | PETG | Hold until the fifth wheel adds its holes (front axle and battery box holes are in) |
 | [Frame crossmembers](#frame-crossmembers) | `frame_crossmembers.3mf` | PETG | Ready |
 | [Wheel rims](#wheel-rims) | `wheel_rims.3mf` | PETG | Ready |
 | [Rear wheel hubs](#rear-wheel-hubs) | `wheel_hubs.3mf` | PETG | Ready once the D-shaft is measured |
 | [Tires](#tires-tpu) | `tires_drive.3mf`, `tires_steer.3mf` | TPU | Print one first and tune `TIRE_STRETCH` on a rim |
 | [Front axle](#front-axle) | `front_axle.3mf` | PETG | Ready (check the kingpin fit) |
 | [Steering parts](#steering-parts) | `steering_parts.3mf` | PETG | Ready; servo tab screw size VERIFY |
+| [Battery box](#battery-box) | `battery_box.3mf` | PETG (+ red handle) | Hold until the 3S pack is measured |
 
 ## Printer and general settings
 
@@ -197,8 +198,8 @@ with `COUPLER_CLR` 0.15.
 | Supports | None |
 | Plate settings | Brim 3 mm (long thin parts), or glue stick on the textured plate |
 
-**Hold this print** until the battery box and fifth wheel are designed: they add their own
-holes to the rails (the front axle's 8 holes per front piece are already in). The generator puts them in automatically.
+**Hold this print** until the fifth wheel is designed: it adds its own holes to the rails (the front
+axle's and battery box's holes are already in; the box's 3 holes are in both middle pieces so the rails stay identical). The generator puts them in automatically.
 
 **Check after printing:**
 - Each piece is straight (lay it on the glass or a flat table).
@@ -306,5 +307,26 @@ won't go on, lower it. Then print the plates.
 - An M3 screw passes the upper fork arm freely (`M3_CLEAR` 3.4) and threads into the lower arm (`M3_PILOT` 2.5).
 - The tie rod and drag link eyes pass an M2.5 screw freely; the drag link's servo-end eye takes an M2 screw (`M2_PILOT` 1.6, TUNE).
 - The servo drops into the crossmember cutout and its tabs sit flat on the plate.
+
+### Battery box
+
+| | |
+|---|---|
+| File | `export/print/battery_box.3mf` (generator `scripts/gen_battery_box.py`) |
+| Plate holds | Battery box (with the power switch mount), its cover, and the disconnect handle |
+| Quantity per truck | 1 plate |
+| Material | Box: PETG. Cover: PETG or PLA in the body color. Handle: **red** PLA/PETG (filament change or AMS) |
+| Layer height | 0.2 mm |
+| Walls / infill | Box **4 walls**, 25 % gyroid; cover 3 walls, 15 %; handle 100 % (it is tiny) |
+| Orientation | As exported: box on its inner (rail-side) wall with the open side up; cover on its inner face with the ribs and step up; handle standing on its grip |
+| Supports | None. The handle slot and wire hole in the box walls are short bridges |
+
+**Hold this print** until the 3S pack is measured (`BATT_L/W/H` are VERIFY placeholders: 70 × 57 × 20).
+
+**Check after printing:**
+- The power switch board drops onto the two pegs and an M2.5 × 8 threads into the pad pilot.
+- The handle presses onto the switch knob (`SW_KNOB` + `FIT_PRESS`) and slides end to end in the slot.
+- 4 magnets press into the box pads and 4 into the cover. **Check the polarity before gluing:** the cover must snap on, not push off.
+- The pack slides in and out with the cover off, and the cover sits flat with the pack in.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

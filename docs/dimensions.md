@@ -37,11 +37,13 @@ Last updated: 2026-12-01 (extracted from official Bambu files Jody supplied)
 ### Transmitter Shield (XA005): OFFICIAL
 6 ADC + 4 digital inputs, 4.5–12.6 V, 65 mA, 5.5 g. (Only needed if you design a custom remote.)
 
-### Power Switch Module (XA007): OFFICIAL (mount detail VERIFY)
+### Power Switch Module (XA007): OFFICIAL
 | Item | Value |
 |---|---|
 | Envelope incl. connectors | 20.5 × 32.0 × 19.8 |
-| Mounting | 1 × Ø2.7 hole (M2.5) + 2 × Ø2.0 holes 8.0 apart. Confirm hole positions in SolidCraft against the STEP |
+| Mounting | From the STEP (2026-12-02). Board 32 × 20.5 × 1.6. One Ø2.7 hole (M2.5) at mid-length, 3.0 in from the long edge that has the tab. Two Ø2.0 holes 5.0 in from that edge, ±4.0 along the length |
+| Slide switch | Body 12.7 × 6.7, top 11.4 above the board face. Knob 3.9 square, 2.16 tall, slides along the board's 20.5 width; its center is 15.0 from the tab edge at one end of travel (travel ≈ 2, VERIFY). Solder pins 4.6 below the board |
+| Connectors | Two side-entry XH2.54 2P, one at each 32 mm end (plugs go in along the board's length), 6.0 tall on the switch side |
 | Rating | max 12.7 V, XH2.54 2P in/out, 4.1 g |
 
 ### WS2812 LED Hub (XA006): OFFICIAL
@@ -184,7 +186,7 @@ gearbox + hub stack fits that width.
 
 ## Still VERIFY (do these in SolidCraft against the STEP files, then caliper-check)
 1. Gearbox mounting interface (copy from the official Truck)
-2. Power switch module hole positions
+2. ~~Power switch module hole positions~~ (done 2026-12-02 from the STEP)
 3. Differential half-shaft interface
 4. Gearbox output retaining screw size/length
 5. WS2812 LED lead length
