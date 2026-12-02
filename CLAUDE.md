@@ -34,7 +34,9 @@ Read this whole file before doing anything. Then read `docs/decisions.md` and
    ecosystem, any standard metric fasteners, and only *common, easily obtained* extras
    (e.g., small ball bearings, steel rod, heat-set inserts, O-rings). If you want a part
    outside the ecosystem, say so explicitly, explain why, and give a CyberBrick-only
-   alternative.
+   alternative. **Approved exceptions (Jody, 2026-12-02, 1:14 switch):** one JGB37-520 12 V gear
+   motor and a 3S 18650 11.1 V pack (as the GORAL 815 uses); TPU filament for printed tires.
+   Bearings: prefer Bambu's 6700ZZ (b-ea032).
 9. **No logos or trademarks** on printed parts (no real truck brand badges or grilles
    copied exactly). Generic "conventional long-nose" styling only.
 
@@ -53,13 +55,15 @@ if their license is unclear; add them to `.gitignore`.
 
 ## 2. Project goal and scope
 
-**Vehicle:** Conventional (long-nose) Class 8 tractor, 6x4 layout look (tandem rear
-axles), with a working fifth wheel, plus a detachable box trailer as a later phase.
+**Vehicle:** Conventional (long-nose) Class 8 tractor at **1:14** (decided 2026-12-02; was 1:30,
+recoverable from git tag `scale-1to30`), 6x4 with dual rear wheels, about 557 × 185 × 285 mm,
+with a working fifth wheel, plus a detachable box trailer as a later phase. Bambu/CyberBrick
+electronics; one JGB37-520 motor; printed TPU tires on printed rims; printed diffs.
 
 **Functional targets (v1 tractor):**
 - Proportional throttle forward/reverse
 - Proportional servo steering with Ackermann geometry
-- One motor drives rear axle 1; a 20T idler between the two diff ring gears drives rear axle 2 (decided 2026-12-02)
+- One JGB37-520 motor drives both rear axles (printed diffs; drivetrain layout to be designed at 1:14)
 - Working headlights, marker lights, tail/brake lights (WS2812)
 - Body (hood + cab + sleeper) removable without tools (magnets), for battery access
 - Fifth wheel that can couple a trailer kingpin; servo-actuated release is a stretch goal
@@ -244,7 +248,8 @@ reads it and adds the values it needs as SolidCraft design parameters (via
 `scripts/scparams.py`), so each part design carries live, editable parameters. The block below
 is the original starting set; the JSON is authoritative.
 
-Starting values (scale ≈ 1:30, set by the Ø33.7 mm tire vs. a ~1 m real drive tire):
+Original 1:30 starting values, kept for history only. The project is now **1:14** (2026-12-02): real
+dimension / 14, tire Ø75. `params/semi_globals.json` holds the current set:
 
 ```
 "SCALE"            = 30
@@ -336,7 +341,8 @@ generating script so any part can be rebuilt from scratch.
 ## 8. Design-for-print rules
 
 - **Material:** PLA for body/cosmetic; **PETG** for chassis, steering knuckles, gear
-  mounts and the fifth wheel (tougher, less brittle). Tires are the kit rubber tires.
+  mounts and the fifth wheel (tougher, less brittle). Tires are printed TPU on printed rims
+  (1:14: the kit Ø33.7 tires are too small).
 - **Nozzle/layers:** 0.4 mm nozzle, 0.2 mm layers default; 0.12 mm for small cab details.
 - **Walls:** ≥ 4 perimeters on anything holding a screw; 25–40% gyroid infill structural.
 - **Screws:** M2.5×6 BHCS self-tapping into `SCREW_PILOT` holes, with ≥ 5 mm boss depth.
@@ -383,7 +389,8 @@ generating script so any part can be rebuilt from scratch.
 - Lock `FIT_*`, `SCREW_PILOT`, `MAGNET_D` in params. Commit.
 
 ### Phase 1: Chassis + rear tandem
-- Ladder frame rails + crossmembers; axle-1 drive housing, axle-2 housing, tandem idler; rear hubs for the tires.
+- Drivetrain layout at 1:14 (JGB37-520 motor, printed diffs on 6700ZZ bearings, both rear axles driven);
+  ladder frame rails (split for the bed) + crossmembers; printed TPU tires and rims; battery box.
 - Bench test: battery → switch → receiver → motors, drive the wheels from the remote.
 
 ### Phase 2: Front axle + steering
@@ -408,8 +415,7 @@ generating script so any part can be rebuilt from scratch.
   deceleration, turn signals tied to steering angle, hazard flash on button.
 
 ### Phase 7: Trailer (optional)
-- Box or flatbed trailer sized to print in sections (target ≤ 300 mm long at 1:30 for a
-  ~28 ft pup trailer). Kingpin, landing gear (manual or push rod), tandem trailer axles
+- Box or flatbed trailer sized to print in sections (a 28 ft pup trailer is ~610 mm long at 1:14). Kingpin, landing gear (manual or push rod), tandem trailer axles
   (free-rolling). Optional second core + receiver for lights / powered landing gear,
   bound as a second vehicle.
 
@@ -452,12 +458,13 @@ cyberbrick-semi/
 | Multi-Function Core Board | 1 (+1 remote, +1 trailer opt.) | CyberBrick |
 | Receiver Shield | 1 (+1 trailer opt.) | CyberBrick |
 | Transmitter Shield + inputs | 1 | CyberBrick |
-| 030 motor + 1:48 gearbox | 2 | CyberBrick |
+| JGB37-520 12 V/200 rpm gear motor | 1 | approved exception (AliExpress) |
 | 9g 180° servo | 1 (+1 fifth-wheel release) | CyberBrick |
 | WS2812 LED + LED hub | 4–6 LEDs, 2 hubs | CyberBrick |
-| 14500 7.4V battery + charger | 1 | CyberBrick |
+| 3S 18650 11.1 V pack + charger | 1 | approved exception |
 | Power switch module | 1 | CyberBrick |
-| Ø33.7 tires | 10 for full 6x4 look (2 front + 8 rear duals) or 6 singles | CyberBrick (extra tires sold separately) |
+| Printed TPU tires + printed rims (Ø75) | 10 (2 front + 8 rear duals) | printed |
+| 6700ZZ bearings 10×15×4 | ~20 | Bambu (b-ea032) |
 | M2.5×6 BHCS | ~60 | Kit / any supplier |
 | M2.5 BHCS other lengths (8, 10, 12) | as needed | common |
 | 4×2 mm magnets | 12–16 | Kit |
