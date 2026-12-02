@@ -26,8 +26,10 @@ def steps(names, local=None):
     p = load()
     out = []
     for n in names:
-        out.append({"command": "parameters.add",
-                    "params": {"name": n, "expression": f"{p[n]['value']}{unit(n)}"}})
+        prm = {"name": n, "expression": f"{p[n]['value']}{unit(n)}"}
+        if n in UNITLESS:
+            prm["unit"] = ""   # a bare number would otherwise default to mm
+        out.append({"command": "parameters.add", "params": prm})
     for n, e in (local or {}).items():
         out.append({"command": "parameters.add", "params": {"name": n, "expression": e}})
     return out

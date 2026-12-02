@@ -1,0 +1,816 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "33.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "13.85 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_FRONT",
+    "expression": "72 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR",
+    "expression": "70 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "REAR_DUALS",
+    "expression": "0",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "58 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DUAL_GAP",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEELBASE",
+    "expression": "175 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TANDEM_SPACING",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_GAP",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_H",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIDE_HEIGHT",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_W",
+    "expression": "86 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_ROOF_H",
+    "expression": "125 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIFTH_WHEEL_OFFSET",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIFTH_WHEEL_H",
+    "expression": "43 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIFTH_WHEEL_W",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_OVERHANG",
+    "expression": "33 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BBC",
+    "expression": "107 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_L",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEPER_L",
+    "expression": "60 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_W",
+    "expression": "66 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HOOD_H",
+    "expression": "65 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FENDER_CLEAR",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_REAR_OVERHANG",
+    "expression": "68 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BATT_L",
+    "expression": "51.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BATT_W",
+    "expression": "28.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BATT_H",
+    "expression": "16.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_L",
+    "expression": "30.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_W",
+    "expression": "29.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_H",
+    "expression": "22.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_SHIFT",
+    "expression": "7.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_NEAR",
+    "expression": "10.29 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_FAR",
+    "expression": "64.64 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_H",
+    "expression": "22 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_T",
+    "expression": "18 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_Z0",
+    "expression": "-1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GB_U0",
+    "expression": "-21.81 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_OUT_DX",
+    "expression": "21.29 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_OUT_DZ",
+    "expression": "10.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GEAR_D",
+    "expression": "28.75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GEAR_W",
+    "expression": "5.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_GEAR_U0",
+    "expression": "-3.36 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_DIFF_D",
+    "expression": "22.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRV_DIFF_W",
+    "expression": "25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "X_R1",
+    "expression": "-(WHEELBASE - TANDEM_SPACING/2)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "X_R2",
+    "expression": "-(WHEELBASE + TANDEM_SPACING/2)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "X_FRAME_REAR",
+    "expression": "-(WHEELBASE + TANDEM_SPACING/2 + FRAME_REAR_OVERHANG)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "X_CAB_BACK",
+    "expression": "FRONT_OVERHANG - BBC"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_FRAME_TOP",
+    "expression": "RIDE_HEIGHT + FRAME_RAIL_H"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_Z",
+    "expression": "TIRE_OD/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_R_ACT",
+    "expression": "TRACK_REAR + REAR_DUALS*(TRACK_REAR_DUAL - TRACK_REAR)"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     0,
+     "TRACK_FRONT/2 - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Tire_FL",
+    "body_name": "Tire_FL"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     0,
+     "-TRACK_FRONT/2 - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Tire_FR",
+    "body_name": "Tire_FR"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "TRACK_R_ACT/2 - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Tire_R1L",
+    "body_name": "Tire_R1L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "-TRACK_R_ACT/2 - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Tire_R1R",
+    "body_name": "Tire_R1R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "(TRACK_R_ACT/2 + REAR_DUALS*(TIRE_W + DUAL_GAP)) - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Dual_R1L",
+    "body_name": "Dual_R1L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "-(TRACK_R_ACT/2 + REAR_DUALS*(TIRE_W + DUAL_GAP)) - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Dual_R1R",
+    "body_name": "Dual_R1R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "TRACK_R_ACT/2 - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Tire_R2L",
+    "body_name": "Tire_R2L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "-TRACK_R_ACT/2 - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Tire_R2R",
+    "body_name": "Tire_R2R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "(TRACK_R_ACT/2 + REAR_DUALS*(TIRE_W + DUAL_GAP)) - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Dual_R2L",
+    "body_name": "Dual_R2L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "TIRE_OD",
+    "height": "TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "-(TRACK_R_ACT/2 + REAR_DUALS*(TIRE_W + DUAL_GAP)) - TIRE_W/2",
+     "TIRE_OD/2"
+    ],
+    "operation": "new",
+    "name": "Dual_R2R",
+    "body_name": "Dual_R2R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "FRONT_OVERHANG - 3 - X_FRAME_REAR",
+    "width": "FRAME_RAIL_T",
+    "height": "FRAME_RAIL_H",
+    "corner": [
+     "X_FRAME_REAR",
+     "FRAME_RAIL_GAP/2",
+     "RIDE_HEIGHT"
+    ],
+    "operation": "new",
+    "name": "Rail_L",
+    "body_name": "Rail_L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "FRONT_OVERHANG - 3 - X_FRAME_REAR",
+    "width": "FRAME_RAIL_T",
+    "height": "FRAME_RAIL_H",
+    "corner": [
+     "X_FRAME_REAR",
+     "-FRAME_RAIL_GAP/2 - FRAME_RAIL_T",
+     "RIDE_HEIGHT"
+    ],
+    "operation": "new",
+    "name": "Rail_R",
+    "body_name": "Rail_R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "BBC - CAB_L",
+    "width": "HOOD_W",
+    "height": "HOOD_H - Z_FRAME_TOP",
+    "corner": [
+     "X_CAB_BACK + CAB_L",
+     "-HOOD_W/2",
+     "Z_FRAME_TOP"
+    ],
+    "operation": "new",
+    "name": "Env_Hood",
+    "body_name": "Env_Hood"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "CAB_L",
+    "width": "BODY_W",
+    "height": "CAB_ROOF_H - Z_FRAME_TOP",
+    "corner": [
+     "X_CAB_BACK",
+     "-BODY_W/2",
+     "Z_FRAME_TOP"
+    ],
+    "operation": "new",
+    "name": "Env_Cab",
+    "body_name": "Env_Cab"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "SLEEPER_L",
+    "width": "BODY_W",
+    "height": "CAB_ROOF_H - Z_FRAME_TOP",
+    "corner": [
+     "X_CAB_BACK - SLEEPER_L",
+     "-BODY_W/2",
+     "Z_FRAME_TOP"
+    ],
+    "operation": "new",
+    "name": "Env_Sleeper",
+    "body_name": "Env_Sleeper"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "FIFTH_WHEEL_W",
+    "width": "FIFTH_WHEEL_W",
+    "height": 3,
+    "corner": [
+     "-(WHEELBASE - FIFTH_WHEEL_OFFSET) - FIFTH_WHEEL_W/2",
+     "-FIFTH_WHEEL_W/2",
+     "FIFTH_WHEEL_H - 3"
+    ],
+    "operation": "new",
+    "name": "FifthWheel",
+    "body_name": "FifthWheel"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "BATT_L",
+    "width": "BATT_W",
+    "height": "BATT_H",
+    "corner": [
+     "X_R1 + DRV_GB_FAR + 2",
+     "-BATT_W/2",
+     "RIDE_HEIGHT - BATT_H + 2"
+    ],
+    "operation": "new",
+    "name": "Battery",
+    "body_name": "Battery"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "RX_L",
+    "width": "RX_W",
+    "height": "RX_H",
+    "corner": [
+     "X_CAB_BACK - 31",
+     "-RX_W/2",
+     "Z_FRAME_TOP"
+    ],
+    "operation": "new",
+    "name": "Receiver",
+    "body_name": "Receiver"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "DRV_GB_FAR - DRV_GB_NEAR",
+    "width": "DRV_GB_T",
+    "height": "DRV_GB_H",
+    "corner": [
+     "X_R1 + DRV_GB_NEAR",
+     "-(DRV_GB_U0 + DRV_GB_T + DRV_SHIFT)",
+     "AXLE_Z + DRV_GB_Z0"
+    ],
+    "operation": "new",
+    "name": "Gearbox_R1",
+    "body_name": "Gearbox_R1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "DRV_GEAR_D",
+    "height": "DRV_GEAR_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1 + DRV_OUT_DX",
+     "-(DRV_GEAR_U0 + DRV_GEAR_W + DRV_SHIFT)",
+     "AXLE_Z + DRV_OUT_DZ"
+    ],
+    "operation": "new",
+    "name": "OutGear_R1",
+    "body_name": "OutGear_R1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "DRV_DIFF_D",
+    "height": "DRV_DIFF_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "-(DRV_DIFF_W/2 + DRV_SHIFT)",
+     "AXLE_Z"
+    ],
+    "operation": "new",
+    "name": "Diff_R1",
+    "body_name": "Diff_R1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "DRV_GB_FAR - DRV_GB_NEAR",
+    "width": "DRV_GB_T",
+    "height": "DRV_GB_H",
+    "corner": [
+     "X_R2 - DRV_GB_FAR",
+     "DRV_GB_U0 + DRV_SHIFT",
+     "AXLE_Z + DRV_GB_Z0"
+    ],
+    "operation": "new",
+    "name": "Gearbox_R2",
+    "body_name": "Gearbox_R2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "DRV_GEAR_D",
+    "height": "DRV_GEAR_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2 - DRV_OUT_DX",
+     "DRV_GEAR_U0 + DRV_SHIFT",
+     "AXLE_Z + DRV_OUT_DZ"
+    ],
+    "operation": "new",
+    "name": "OutGear_R2",
+    "body_name": "OutGear_R2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "DRV_DIFF_D",
+    "height": "DRV_DIFF_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "-DRV_DIFF_W/2 + DRV_SHIFT",
+     "AXLE_Z"
+    ],
+    "operation": "new",
+    "name": "Diff_R2",
+    "body_name": "Diff_R2"
+   }
+  }
+ ]
+}

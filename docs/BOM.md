@@ -17,6 +17,7 @@ contents list before ordering extras.
 | 3-position rocker (lights) | 1 | 2 | VERIFY | VERIFY | CyberBrick |
 | Momentary button (fifth wheel, stretch) | 1 | 2 | VERIFY | VERIFY | CyberBrick |
 | 030 motor + 1:48 gearbox | 2 | 4 | 4 | 0 | CyberBrick |
+| LA026 plastic differential gear kit (1 pack = 1 diff) | 2 (one per tandem axle) | 4 | VERIFY | **up to 4** | CyberBrick |
 | 9g 180° servo, steering | 1 | 2 | 1 | **1** | CyberBrick |
 | 9g 180° servo, fifth-wheel release (stretch) | 1 | 2 | 0 | 2 if stretch | CyberBrick |
 | WS2812 LED | 6 (2 head, 2 marker, 2 tail) | 12 | 6 | **6** | CyberBrick |
@@ -43,6 +44,7 @@ contents list before ordering extras.
 - Powered trailer (lights/landing gear): +1 core + 1 receiver each. None are spare with 2 remotes.
 
 ## Shopping list (beyond the Ultimate kit)
+- LA026 differential kits: 4 minus however many come in the Ultimate kit
 - 1 × 9g 180° servo
 - 6 × WS2812 LED, 2 × LED hub
 - 2 × 3×AAA battery case (XA012)
