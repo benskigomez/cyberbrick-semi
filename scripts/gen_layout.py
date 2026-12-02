@@ -4,8 +4,8 @@ Envelope bodies only (not printable parts): where things go, driven by params.
 Frame: origin on the ground, centered between the front wheels, X forward, Y left, Z up.
 Front axle at x = 0; tandem center at x = -WHEELBASE.
 Bodies: tires (front, rear singles, rear dual-outer add-ons), frame rails, hood/cab/sleeper
-envelopes, fifth-wheel plate, battery and receiver placeholders, 2 drive modules
-(gearbox + output gear + diff, official Truck geometry).
+envelopes, fifth-wheel plate, battery and receiver placeholders, the axle-1 drive module
+(gearbox + output gear + diff, official Truck geometry) and the axle-2 tag-axle pumpkin.
 Prints the expected volume and bbox for the build check.
 """
 import math
@@ -21,7 +21,7 @@ NAMES = ["TIRE_OD", "TIRE_W", "TRACK_FRONT", "TRACK_REAR", "REAR_DUALS", "TRACK_
          "FENDER_CLEAR", "FRAME_REAR_OVERHANG", "BATT_L", "BATT_W", "BATT_H",
          "RX_L", "RX_W", "RX_H", "DRV_SHIFT", "DRV_GB_NEAR", "DRV_GB_FAR", "DRV_GB_H",
          "DRV_GB_T", "DRV_GB_Z0", "DRV_GB_U0", "DRV_OUT_DX", "DRV_OUT_DZ", "DRV_GEAR_D",
-         "DRV_GEAR_W", "DRV_GEAR_U0", "DRV_DIFF_D", "DRV_DIFF_W", "HSG_GB_GAP", "HSG_MCM_T"]
+         "DRV_GEAR_W", "DRV_GEAR_U0", "DRV_DIFF_D", "DRV_DIFF_W", "HSG_GB_GAP", "HSG_MCM_T", "TAG_PUMPKIN_W"]
 cmds = scparams.steps(NAMES, {
     "X_R1": "-(WHEELBASE - TANDEM_SPACING/2)",     # rear axle 1
     "X_R2": "-(WHEELBASE + TANDEM_SPACING/2)",     # rear axle 2
@@ -83,21 +83,17 @@ def cyl_y(name, x, y0, z, d, w):
         "operation": "new", "name": name, "body_name": name}})
 
 
-# Drive modules copied from the official Truck: gearbox along the frame, printed 21T output gear
+# Drive module copied from the official Truck: gearbox along the frame, printed 21T output gear
 # meshing with the diff on the axle. Official frame is X right / Y forward, ours X forward / Y left,
-# so official lateral u maps to y = -u. Axle 1: gearbox points forward (d=+1). Axle 2: the same
-# module turned 180 deg about Z (d=-1): gearbox rearward, lateral offsets mirrored.
-for ax, d in (("R1", 1), ("R2", -1)):
-    X = f"X_{ax}"
-    gb_x = f"{X} + DRV_GB_NEAR" if d > 0 else f"{X} - DRV_GB_FAR"
-    gb_y = "-(DRV_GB_U0 + DRV_GB_T + DRV_SHIFT)" if d > 0 else "DRV_GB_U0 + DRV_SHIFT"
-    box(f"Gearbox_{ax}", [gb_x, gb_y, "AXLE_Z + DRV_GB_Z0"], "DRV_GB_FAR - DRV_GB_NEAR",
-        "DRV_GB_T", "DRV_GB_H")
-    gear_y = "-(DRV_GEAR_U0 + DRV_GEAR_W + DRV_SHIFT)" if d > 0 else "DRV_GEAR_U0 + DRV_SHIFT"
-    cyl_y(f"OutGear_{ax}", f"{X} {'+' if d > 0 else '-'} DRV_OUT_DX", gear_y,
-          "AXLE_Z + DRV_OUT_DZ", "DRV_GEAR_D", "DRV_GEAR_W")
-    diff_y = "-(DRV_DIFF_W/2 + DRV_SHIFT)" if d > 0 else "-DRV_DIFF_W/2 + DRV_SHIFT"
-    cyl_y(f"Diff_{ax}", X, diff_y, "AXLE_Z", "DRV_DIFF_D", "DRV_DIFF_W")
+# so official lateral u maps to y = -u. Only axle 1 is driven (gearbox points forward). Axle 2 is
+# an unpowered tag axle: free-wheeling half-shafts and a dummy pumpkin (gen_tag_housing.py).
+X = "X_R1"
+box("Gearbox_R1", [f"{X} + DRV_GB_NEAR", "-(DRV_GB_U0 + DRV_GB_T + DRV_SHIFT)", "AXLE_Z + DRV_GB_Z0"],
+    "DRV_GB_FAR - DRV_GB_NEAR", "DRV_GB_T", "DRV_GB_H")
+cyl_y("OutGear_R1", f"{X} + DRV_OUT_DX", "-(DRV_GEAR_U0 + DRV_GEAR_W + DRV_SHIFT)",
+      "AXLE_Z + DRV_OUT_DZ", "DRV_GEAR_D", "DRV_GEAR_W")
+cyl_y("Diff_R1", X, "-(DRV_DIFF_W/2 + DRV_SHIFT)", "AXLE_Z", "DRV_DIFF_D", "DRV_DIFF_W")
+cyl_y("Pumpkin_R2", "X_R2", "-TAG_PUMPKIN_W/2", "AXLE_Z", "DRV_DIFF_D", "TAG_PUMPKIN_W")
 
 scparams.write("semi_layout", cmds)
 
@@ -116,9 +112,10 @@ rx = v["RX_L"] * v["RX_W"] * v["RX_H"]
 gb = (v["DRV_GB_FAR"] - v["DRV_GB_NEAR"]) * v["DRV_GB_T"] * v["DRV_GB_H"]
 gear = math.pi * (v["DRV_GEAR_D"] / 2) ** 2 * v["DRV_GEAR_W"]
 diff = math.pi * (v["DRV_DIFF_D"] / 2) ** 2 * v["DRV_DIFF_W"]
-total = 10 * tire_v + 2 * rail + hood + cab + slp + fw + bat + rx + 2 * (gb + gear + diff)
+pk = math.pi * (v["DRV_DIFF_D"] / 2) ** 2 * v["TAG_PUMPKIN_W"]
+total = 10 * tire_v + 2 * rail + hood + cab + slp + fw + bat + rx + gb + gear + diff + pk
 tr = v["TRACK_REAR_DUAL"] if v["REAR_DUALS"] else v["TRACK_REAR"]
 rear_y = tr / 2 + v["REAR_DUALS"] * (v["TIRE_W"] + v["DUAL_GAP"]) + v["TIRE_W"] / 2
 ymax = max(rear_y, v["TRACK_FRONT"] / 2 + v["TIRE_W"] / 2, v["BODY_W"] / 2)
-print(f"expect: 24 bodies, volume {total:.2f}, bbox x [{x_rear}, {v['FRONT_OVERHANG']}] "
+print(f"expect: 22 bodies, volume {total:.2f}, bbox x [{x_rear}, {v['FRONT_OVERHANG']}] "
       f"y +/-{ymax:.3f} z [0, {v['CAB_ROOF_H']}]")

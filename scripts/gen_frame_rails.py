@@ -3,8 +3,9 @@
 Each rail is 2 printed pieces (256 mm bed), both rails split at X_R1 + HSG_SPLIT_V, inside the
 axle-1 drive housing's doubler plates, which bolt to both pieces and are the splice. The drive
 housings are symmetric left/right, so the left and right rails are identical: print the
-2-piece set twice per truck. Axle 2's housing is the same part turned 180 deg, so its bolts
-sit at X_R2 - v for each v in HSG_RAIL_BOLT_V.
+2-piece set twice per truck.
+Axle 2 is an unpowered tag axle (gen_tag_housing.py); its housing bolts sit at X_R2 + v for each
+v in TAG_RAIL_BOLT_V. CmRear is the rear crossmember (tail lights), CM_FRONT_IN from the rail end.
 
 Modeled in PRINT orientation (flat on the side, per CLAUDE.md §8):
   print X = along the rail, rearward from the piece's front end; print Y = rail height;
@@ -31,6 +32,7 @@ LOCAL = {
 }
 cmds = scparams.steps(NAMES, LOCAL)
 BOLT_V = scparams.load()["HSG_RAIL_BOLT_V"]["value"]
+TAG_V = scparams.load()["TAG_RAIL_BOLT_V"]["value"]
 
 holes = {
     "CmFront": "RAIL_FRONT - CM_FRONT_IN",
@@ -39,10 +41,12 @@ holes = {
     "BattF": "X_BATT_R + BATT_L - BATT_HOLE_IN",
     "BattR": "X_BATT_R + BATT_HOLE_IN",
     "CmFifth": "-WHEELBASE",
+    "CmRear": "RAIL_REAR + CM_FRONT_IN",
 }
 for k, v in enumerate(BOLT_V):
     holes[f"R1_{k}"] = f"X_R1 + {v} mm"
-    holes[f"R2_{k}"] = f"X_R2 - {v} mm"
+for k, v in enumerate(TAG_V):
+    holes[f"R2_{k}"] = f"X_R2 + ({v} mm)"
 
 pieces = [("Rail_F", "RAIL_FRONT", "SPLIT", holes), ("Rail_R", "SPLIT", "RAIL_REAR", holes)]
 

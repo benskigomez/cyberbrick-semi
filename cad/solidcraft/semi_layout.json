@@ -180,7 +180,7 @@
    "command": "parameters.add",
    "params": {
     "name": "FRAME_REAR_OVERHANG",
-    "expression": "71 mm"
+    "expression": "30 mm"
    }
   },
   {
@@ -335,6 +335,13 @@
    "params": {
     "name": "HSG_MCM_T",
     "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TAG_PUMPKIN_W",
+    "expression": "20 mm"
    }
   },
   {
@@ -771,46 +778,10 @@
    }
   },
   {
-   "command": "solid.box",
-   "params": {
-    "length": "DRV_GB_FAR - DRV_GB_NEAR",
-    "width": "DRV_GB_T",
-    "height": "DRV_GB_H",
-    "corner": [
-     "X_R2 - DRV_GB_FAR",
-     "DRV_GB_U0 + DRV_SHIFT",
-     "AXLE_Z + DRV_GB_Z0"
-    ],
-    "operation": "new",
-    "name": "Gearbox_R2",
-    "body_name": "Gearbox_R2"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "DRV_GEAR_D",
-    "height": "DRV_GEAR_W",
-    "axis": [
-     0,
-     1,
-     0
-    ],
-    "base": [
-     "X_R2 - DRV_OUT_DX",
-     "DRV_GEAR_U0 + DRV_SHIFT",
-     "AXLE_Z + DRV_OUT_DZ"
-    ],
-    "operation": "new",
-    "name": "OutGear_R2",
-    "body_name": "OutGear_R2"
-   }
-  },
-  {
    "command": "solid.cylinder",
    "params": {
     "diameter": "DRV_DIFF_D",
-    "height": "DRV_DIFF_W",
+    "height": "TAG_PUMPKIN_W",
     "axis": [
      0,
      1,
@@ -818,12 +789,12 @@
     ],
     "base": [
      "X_R2",
-     "-DRV_DIFF_W/2 + DRV_SHIFT",
+     "-TAG_PUMPKIN_W/2",
      "AXLE_Z"
     ],
     "operation": "new",
-    "name": "Diff_R2",
-    "body_name": "Diff_R2"
+    "name": "Pumpkin_R2",
+    "body_name": "Pumpkin_R2"
    }
   }
  ]

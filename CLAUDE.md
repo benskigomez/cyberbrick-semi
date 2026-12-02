@@ -59,7 +59,7 @@ axles), with a working fifth wheel, plus a detachable box trailer as a later pha
 **Functional targets (v1 tractor):**
 - Proportional throttle forward/reverse
 - Proportional servo steering with Ackermann geometry
-- Rear drive on tandem axles
+- Rear drive on rear axle 1; rear axle 2 is a free-rolling tag axle with a dummy diff (decided 2026-12-02)
 - Working headlights, marker lights, tail/brake lights (WS2812)
 - Body (hood + cab + sleeper) removable without tools (magnets), for battery access
 - Fifth wheel that can couple a trailer kingpin; servo-actuated release is a stretch goal
@@ -175,8 +175,8 @@ Tractor receiver (v1):
 
 | Port | Device | Notes |
 |---|---|---|
-| Motor A | 030 motor + 1:48 gearbox, rear axle 1 | |
-| Motor B | 030 motor + 1:48 gearbox, rear axle 2 | Same direction as A; flip in software if mounted mirrored |
+| Motor A | 030 motor + 1:48 gearbox, rear axle 1 | The only drive motor |
+| Motor B | spare | Axle 2 free-rolls (2026-12-02); free for e.g. powered landing gear or a winch later |
 | Servo 1 | 180° servo, steering | Center trim + endpoint limits in software |
 | Servo 2 | 180° servo, fifth wheel release (stretch) | Extra servo needed beyond the kit's one 180° |
 | Servo 3 | spare | |
@@ -195,7 +195,7 @@ differential on rear axle 1, with axle 2 driven by a printed gear train or left 
 dummy. Document the choice in `docs/decisions.md`.
 
 Remote mapping (default; adjust in the app):
-- Left stick Y → throttle (Motor A + B)
+- Left stick Y → throttle (Motor A)
 - Right stick X → steering (Servo 1)
 - 3-position rocker → lights off / running / full
 - Momentary button → fifth wheel release (stretch)
@@ -360,6 +360,13 @@ generating script so any part can be rebuilt from scratch.
 - **Clearances:** steer the front wheels to full lock in the assembly and run an
   interference check; tire must not touch the frame or fenders.
 - **Center of gravity:** battery low and roughly over the tandem for traction.
+- **Scale detail and hiding (Jody, 2026-12-02):** every visible part should look like a real
+  truck part once its interfaces are fixed: rivet/bolt rows on rails and crossmembers, panel
+  lines, steps, fuel tanks, battery box, air tanks, mud flaps, light housings. Hardware that
+  isn't on a real truck stays out of sight: receiver in the sleeper, battery between the rails
+  behind the fuel tanks / battery box, switch reached through a tank or box detail, wires
+  inside the rails and body. Use the cab, sleeper, hood and fuel tanks as hiding places.
+  Keep detail printable (≥0.8 mm features, no unsupported overhangs) and generic (no brands).
 
 ---
 
@@ -375,8 +382,8 @@ generating script so any part can be rebuilt from scratch.
   SolidCraft (`scripts/gen_fit_coupon.py`).
 - Lock `FIT_*`, `SCREW_PILOT`, `MAGNET_D` in params. Commit.
 
-### Phase 1: Chassis + rear tandem drive
-- Ladder frame rails + crossmembers; tandem gearbox mounts; rear hubs for the tires.
+### Phase 1: Chassis + rear tandem
+- Ladder frame rails + crossmembers; axle-1 drive housing, axle-2 tag housing; rear hubs for the tires.
 - Bench test: battery → switch → receiver → motors, drive the wheels from the remote.
 
 ### Phase 2: Front axle + steering

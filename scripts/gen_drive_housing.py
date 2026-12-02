@@ -1,7 +1,7 @@
 """Drive module housing -> cad/solidcraft/drive_housing.json  (run: python -I scripts/gen_drive_housing.py)
 
-One identical housing per tandem axle. Modeled at AXLE 1 in vehicle coordinates (X forward,
-Y left, Z up; axle 1 at x = X_R1); axle 2 uses the same part turned 180 deg about Z.
+Drive housing for rear axle 1, the only driven axle (axle 2 is a tag axle: gen_tag_housing.py).
+Modeled at AXLE 1 in vehicle coordinates (X forward, Y left, Z up; axle 1 at x = X_R1).
 v = x - X_R1 is the distance from the axle along the gearbox.
 
 The diff is centered (DRV_SHIFT 0, as on the official Truck) and the gearbox lies under the
