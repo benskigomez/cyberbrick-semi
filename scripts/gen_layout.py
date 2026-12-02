@@ -21,7 +21,7 @@ NAMES = ["TIRE_OD", "TIRE_W", "TRACK_FRONT", "TRACK_REAR", "REAR_DUALS", "TRACK_
          "FENDER_CLEAR", "FRAME_REAR_OVERHANG", "BATT_L", "BATT_W", "BATT_H",
          "RX_L", "RX_W", "RX_H", "MOTOR_GB_D", "MOTOR_L", "MOTOR_OUT_BEHIND_CAB", "PD_M", "PD_T",
          "PROP_D", "AXLE_HSG_D", "AXLE_HSG_W", "AXLE_TUBE_D", "PD_HSG_W", "PD_HSG_L", "BATT_BOX_GAP",
-         "DIFF_PINION_OFFSET"]
+         "DIFF_PINION_OFFSET", "PD_HSG_REAR", "HSG_GEAR_CLR", "HSG_WALL"]
 cmds = scparams.steps(NAMES, {
     "X_R1": "-(WHEELBASE - TANDEM_SPACING/2)",     # rear axle 1
     "X_R2": "-(WHEELBASE + TANDEM_SPACING/2)",     # rear axle 2
@@ -34,7 +34,8 @@ cmds = scparams.steps(NAMES, {
     "TRACK_R_ACT": "TRACK_REAR + REAR_DUALS*(TRACK_REAR_DUAL - TRACK_REAR)",
     "Z_PROP": "TIRE_OD/2 + PD_M*PD_T",             # driveline height: input shafts above the axles
     "X_MOT1": "FRONT_OVERHANG - BBC - MOTOR_OUT_BEHIND_CAB",   # motor output end
-    "X_PD1F": "-(WHEELBASE - TANDEM_SPACING/2) + PD_HSG_L/2",  # axle-1 power divider front face
+    "X_PD1F": "-(WHEELBASE - TANDEM_SPACING/2) + PD_HSG_L",    # axle-1 power divider front face
+    "Z_PD_TOP": "TIRE_OD/2 + PD_M*PD_T + PD_M*(PD_T + 2)/2 + HSG_GEAR_CLR + HSG_WALL",  # housing nose top
     "Y_BB0": "FRAME_RAIL_GAP/2 + FRAME_RAIL_T + BATT_BOX_GAP", # battery inner face (left side)
 })
 
@@ -97,9 +98,10 @@ for ax in ("R1", "R2"):
     cyl(f"DiffHsg_{ax}", [f"X_{ax}", "-AXLE_HSG_W/2", "AXLE_Z"], [0, 1, 0], "AXLE_HSG_D", "AXLE_HSG_W")
     cyl(f"AxleTube_{ax}", [f"X_{ax}", "-(TRACK_R_ACT/2 - TIRE_W/2)", "AXLE_Z"], [0, 1, 0], "AXLE_TUBE_D",
         "TRACK_R_ACT - TIRE_W")
-    box(f"PowerDiv_{ax}", [f"X_{ax} - PD_HSG_L/2", "DIFF_PINION_OFFSET - PD_HSG_W/2", "AXLE_Z + AXLE_HSG_D/2"], "PD_HSG_L",
-        "PD_HSG_W", "Z_PROP + PD_M*(PD_T + 2)/2 + 2 - (AXLE_Z + AXLE_HSG_D/2)")
-cyl("Interaxle", ["X_R2 + PD_HSG_L/2", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "PROP_D", "TANDEM_SPACING - PD_HSG_L")
+    # power divider: housing nose ahead of the axle + input-shaft ridge / rear bearing block (gen_axle_housing.py)
+    box(f"PowerDiv_{ax}", [f"X_{ax} - PD_HSG_REAR", "DIFF_PINION_OFFSET - PD_HSG_W/2", "AXLE_Z + AXLE_HSG_D/2"],
+        "PD_HSG_L + PD_HSG_REAR", "PD_HSG_W", "Z_PD_TOP - (AXLE_Z + AXLE_HSG_D/2)")
+cyl("Interaxle", ["X_R2 + PD_HSG_L", "DIFF_PINION_OFFSET", "Z_PROP"], XF, "PROP_D", "TANDEM_SPACING - PD_HSG_L - PD_HSG_REAR")
 
 scparams.write("semi_layout", cmds)
 
@@ -120,14 +122,15 @@ xr1 = -(v["WHEELBASE"] - v["TANDEM_SPACING"] / 2)
 xm1 = v["FRONT_OVERHANG"] - v["BBC"] - v["MOTOR_OUT_BEHIND_CAB"]
 cylv = lambda dd, h: math.pi * dd * dd / 4 * h
 mot = cylv(v["MOTOR_GB_D"], v["MOTOR_L"])
-prop = cylv(v["PROP_D"], xm1 - (xr1 + v["PD_HSG_L"] / 2)) + cylv(v["PROP_D"], v["TANDEM_SPACING"] - v["PD_HSG_L"])
-pdh = zp + v["PD_M"] * (v["PD_T"] + 2) / 2 + 2 - (v["TIRE_OD"] / 2 + v["AXLE_HSG_D"] / 2)
+prop = cylv(v["PROP_D"], xm1 - (xr1 + v["PD_HSG_L"])) + cylv(v["PROP_D"], v["TANDEM_SPACING"] - v["PD_HSG_L"] - v["PD_HSG_REAR"])
+pdtop = zp + v["PD_M"] * (v["PD_T"] + 2) / 2 + v["HSG_GEAR_CLR"] + v["HSG_WALL"]
+pdh = pdtop - (v["TIRE_OD"] / 2 + v["AXLE_HSG_D"] / 2)
 axl = 2 * (cylv(v["AXLE_HSG_D"], v["AXLE_HSG_W"]) + cylv(v["AXLE_TUBE_D"], tr_ := ((v["TRACK_REAR_DUAL"] if v["REAR_DUALS"] else v["TRACK_REAR"]) - v["TIRE_W"]))
-           + v["PD_HSG_L"] * v["PD_HSG_W"] * pdh)
+           + (v["PD_HSG_L"] + v["PD_HSG_REAR"]) * v["PD_HSG_W"] * pdh)
 total = 10 * tire_v + 2 * rail + hood + cab + slp + fw + bat + rx + mot + prop + axl
 zg = v["TIRE_OD"] / 2 - v["AXLE_HSG_D"] / 2
 print(f"driveline z {zp}; motor x {xm1 - v['MOTOR_L']:.1f}..{xm1:.1f}, z {zp - v['MOTOR_GB_D']/2:.1f}..{zp + v['MOTOR_GB_D']/2:.1f} "
-      f"(rails {v['RIDE_HEIGHT']}..{ztop}); diff ground clearance {zg}; power-divider top {zp + v['PD_M']*(v['PD_T']+2)/2 + 2}")
+      f"(rails {v['RIDE_HEIGHT']}..{ztop}); diff ground clearance {zg}; power-divider top {pdtop}")
 assert pdh > 0 and v["MOTOR_GB_D"] < v["FRAME_RAIL_GAP"]
 tr = v["TRACK_REAR_DUAL"] if v["REAR_DUALS"] else v["TRACK_REAR"]
 rear_y = tr / 2 + v["REAR_DUALS"] * (v["TIRE_W"] + v["DUAL_GAP"]) + v["TIRE_W"] / 2

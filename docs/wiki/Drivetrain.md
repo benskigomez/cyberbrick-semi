@@ -31,8 +31,8 @@ interaxle shaft, so there is no steep shaft angle.
 | Gear | Teeth | Module | Face width | Pitch Ø | Outside Ø | Bore | Per axle |
 |---|---|---|---|---|---|---|---|
 | Ring (part of carrier A) | 28 | 1.5 | 6 | 42.0 | 43.4 | — | 1 |
-| Pinion | 15 | 1.5 | 6 | 22.5 | 25.1 | 5.2 VERIFY | 1 |
-| Side | 16 | 1.25 | 3.8 | 20.0 | 21.3 | 5.2 VERIFY | 2 |
+| Pinion | 15 | 1.5 | 6 | 22.5 | 25.1 | 5 D-bore, blind | 1 |
+| Side | 16 | 1.25 | 3.8 | 20.0 | 21.3 | 5 D-bore | 2 |
 | Spider | 10 | 1.25 | 3.8 | 12.5 | 14.6 | 3.2 (3 mm steel pin) | 2 |
 
 - Straight bevels, 20° pressure angle, 90° shaft angle.
@@ -54,7 +54,38 @@ interaxle shaft, so there is no steep shaft angle.
 - How the teeth are modeled: SolidCraft has no bevel-gear command, so each gear is a loft from the
   large-end tooth outline to the cone tip. See the docstring in `scripts/gen_diff_gears.py`.
 
+## Shafts and bearings (decided 2026-12-02)
+
+All shafts are **5 mm steel D-shaft** (flat 0.5 deep, `SHAFT_FLAT` VERIFY). Printed flanged sleeves
+(OD 9.95, D-bore) carry them in Bambu's 6700ZZ bearings (10 × 15 × 4) and set the end play.
+
+| Shaft | Length (cut) | Bearings | Carries |
+|---|---|---|---|
+| Axle shaft (×4) | ≈ 85, set with the wheel hubs | 2 at the tube end (+ the side gear in the carrier) | side gear → wheel hub |
+| Pinion shaft (×2) | ≈ 20.5 | 2 (one each side of the spur gear) | pinion, lower spur gear |
+| Input shaft (×2) | ≈ 75, set with the couplers | 3 (two at the spur gear, one in the rear block) | upper spur gear; axle 1's continues to the interaxle |
+
+Per axle: 11 × 6700ZZ (2 carrier, 4 wheel end, 2 pinion, 3 input).
+
+## Axle housing (designed 2026-12-02)
+
+One part per rear axle, both identical, split on the axle-center plane into an upper and a lower
+half held by 8 × M2.5 × 8 BHCS.
+- **Drum** Ø52 around the diff. Stubs on its end walls go into the carrier's bearings, with a collar on
+  each inner race, so the housing clamps the two carrier halves together (0.1 end play each side).
+- **Tubes** Ø16 out to Ø21 bells, each holding two wheel bearings, ending 1 mm inside the inner wheel.
+- **Power divider nose**, ahead of the axle (39.5 mm): pinion, then a lip and bearing, the 18/18 spur
+  pair (pinion shaft at axle height, input shaft 22.5 above), a bearing and the front wall. Pinion thrust
+  goes pinion → long sleeve → spur gear → front sleeve → front bearing → front wall.
+- **Ridge and rear block**: the input shaft runs back over the diff (above the carrier, beside the ring) to a third
+  bearing 30 mm behind the axle. On axle 1 it continues to the interaxle (≈ 24 mm gap to axle 2's nose).
+- Ground clearance: 11.5 under the drum, 21.5 under the nose. Nose top at z 75.9, under the rails' top (82)
+  and 8 mm under the fifth wheel on axle 2.
+- **Checked in CAD** (`cad/solidcraft/axle_assembly.sc`): the housing with the full diff, both spur gears,
+  all 11 bearings and 7 sleeves in place has no interference. Layout: housing envelope clear of tires,
+  rails, fifth wheel, battery and motor.
+
 ## Still to design
 
-Axle housings (with the bearing stub tubes that clamp the carrier),
-power-divider housings with the spur pair, propshaft joints, motor mount.
+Propshaft and interaxle couplers (the motor shaft is Ø6 D, VERIFY), motor mount, housing mounts to the frame
+(and suspension), wheel hubs (set the axle shaft length).

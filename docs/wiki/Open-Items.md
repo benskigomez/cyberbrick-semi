@@ -15,18 +15,25 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 | WS2812 lead exit and slot size (`LED_LEAD_SLOT_W/H`) | 4 × 2.5 | light housings |
 | Power switch mounting holes | unknown | switch mount |
 | Heat-set insert hole (`INSERT_HOLE`), only if inserts are used | 3.6 | lids |
+| 5 mm D-shaft: across the flat (`SHAFT_FLAT`) | 4.5 | every D-bore (gears, sleeves) |
+| 6700ZZ inner-race shoulder Ø (`BRG_RACE_D`) | 12.0 (flange / collar must not touch the outer race) | sleeves, stub collars |
 
 ## Decide
 
 | Item | Options | Blocks |
 |---|---|---|
-| Drive shafts (`SHAFT_D`, `PINION_BORE`, `SIDE_BORE`, `DIFF_AXLE_HOLE`) | printed vs. steel rod; Ø5 placeholder (carrier passage Ø6) | gear bores and keys, carrier, housings |
+| ~~Drive shafts~~ | **Decided 2026-12-02: 5 mm steel D-shaft + 6700ZZ with printed sleeves** | — |
+| Housing mounting to the frame / suspension | rigid v1 vs. sprung tandem | frame crossmembers |
 
 ## Tune with the fit coupon
 
 `SCREW_PILOT` 2.15, `MAGNET_D` 4.2, `MAGNET_DEPTH` 2.1, `FIT_PRESS` 0.10, `FIT_SLIDE` 0.25,
 `FIT_LOOSE` 0.40, `LED_POCKET` 6.4. After the gears and carrier are printed: `BEVEL_CLR` 0.15,
-`SPIDER_PIN_HOLE` 3.0 (press fit on the 3 mm pin), `SIDE_THRUST_GAP` 0.2.
+`SPIDER_PIN_HOLE` 3.0 (press fit on the 3 mm pin), `SIDE_THRUST_GAP` 0.2. After the housing and
+sleeves are printed: `SHAFT_BORE` / `PINION_BORE` / `SIDE_BORE` 5.15 (D-bore fit), `BRG_SEAT_CLR` 0.05.
+
+**Watch:** the side gears' D-bore is only 2 mm long (the gear is thin). If it wears loose, the fix is a side gear
+with a hub through the carrier's end wall.
 
 ## Optional, later (Phase 7: trailer)
 

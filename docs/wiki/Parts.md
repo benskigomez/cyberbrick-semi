@@ -9,7 +9,9 @@ Print details are on [Printing](Printing.md).
 | Layout (axles, rails, envelopes, placeholders) | 1 | `scripts/gen_layout.py` | `cad/solidcraft/SEMI_LAYOUT.sc` | not printed | Reference for every part |
 | Diff bevel gears (pinion, side, spider) | 1 | `scripts/gen_diff_gears.py` | `cad/solidcraft/parts/diff_gears.sc` | `export/print/diff_gears.3mf` | Designed, mesh-checked; bores VERIFY |
 | Diff carrier A (with ring gear) + B | 1 | `scripts/gen_diff_carrier.py` | `cad/solidcraft/parts/diff_carrier.sc`; assembly check `cad/solidcraft/diff_assembly.sc` | `export/print/diff_carrier.3mf` | Designed, interference- and motion-checked; axle hole VERIFY |
-| Axle + power-divider housings | 1 | — | — | — | **Next** |
+| Axle housing (upper + lower, power divider built in) | 1 | `scripts/gen_axle_housing.py` | `cad/solidcraft/parts/axle_housing.sc`; full fit check `cad/solidcraft/axle_assembly.sc` | `export/print/axle_housing.3mf` | Designed, interference-checked with the diff and all bearings |
+| Axle internals (spur gears, bearing sleeves) | 1 | `scripts/gen_axle_housing.py` | `cad/solidcraft/parts/axle_internals.sc` | `export/print/axle_internals.3mf` | Designed; D-bores wait on `SHAFT_FLAT` |
+| Propshaft + interaxle couplers, motor mount | 1 | — | — | — | **Next** |
 | Frame rails + crossmembers | 1 | — | — | — | Planned (1:30 version in git tag `scale-1to30`) |
 | TPU tires + rims | 1 | — | — | — | Planned |
 | Battery box | 1 | — | — | — | Planned |

@@ -1,0 +1,1509 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_M",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "28",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_T",
+    "expression": "15",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_FACE_W",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_T",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_FACE_W",
+    "expression": "3.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_CLR",
+    "expression": "0.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_AXLE_HOLE",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_R",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_END_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_THRUST_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_SWEEP_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_SWEEP_CLR",
+    "expression": "0.35 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_W",
+    "expression": "7.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_DROP",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_PASS",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_RACE_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_END_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CAV_CLR",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "52 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_BELL_D",
+    "expression": "21 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_DN",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_UP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "39.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPUR_FACE_W",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_FLANGE_T",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_HUB_GAP",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "119 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_PINION_OFFSET",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "52.000000 mm",
+    "height": "31.500000 mm",
+    "base": [
+     0,
+     -15.750000000000002,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "new",
+    "name": "Drum",
+    "body_name": "AxleHsg"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "16.000000 mm",
+    "height": "80.000000 mm",
+    "base": [
+     0,
+     -40.0,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "Tube",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "21.000000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     0,
+     40.0,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "BellL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "21.000000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     0,
+     -48.5,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "BellR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     8.0,
+     -15.4,
+     -15.972219955043174
+    ],
+    "length": "31.500000 mm",
+    "width": "34.000000 mm",
+    "height": "54.372220 mm",
+    "operation": "join",
+    "name": "Nose",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -22.0,
+     -3.9,
+     0
+    ],
+    "length": "30.000000 mm",
+    "width": "11.000000 mm",
+    "height": "28.400000 mm",
+    "operation": "join",
+    "name": "Ridge",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -30,
+     -8.4,
+     0
+    ],
+    "length": "8.000000 mm",
+    "width": "20.000000 mm",
+    "height": "32.500000 mm",
+    "operation": "join",
+    "name": "RearBlock",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14,
+     14.750000000000002,
+     -6
+    ],
+    "length": "28.000000 mm",
+    "width": "11.250000 mm",
+    "height": "9.000000 mm",
+    "operation": "join",
+    "name": "TubeFlangeL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -14,
+     -26,
+     -6
+    ],
+    "length": "28.000000 mm",
+    "width": "11.250000 mm",
+    "height": "9.000000 mm",
+    "operation": "join",
+    "name": "TubeFlangeR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     33.5,
+     17.6,
+     -6
+    ],
+    "length": "6.000000 mm",
+    "width": "6.500000 mm",
+    "height": "9.000000 mm",
+    "operation": "join",
+    "name": "NoseEarL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     33.5,
+     -20.9,
+     -6
+    ],
+    "length": "6.000000 mm",
+    "width": "6.500000 mm",
+    "height": "9.000000 mm",
+    "operation": "join",
+    "name": "NoseEarR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -30,
+     10.6,
+     -6
+    ],
+    "length": "8.000000 mm",
+    "width": "6.000000 mm",
+    "height": "9.000000 mm",
+    "operation": "join",
+    "name": "RearEarL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -30,
+     -13.4,
+     -6
+    ],
+    "length": "8.000000 mm",
+    "width": "6.000000 mm",
+    "height": "9.000000 mm",
+    "operation": "join",
+    "name": "RearEarR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -16.0,
+     -13.350000000000001,
+     -16.0
+    ],
+    "length": "32.000000 mm",
+    "width": "26.700000 mm",
+    "height": "32.000000 mm",
+    "operation": "new",
+    "name": "CavDiamond",
+    "body_name": "CavDiamond"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "CavDiamond"
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "angle": "45 deg",
+    "name": "TurnDiamond"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "AxleHsg",
+    "tools": [
+     "CavDiamond"
+    ],
+    "operation": "cut",
+    "name": "CutDiamond"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "46.416664 mm",
+    "height": "3.833328 mm",
+    "base": [
+     0,
+     9.516671524907487,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RingBand",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "27.144440 mm",
+    "height": "13.500000 mm",
+    "base": [
+     8.0,
+     1.6,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "PinionCav",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.400000 mm",
+    "height": "1.020000 mm",
+    "base": [
+     21.49,
+     1.6,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "LipP",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "4.010000 mm",
+    "base": [
+     22.5,
+     1.6,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgP1",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "27.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     26.5,
+     1.6,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "GearCavP",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "4.010000 mm",
+    "base": [
+     33.49,
+     1.6,
+     0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgP2",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.400000 mm",
+    "height": "1.020000 mm",
+    "base": [
+     21.49,
+     1.6,
+     22.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "LipI",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "4.010000 mm",
+    "base": [
+     22.5,
+     1.6,
+     22.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgI1",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "27.000000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     26.5,
+     1.6,
+     22.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "GearCavI",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "4.010000 mm",
+    "base": [
+     33.49,
+     1.6,
+     22.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgI2",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "6.000000 mm",
+    "height": "66.500000 mm",
+    "base": [
+     -26.01,
+     1.6,
+     22.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "InputPass",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -31,
+     1.6,
+     22.5
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgI3",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     0,
+     40.5,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "WheelBrgL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "15.200000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     0,
+     -49.0,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "WheelBrgR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "9.950000 mm",
+    "height": "4.210000 mm",
+    "base": [
+     0,
+     9.150000000000002,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "StubL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.000000 mm",
+    "height": "0.410000 mm",
+    "base": [
+     0,
+     12.950000000000001,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "CollarL",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "9.950000 mm",
+    "height": "4.210000 mm",
+    "base": [
+     0,
+     -13.360000000000001,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "StubR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "12.000000 mm",
+    "height": "0.410000 mm",
+    "base": [
+     0,
+     -13.360000000000001,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "join",
+    "name": "CollarR",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "6.000000 mm",
+    "height": "99.000000 mm",
+    "base": [
+     0,
+     -49.5,
+     0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "AxleBore",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     11.0,
+     22.0,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot0",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     11.0,
+     22.0,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear0",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     11.0,
+     -22.0,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot1",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     11.0,
+     -22.0,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear1",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     -11.0,
+     22.0,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot2",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -11.0,
+     22.0,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear2",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     -11.0,
+     -22.0,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot3",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -11.0,
+     -22.0,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear3",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     36.5,
+     21.35,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot4",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     36.5,
+     21.35,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear4",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     36.5,
+     -18.15,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot5",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     36.5,
+     -18.15,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear5",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     -26.0,
+     14.1,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot6",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -26.0,
+     14.1,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear6",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "7.000000 mm",
+    "base": [
+     -26.0,
+     -10.9,
+     -7
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Pilot7",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -26.0,
+     -10.9,
+     -0.01
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "Clear7",
+    "targets": [
+     "AxleHsg"
+    ]
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "AxleHsg",
+    "plane": "XY",
+    "name": "SplitHalves",
+    "body_names": [
+     "AxleHsgLower"
+    ]
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "AxleHsg",
+    "name": "AxleHsgUpper"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "AxleHsgLower"
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "angle": "180 deg",
+    "translate": [
+     77.5,
+     0,
+     0
+    ],
+    "name": "LowerToBed"
+   }
+  }
+ ]
+}

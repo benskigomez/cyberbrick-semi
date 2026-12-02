@@ -32,5 +32,39 @@ hardware, and any check to do before moving on.
 7. Slide carrier B over, with its two notches over A's bosses. The split faces should meet flat.
 8. **Check:** hold the carrier and turn one side gear. The other should turn the opposite way, smoothly, with no tight spots.
 
-The halves are held together by the axle housing (its stub tubes go into the two bearings), so
-handle the diff as a unit until it is in the housing. *(Housing steps to follow.)*
+The halves are held together by the axle housing (its stubs go into the two bearings), so
+handle the diff as a unit until it is in the housing.
+
+## Axle housing (per axle)
+
+**Parts:**
+- Housing upper + lower
+- Assembled diff
+- 2 spur gears
+- Sleeves: 1 long (pinion), 4 short, 2 wheel
+- 9 × 6700ZZ (the carrier already has its 2)
+- Pinion
+- 5 mm D-shaft: 2 axle shafts, 1 pinion shaft ≈ 20.5, 1 input shaft
+- 8 × M2.5 × 8 BHCS
+- Grease
+
+**Upper half first (lay it split face up):**
+1. Push a 6700ZZ into each of the two bearing bores at the input-shaft height from inside the gear cavity, until it stops on its lip.
+2. Push a short sleeve into each, flange toward the gear cavity.
+3. Set one spur gear between the two flanges and line up its D-bore.
+4. Press the third bearing into the rear block from the back, then a short sleeve into it, flange outward.
+5. Slide the input shaft in from the front: through the front sleeve, the gear, the rear sleeve, the tunnel and the rear sleeve.
+
+**Lower half (split face up):**
+1. Put the pinion on the pinion shaft (the flat into the D-bore, the shaft against the pinion's floor).
+2. Slide on the long sleeve (flange away from the pinion), a bearing, the second spur gear, a short sleeve (flange toward the gear) and a bearing.
+3. Lay this pinion assembly in its half-seats.
+4. Lay the diff on the stub half-cylinders (bearings in the seats, ring gear on the left side), meshing the ring with the pinion.
+5. Put two bearings into each wheel-end seat and a wheel sleeve into them, flange outward.
+6. Slide each axle shaft in from its wheel end through the sleeve, the tube and the stub, into the side gear's D-bore.
+7. Grease all gear teeth.
+
+**Close:**
+1. Lower the upper half on, meshing the two spur gears.
+2. Fit the 8 screws and tighten them evenly.
+3. **Check:** turn the input shaft. Both wheel ends should turn the same way, and with one wheel held the other should turn the opposite way, with no tight spots.

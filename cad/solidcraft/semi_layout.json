@@ -300,7 +300,7 @@
    "command": "parameters.add",
    "params": {
     "name": "PD_HSG_L",
-    "expression": "40 mm"
+    "expression": "39.5 mm"
    }
   },
   {
@@ -315,6 +315,27 @@
    "params": {
     "name": "DIFF_PINION_OFFSET",
     "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
    }
   },
   {
@@ -384,7 +405,14 @@
    "command": "parameters.add",
    "params": {
     "name": "X_PD1F",
-    "expression": "-(WHEELBASE - TANDEM_SPACING/2) + PD_HSG_L/2"
+    "expression": "-(WHEELBASE - TANDEM_SPACING/2) + PD_HSG_L"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_PD_TOP",
+    "expression": "TIRE_OD/2 + PD_M*PD_T + PD_M*(PD_T + 2)/2 + HSG_GEAR_CLR + HSG_WALL"
    }
   },
   {
@@ -805,11 +833,11 @@
   {
    "command": "solid.box",
    "params": {
-    "length": "PD_HSG_L",
+    "length": "PD_HSG_L + PD_HSG_REAR",
     "width": "PD_HSG_W",
-    "height": "Z_PROP + PD_M*(PD_T + 2)/2 + 2 - (AXLE_Z + AXLE_HSG_D/2)",
+    "height": "Z_PD_TOP - (AXLE_Z + AXLE_HSG_D/2)",
     "corner": [
-     "X_R1 - PD_HSG_L/2",
+     "X_R1 - PD_HSG_REAR",
      "DIFF_PINION_OFFSET - PD_HSG_W/2",
      "AXLE_Z + AXLE_HSG_D/2"
     ],
@@ -861,11 +889,11 @@
   {
    "command": "solid.box",
    "params": {
-    "length": "PD_HSG_L",
+    "length": "PD_HSG_L + PD_HSG_REAR",
     "width": "PD_HSG_W",
-    "height": "Z_PROP + PD_M*(PD_T + 2)/2 + 2 - (AXLE_Z + AXLE_HSG_D/2)",
+    "height": "Z_PD_TOP - (AXLE_Z + AXLE_HSG_D/2)",
     "corner": [
-     "X_R2 - PD_HSG_L/2",
+     "X_R2 - PD_HSG_REAR",
      "DIFF_PINION_OFFSET - PD_HSG_W/2",
      "AXLE_Z + AXLE_HSG_D/2"
     ],
@@ -878,14 +906,14 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "PROP_D",
-    "height": "TANDEM_SPACING - PD_HSG_L",
+    "height": "TANDEM_SPACING - PD_HSG_L - PD_HSG_REAR",
     "axis": [
      1,
      0,
      0
     ],
     "base": [
-     "X_R2 + PD_HSG_L/2",
+     "X_R2 + PD_HSG_L",
      "DIFF_PINION_OFFSET",
      "Z_PROP"
     ],

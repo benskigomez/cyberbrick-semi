@@ -11,8 +11,10 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | Part | File | Material | Ready? |
 |---|---|---|---|
 | [Fit coupon](#fit-coupon) | `fit_coupon.3mf` | PETG | **Print first** (tunes the fits every other part uses) |
-| [Diff bevel gears](#diff-bevel-gears) | `diff_gears.3mf` | PETG | Test print OK; production waits for shaft sizes (see [Open items](Open-Items.md)) |
-| [Diff carrier](#diff-carrier) | `diff_carrier.3mf` | PETG | Test print OK (check the fits); production waits for the shaft size |
+| [Diff bevel gears](#diff-bevel-gears) | `diff_gears.3mf` | PETG | Ready once the D-shaft is measured (`SHAFT_FLAT`) |
+| [Diff carrier](#diff-carrier) | `diff_carrier.3mf` | PETG | Ready (check the fits on the first print) |
+| [Axle housing](#axle-housing) | `axle_housing.3mf` | PETG | Ready; check bearing and screw fits on the first one |
+| [Axle internals](#axle-internals-spur-gears-and-sleeves) | `axle_internals.3mf` | PETG | Ready once the D-shaft is measured |
 
 ## Printer and general settings
 
@@ -72,8 +74,9 @@ Report the winning sizes. They get locked in `params/semi_globals.json` and ever
 | Brim | Optional small brim on the spider (smallest footprint) |
 | Approx. mass (PETG) | pinion 1.8 g, side 0.5 g, spider 0.3 g |
 
-**Before production:** the bores (5.2 mm shaft, 3.2 mm spider pin) are placeholders until the
-shafts are chosen. A test print now is fine for checking tooth quality and mesh by hand.
+**Bores:** pinion and side gears have **D-bores** (Ø5.15, `SHAFT_BORE`/`PINION_BORE`/`SIDE_BORE`) for the 5 mm
+steel D-shaft. The pinion's bore is blind: a 1 mm floor at the small end stops the shaft (it bridges, no support).
+Measure the bought D-shaft's across-flat size first (`SHAFT_FLAT`, now 4.5) and regenerate if it differs.
 **Check after printing:** the teeth should mesh by hand with a little play (designed backlash
 ≈ 0.3 mm). If they bind, raise `BEVEL_CLR` (now 0.15) and regenerate.
 
@@ -96,5 +99,43 @@ shafts are chosen. A test print now is fine for checking tooth quality and mesh 
 - B slides over A's two pin bosses with no force (`FIT_SLIDE`), and the split faces meet flat.
 - The 3 mm pin is a press fit in A's bosses (`SPIDER_PIN_HOLE` 3.0, TUNE). Too tight: run a 3 mm drill through by hand. Too loose: a drop of CA on the pin ends.
 - A side gear drops into each cup and spins freely.
+
+### Axle housing
+
+| | |
+|---|---|
+| File | `export/print/axle_housing.3mf` (generator `scripts/gen_axle_housing.py`) |
+| Plate holds | Upper half (with the power-divider nose and input-shaft ridge) and lower half, both split face down |
+| Quantity per truck | 2 plates (one housing per rear axle; both axles identical) |
+| Material | PETG |
+| Layer height | 0.2 mm (0.16 if the bearing bores come out rough) |
+| Walls / infill | **6 walls**, 30 % gyroid, 5 top / 5 bottom layers. ≈ 65 g per housing |
+| Orientation | As exported: split faces on the bed. Upper half: nose up; lower half: drum dome up |
+| Supports | **None.** The diff cavity has 45° (diamond) roofs, the ring-gear band and gear cavities are short bridges, the bearing seats are half-round on the split face, and the three input-shaft bearing bores (Ø15.2) print as horizontal holes |
+| Plate settings | Elephant-foot compensation on (the half bearing seats and stubs are on the bed face). Brim off |
+
+**Check after printing:**
+- Each 6700ZZ sits in its half-seat with the two halves screwed together and does not turn in the seat (`FIT_PRESS`).
+- The carrier bearings slide onto the Ø9.95 stubs by hand (`BRG_SEAT_CLR`).
+- The three upper bearings push into their bores from inside the gear cavity and stop on the lips.
+- M2.5 × 8 BHCS thread into the lower half's pilot holes without splitting the flange (`SCREW_PILOT`).
+
+### Axle internals (spur gears and sleeves)
+
+| | |
+|---|---|
+| File | `export/print/axle_internals.3mf` (generator `scripts/gen_axle_housing.py`) |
+| Plate holds | One axle's set: 2 spur gears (18T m1.25, 5.8 wide), 1 long pinion sleeve (`SleeveP`), 4 short sleeves (`SleeveS`), 2 wheel sleeves (`SleeveW`, 8 long) |
+| Quantity per truck | 2 plates |
+| Material | PETG |
+| Layer height | **0.12 mm** |
+| Walls / infill | 100 % infill (≈ 8.5 g per plate) |
+| Orientation | As exported: gears flat; sleeves flange down |
+| Supports | None |
+
+**Check after printing:**
+- Each sleeve slides through a 6700ZZ inner race with no play you can feel, and its flange presses only on the inner race.
+- The sleeves and spur gears slide onto the D-shaft with the flat engaged and no rocking (`SHAFT_BORE` 5.15, TUNE).
+- The two spur gears mesh by hand with a little play.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

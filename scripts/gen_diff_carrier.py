@@ -196,17 +196,11 @@ def toe_fill():
     return tot
 
 
-def main():
-    xb = 2 * RI["od"] + 6                                        # B beside A on the plate
-    scparams.write("diff_carrier", scparams.steps(NAMES) + half_a(0.0) + half_b(xb))
-    # ring part (z < face width) = ring solid minus the bearing pocket; the rest by columns
-    va = (ring_v + math.pi * (P["DIFF_AXLE_HOLE"] / 2) ** 2 * RI["zf"]
-          - math.pi * (POCKET_D / 2) ** 2 * RI["zf"]) + toe_fill() + volume("A", RI["zf"])
-    vb = volume("B", 0.0)
-
+def diff_assembly():
+    """Steps (no parameters) that build the diff in diff coordinates, and the gears' volume."""
     # assembly in diff coordinates: axle axis Y, A (ring) side at -Y, spider pin along X, pinion
     # on -X with its axis DIFF_PINION_OFFSET toward -Y. Same tooth phasing as diff_mesh.json.
-    asm = scparams.steps(NAMES) + half_a(0.0) + half_b(0.0)
+    asm = half_a(0.0) + half_b(0.0)
     asm.append({"command": "solid.move", "params": {"bodies": ["CarrierA"], "matrix": [0, 1, 0, 0, 0, 0, 1, -ZC, 1, 0, 0, 0], "name": "PlaceA"}})
     asm.append({"command": "solid.move", "params": {"bodies": ["CarrierB"], "matrix": [0, -1, 0, 0, 0, 0, -1, ZC, 1, 0, 0, 0], "name": "PlaceB"}})
     vg = 0.0
@@ -219,6 +213,19 @@ def main():
         asm.append({"command": "solid.move", "params": {"bodies": [nm], "matrix": mat, "name": f"Place{nm}"}})
     asm.append({"command": "solid.move", "params": {"bodies": ["SideB"], "axis": [0, 0, 1], "origin": [0, 0, 0], "angle": "180 deg", "name": "FlipSideB"}})
     asm.append({"command": "solid.move", "params": {"bodies": ["Spider2"], "axis": [0, 1, 0], "origin": [0, 0, 0], "angle": "180 deg", "name": "FlipSpider2"}})
+    return asm, vg
+
+
+def main():
+    xb = 2 * RI["od"] + 6                                        # B beside A on the plate
+    scparams.write("diff_carrier", scparams.steps(NAMES) + half_a(0.0) + half_b(xb))
+    # ring part (z < face width) = ring solid minus the bearing pocket; the rest by columns
+    va = (ring_v + math.pi * (P["DIFF_AXLE_HOLE"] / 2) ** 2 * RI["zf"]
+          - math.pi * (POCKET_D / 2) ** 2 * RI["zf"]) + toe_fill() + volume("A", RI["zf"])
+    vb = volume("B", 0.0)
+
+    asm, vg = diff_assembly()
+    asm = scparams.steps(NAMES) + asm
     scparams.write("diff_assembly", asm)
 
     print(f"ring R {RI['R']:.3f} OD {2 * RI['od']:.2f}; pinion toe at {PIN_TOE:.2f} from the ring axis, carrier r {R_C}")

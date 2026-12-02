@@ -18,8 +18,8 @@ SolidCraft has no bevel-gear command, so each gear is built as:
   3. a cut that keeps the face width (z <= F cos d), a turned-OD cut, then the bore.
 Expected volume: Simpson integral over z of the scaled outline clipped to the turned OD, minus the bore.
 Modeled in PRINT orientation: back face on the bed (z = 0), axis Z, teeth up.
-Hubs and mounting (ring bolted to the diff carrier, pinion keyed to its shaft) come with the
-housing step. The point lists are numbers, so change a gear by editing params and rerunning.
+Pinion and side gears have D-bores for the 5 mm steel D-shafts (the pinion's is blind: a 1 mm
+floor at the toe stops the shaft); the spider runs on a 3 mm steel pin. The point lists are numbers, so change a gear by editing params and rerunning.
 """
 import math
 import sys
@@ -29,7 +29,8 @@ import scparams
 
 P = {k: p["value"] for k, p in scparams.load().items()}
 NAMES = ["DIFF_M", "RING_T", "PINION_T", "DIFF_FACE_W", "SPIDER_M", "SIDE_T", "SPIDER_T",
-         "SPIDER_FACE_W", "BEVEL_PA_DEG", "BEVEL_CLR", "PINION_BORE", "SIDE_BORE", "SPIDER_BORE", "DIFF_AXLE_HOLE"]
+         "SPIDER_FACE_W", "BEVEL_PA_DEG", "BEVEL_CLR", "PINION_BORE", "SIDE_BORE", "SPIDER_BORE", "DIFF_AXLE_HOLE",
+         "SHAFT_D", "SHAFT_FLAT"]
 PA = math.radians(P["BEVEL_PA_DEG"])
 
 
@@ -112,13 +113,41 @@ def gear(name, z, m, delta, face, bore, x_off, phase_deg=0.0):
         {"command": "solid.extrude", "params": {"sketch": f"{name}TurnSk", "profiles": [{"point": [x_off + (r_od + R + 5) / 2, 0]}],
                                                 "distance": f"{zf:.6f} mm", "operation": "cut", "targets": [name],
                                                 "name": f"{name}TurnedOD"}},
-        {"command": "solid.cylinder", "params": {"diameter": bore, "height": f"{zf:.6f} mm",
-                                                 "base": [x_off, 0, 0], "axis": [0, 0, 1],
-                                                 "operation": "cut", "targets": [name], "name": f"{name}Bore"}},
     ]
-    v = clipped_cone_volume(pts, h, zf, r_od) - math.pi * (P[bore] / 2) ** 2 * zf
+    # shaft gears get a D-bore for the 5 mm steel D-shaft; the pinion's is blind (1 mm floor at the
+    # toe stops the shaft); the spider runs free on its pin (round bore)
+    bh = zf - 1.0 if bore == "PINION_BORE" else zf
+    bc, bv = bore_steps(name, bore, [x_off, 0, 0], bh, d_flat=bore in D_BORES)
+    cmds += bc
+    v = clipped_cone_volume(pts, h, zf, r_od) - bv
     tip = max(math.hypot(x, y) for x, y in pts)
     return cmds, v, dict(R=R, h=h, zf=zf, tip=tip, od=r_od, delta=math.degrees(delta), pts=len(pts))
+
+
+D_BORES = ("PINION_BORE", "SIDE_BORE", "SHAFT_BORE")
+
+
+def d_flat_dist(bore_d):
+    """Distance from the bore axis to the bore's flat: the shaft's flat plus half the bore clearance."""
+    return P["SHAFT_FLAT"] - P["SHAFT_D"] / 2 + (bore_d - P["SHAFT_D"]) / 2
+
+
+def bore_steps(name, bore, base, height, d_flat=True):
+    """Cut a bore (diameter param `bore`) up +Z from base; with d_flat, fill back the segment
+    beyond the flat (a box join: outside the hole it only overlaps solid). Returns (steps, removed volume)."""
+    d = P[bore]
+    r = d / 2
+    cmds = [{"command": "solid.cylinder", "params": {"diameter": bore, "height": f"{height:.6f} mm", "base": base,
+                                                     "axis": [0, 0, 1], "operation": "cut", "targets": [name],
+                                                     "name": f"{name}Bore"}}]
+    v = math.pi * r * r * height
+    if d_flat:
+        f = d_flat_dist(d)
+        cmds.append({"command": "solid.box", "params": {"corner": [base[0] + f, base[1] - r - 0.3, base[2]],
+                     "length": round(r + 1.0 - f, 6), "width": round(d + 0.6, 6), "height": f"{height:.6f} mm",
+                     "operation": "join", "targets": [name], "name": f"{name}DFlat"}})
+        v -= (r * r * math.acos(f / r) - f * math.sqrt(r * r - f * f)) * height
+    return cmds, v
 
 
 def clip(poly, circ):

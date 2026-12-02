@@ -78,14 +78,14 @@
    "command": "parameters.add",
    "params": {
     "name": "PINION_BORE",
-    "expression": "5.2 mm"
+    "expression": "5.15 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "SIDE_BORE",
-    "expression": "5.2 mm"
+    "expression": "5.15 mm"
    }
   },
   {
@@ -100,6 +100,20 @@
    "params": {
     "name": "DIFF_AXLE_HOLE",
     "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
    }
   },
   {
@@ -1253,7 +1267,7 @@
    "command": "solid.cylinder",
    "params": {
     "diameter": "PINION_BORE",
-    "height": "5.288880 mm",
+    "height": "4.288880 mm",
     "base": [
      15.25,
      0,
@@ -1269,6 +1283,24 @@
      "Pinion"
     ],
     "name": "PinionBore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     17.325,
+     -2.875,
+     0
+    ],
+    "length": 1.5,
+    "width": 5.75,
+    "height": "4.288880 mm",
+    "operation": "join",
+    "targets": [
+     "Pinion"
+    ],
+    "name": "PinionDFlat"
    }
   },
   {
@@ -2506,6 +2538,24 @@
      "Side"
     ],
     "name": "SideBore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     46.575,
+     -2.875,
+     0
+    ],
+    "length": 1.5,
+    "width": 5.75,
+    "height": "2.013996 mm",
+    "operation": "join",
+    "targets": [
+     "Side"
+    ],
+    "name": "SideDFlat"
    }
   },
   {
