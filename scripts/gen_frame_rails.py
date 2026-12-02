@@ -1,12 +1,10 @@
 """Frame rails -> cad/solidcraft/frame_rails.json  (run: python -I scripts/gen_frame_rails.py)
 
-Each rail is 2 printed pieces (256 mm bed). Left and right rails split at DIFFERENT points
-because the axle-1 drive housing can only grab each rail where it has a wall:
-  right rail: split at X_R1 + HSG_SPLIT_A_V (wall A, beside the gearbox)
-  left rail:  split at X_R1 + HSG_SPLIT_B_V (wall B, beside the diff)
-The axle-1 housing bolts to both pieces of each rail and is the splice.
-Axle 2 uses the same housing turned 180 deg, so its wall A bolts to the LEFT rail and its
-wall B to the RIGHT rail. 4 distinct pieces per truck: RailL_F, RailL_R, RailR_F, RailR_R.
+Each rail is 2 printed pieces (256 mm bed), both rails split at X_R1 + HSG_SPLIT_V, inside the
+axle-1 drive housing's doubler plates, which bolt to both pieces and are the splice. The drive
+housings are symmetric left/right, so the left and right rails are identical: print the
+2-piece set twice per truck. Axle 2's housing is the same part turned 180 deg, so its bolts
+sit at X_R2 - v for each v in HSG_RAIL_BOLT_V.
 
 Modeled in PRINT orientation (flat on the side, per CLAUDE.md §8):
   print X = along the rail, rearward from the piece's front end; print Y = rail height;
@@ -21,56 +19,41 @@ import scparams
 
 NAMES = ["FRAME_RAIL_H", "FRAME_RAIL_T", "SCREW_CLEAR", "FRONT_OVERHANG", "WHEELBASE",
          "TANDEM_SPACING", "FRAME_REAR_OVERHANG", "DRV_GB_FAR", "BATT_L", "BATT_HOLE_IN",
-         "FAXLE_HOLE", "CM_FRONT_IN", "HSG_GB_GAP", "HSG_MCM_T", "HSG_SPLIT_A_V",
-         "HSG_SPLIT_B_V", "HSG_BOLT_OFF"]
+         "FAXLE_HOLE", "CM_FRONT_IN", "HSG_GB_GAP", "HSG_MCM_T", "HSG_SPLIT_V"]
 LOCAL = {
     "X_R1": "-(WHEELBASE - TANDEM_SPACING/2)",
     "X_R2": "-(WHEELBASE + TANDEM_SPACING/2)",
     "RAIL_FRONT": "FRONT_OVERHANG - 3 mm",
     "RAIL_REAR": "-(WHEELBASE + TANDEM_SPACING/2 + FRAME_REAR_OVERHANG)",
-    "SPLIT_R": "X_R1 + HSG_SPLIT_A_V",
-    "SPLIT_L": "X_R1 + HSG_SPLIT_B_V",
-    "V_MCM": "DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T/2",                 # motor-end wall bolt
+    "SPLIT": "X_R1 + HSG_SPLIT_V",
     "X_BATT_R": "X_R1 + DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T + 1 mm",   # battery rear end
     "PIECE_GAP": "5 mm",
 }
 cmds = scparams.steps(NAMES, LOCAL)
+BOLT_V = scparams.load()["HSG_RAIL_BOLT_V"]["value"]
 
-common_front = {
+holes = {
     "CmFront": "RAIL_FRONT - CM_FRONT_IN",
     "FaxleF": "FAXLE_HOLE",
     "FaxleR": "-FAXLE_HOLE",
     "BattF": "X_BATT_R + BATT_L - BATT_HOLE_IN",
     "BattR": "X_BATT_R + BATT_HOLE_IN",
+    "CmFifth": "-WHEELBASE",
 }
-wallA = {f"A{k}": f"HSG_SPLIT_A_V {s}" for k, s in
-         enumerate(["+ 2*HSG_BOLT_OFF", "+ HSG_BOLT_OFF", "- HSG_BOLT_OFF", "- 2*HSG_BOLT_OFF"])}
-wallB = {f"B{k}": f"HSG_SPLIT_B_V {s}" for k, s in enumerate(["+ HSG_BOLT_OFF", "- HSG_BOLT_OFF"])}
+for k, v in enumerate(BOLT_V):
+    holes[f"R1_{k}"] = f"X_R1 + {v} mm"
+    holes[f"R2_{k}"] = f"X_R2 - {v} mm"
 
-# vehicle-x of every hole, per rail
-left = dict(common_front)
-left.update({f"R1{n}": f"X_R1 + ({v})" for n, v in wallB.items()})
-left["R1Mcm"] = "X_R1 + V_MCM"
-left["CmFifth"] = "-WHEELBASE"
-left.update({f"R2{n}": f"X_R2 - ({v})" for n, v in wallA.items()})
-right = dict(common_front)
-right.update({f"R1{n}": f"X_R1 + ({v})" for n, v in wallA.items()})
-right["CmFifth"] = "-WHEELBASE"
-right.update({f"R2{n}": f"X_R2 - ({v})" for n, v in wallB.items()})
-right["R2Mcm"] = "X_R2 - V_MCM"
-
-pieces = [("RailL_F", "RAIL_FRONT", "SPLIT_L", left), ("RailL_R", "SPLIT_L", "RAIL_REAR", left),
-          ("RailR_F", "RAIL_FRONT", "SPLIT_R", right), ("RailR_R", "SPLIT_R", "RAIL_REAR", right)]
+pieces = [("Rail_F", "RAIL_FRONT", "SPLIT", holes), ("Rail_R", "SPLIT", "RAIL_REAR", holes)]
 
 # numeric evaluation (for sorting holes into pieces and for the expected numbers)
 P = {k: p["value"] for k, p in scparams.load().items()}
-env = dict(P)
+env = {k: v for k, v in P.items() if not isinstance(v, list)}
 env.update(X_R1=-(P["WHEELBASE"] - P["TANDEM_SPACING"] / 2),
            X_R2=-(P["WHEELBASE"] + P["TANDEM_SPACING"] / 2),
            RAIL_FRONT=P["FRONT_OVERHANG"] - 3,
            RAIL_REAR=-(P["WHEELBASE"] + P["TANDEM_SPACING"] / 2 + P["FRAME_REAR_OVERHANG"]))
-env.update(SPLIT_R=env["X_R1"] + P["HSG_SPLIT_A_V"], SPLIT_L=env["X_R1"] + P["HSG_SPLIT_B_V"],
-           V_MCM=P["DRV_GB_FAR"] + P["HSG_GB_GAP"] + P["HSG_MCM_T"] / 2,
+env.update(SPLIT=env["X_R1"] + P["HSG_SPLIT_V"],
            X_BATT_R=env["X_R1"] + P["DRV_GB_FAR"] + P["HSG_GB_GAP"] + P["HSG_MCM_T"] + 1)
 ev = lambda e: eval(e.replace(" mm", ""), {}, env)
 r = P["SCREW_CLEAR"] / 2
@@ -101,6 +84,6 @@ for i, (name, x0, x1, holes) in enumerate(pieces):
 
 scparams.write("frame_rails", cmds)
 assert longest <= 256 - 10, "piece too long for the 256 mm bed"
-ymax = 3 * (P["FRAME_RAIL_H"] + 5) + P["FRAME_RAIL_H"]
-print(f"expect: 4 bodies, {n_holes} holes, volume {total:.3f}, "
+ymax = (P["FRAME_RAIL_H"] + 5) + P["FRAME_RAIL_H"]
+print(f"expect: 2 bodies, {n_holes} holes, volume {total:.3f}, "
       f"bbox [0,0,0]-[{longest:.3f},{ymax},{P['FRAME_RAIL_T']}]")

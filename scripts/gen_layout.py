@@ -21,7 +21,7 @@ NAMES = ["TIRE_OD", "TIRE_W", "TRACK_FRONT", "TRACK_REAR", "REAR_DUALS", "TRACK_
          "FENDER_CLEAR", "FRAME_REAR_OVERHANG", "BATT_L", "BATT_W", "BATT_H",
          "RX_L", "RX_W", "RX_H", "DRV_SHIFT", "DRV_GB_NEAR", "DRV_GB_FAR", "DRV_GB_H",
          "DRV_GB_T", "DRV_GB_Z0", "DRV_GB_U0", "DRV_OUT_DX", "DRV_OUT_DZ", "DRV_GEAR_D",
-         "DRV_GEAR_W", "DRV_GEAR_U0", "DRV_DIFF_D", "DRV_DIFF_W"]
+         "DRV_GEAR_W", "DRV_GEAR_U0", "DRV_DIFF_D", "DRV_DIFF_W", "HSG_GB_GAP", "HSG_MCM_T"]
 cmds = scparams.steps(NAMES, {
     "X_R1": "-(WHEELBASE - TANDEM_SPACING/2)",     # rear axle 1
     "X_R2": "-(WHEELBASE + TANDEM_SPACING/2)",     # rear axle 2
@@ -68,8 +68,9 @@ box("Env_Sleeper", ["X_CAB_BACK - SLEEPER_L", "-BODY_W/2", "Z_FRAME_TOP"], "SLEE
     "CAB_ROOF_H - Z_FRAME_TOP")
 box("FifthWheel", ["-(WHEELBASE - FIFTH_WHEEL_OFFSET) - FIFTH_WHEEL_W/2", "-FIFTH_WHEEL_W/2",
                    "FIFTH_WHEEL_H - 3"], "FIFTH_WHEEL_W", "FIFTH_WHEEL_W", 3)
-# Battery low between the rails, just ahead of the axle-1 gearbox (cradle hangs below the rails).
-box("Battery", ["X_R1 + DRV_GB_FAR + 2", "-BATT_W/2", "RIDE_HEIGHT - BATT_H + 2"],
+# Battery low between the rails, 1 mm ahead of the axle-1 housing's motor-end crossmember
+# (cradle hangs below the rails; same x as the battery holes in gen_frame_rails.py).
+box("Battery", ["X_R1 + DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T + 1 mm", "-BATT_W/2", "RIDE_HEIGHT - BATT_H + 2"],
     "BATT_L", "BATT_W", "BATT_H")
 # Receiver on top of the rails under the sleeper; USB-C must face an access opening.
 box("Receiver", ["X_CAB_BACK - 31", "-RX_W/2", "Z_FRAME_TOP"], "RX_L", "RX_W", "RX_H")

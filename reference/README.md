@@ -13,3 +13,9 @@ Bambu forum + store "Solid Model" downloads). Supplied by Jody 2026-12-01.
 
 Renamed on extraction: the tire folder/files (`Rubber Tire 33.7x13.85-LA027`) and the servo
 PDFs, whose zip names had broken Unicode escapes.
+
+## derived/ (made by Claude from the files above, also not tracked)
+
+| File | Made from | How |
+|---|---|---|
+| official_halfshaft_01-0009.step, official_halfshaft_01-B0002.step | official-designs/CB_Truck_Assembly.stp | Insert the assembly in SolidCraft (headless), `file.export_step` with `bodies: ["01-0009"]` / `["01-B0002"]`. Coordinates kept (official frame). Input for `scripts/gen_dual_halfshafts.py` (2026-12-01) |

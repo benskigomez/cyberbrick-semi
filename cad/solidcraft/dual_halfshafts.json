@@ -1,0 +1,259 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR",
+    "expression": "68.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "66 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "D",
+    "expression": "(TRACK_REAR - TRACK_REAR_DUAL)/2"
+   }
+  },
+  {
+   "command": "file.insert_step",
+   "params": {
+    "path": "F:\\Projects\\cyberbrick-semi\\reference\\derived\\official_halfshaft_01-0009.step",
+    "flatten": true,
+    "link": false,
+    "name": "Official_L"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "official_halfshaft_01-0009",
+    "name": "HS_L"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "HS_L",
+    "plane": {
+     "origin": [
+      -39.0,
+      0,
+      0
+     ],
+     "normal": [
+      1,
+      0,
+      0
+     ]
+    },
+    "body_names": [
+     "HS_L_out"
+    ],
+    "name": "Split_L"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     "-39.0 mm - D",
+     -64.57012049331,
+     0.0
+    ],
+    "length": "D",
+    "width": 8,
+    "height": 8,
+    "operation": "cut",
+    "targets": [
+     "HS_L_out"
+    ],
+    "name": "Slice_L"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HS_L_out"
+    ],
+    "translate": [
+     "1*D",
+     0,
+     0
+    ],
+    "name": "Shorten_L"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "HS_L",
+    "tools": [
+     "HS_L_out"
+    ],
+    "operation": "join",
+    "name": "Join_L"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 2.42,
+    "height": "D + 0.2 mm",
+    "base": [
+     -41.010000000000005,
+     -60.57012049331,
+     4.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "targets": [
+     "HS_L"
+    ],
+    "name": "SteelShaftBore_L"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HS_L"
+    ],
+    "translate": [
+     "49.51464851379 mm - D",
+     63.45687183925813,
+     -1.5
+    ],
+    "name": "Layout_L"
+   }
+  },
+  {
+   "command": "file.insert_step",
+   "params": {
+    "path": "F:\\Projects\\cyberbrick-semi\\reference\\derived\\official_halfshaft_01-B0002.step",
+    "flatten": true,
+    "link": false,
+    "name": "Official_R"
+   }
+  },
+  {
+   "command": "body.rename",
+   "params": {
+    "body": "01-B0002",
+    "name": "HS_R"
+   }
+  },
+  {
+   "command": "solid.split_body",
+   "params": {
+    "body": "HS_R",
+    "plane": {
+     "origin": [
+      5.0,
+      0,
+      0
+     ],
+     "normal": [
+      -1,
+      0,
+      0
+     ]
+    },
+    "body_names": [
+     "HS_R_out"
+    ],
+    "name": "Split_R"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     5.0,
+     -64.57012049331,
+     0.0
+    ],
+    "length": "D",
+    "width": 8,
+    "height": 8,
+    "operation": "cut",
+    "targets": [
+     "HS_R_out"
+    ],
+    "name": "Slice_R"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HS_R_out"
+    ],
+    "translate": [
+     "-1*D",
+     0,
+     0
+    ],
+    "name": "Shorten_R"
+   }
+  },
+  {
+   "command": "solid.combine",
+   "params": {
+    "target": "HS_R",
+    "tools": [
+     "HS_R_out"
+    ],
+    "operation": "join",
+    "name": "Join_R"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 2.42,
+    "height": "D + 0.2 mm",
+    "base": [
+     "10.79 mm - D - 0.2 mm",
+     -60.57012049331,
+     4.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "targets": [
+     "HS_R"
+    ],
+    "name": "SteelShaftBore_R"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HS_R"
+    ],
+    "translate": [
+     "7.714648513789999 mm",
+     73.45687183925813,
+     -1.5
+    ],
+    "name": "Layout_R"
+   }
+  }
+ ]
+}

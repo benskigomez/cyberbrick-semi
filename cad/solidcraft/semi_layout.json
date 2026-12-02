@@ -25,7 +25,7 @@
    "command": "parameters.add",
    "params": {
     "name": "TRACK_REAR",
-    "expression": "70 mm"
+    "expression": "68.7 mm"
    }
   },
   {
@@ -89,7 +89,7 @@
    "command": "parameters.add",
    "params": {
     "name": "RIDE_HEIGHT",
-    "expression": "30 mm"
+    "expression": "38 mm"
    }
   },
   {
@@ -103,7 +103,7 @@
    "command": "parameters.add",
    "params": {
     "name": "CAB_ROOF_H",
-    "expression": "125 mm"
+    "expression": "133 mm"
    }
   },
   {
@@ -117,7 +117,7 @@
    "command": "parameters.add",
    "params": {
     "name": "FIFTH_WHEEL_H",
-    "expression": "43 mm"
+    "expression": "51 mm"
    }
   },
   {
@@ -166,7 +166,7 @@
    "command": "parameters.add",
    "params": {
     "name": "HOOD_H",
-    "expression": "65 mm"
+    "expression": "73 mm"
    }
   },
   {
@@ -229,7 +229,7 @@
    "command": "parameters.add",
    "params": {
     "name": "DRV_SHIFT",
-    "expression": "7.5 mm"
+    "expression": "0 mm"
    }
   },
   {
@@ -321,6 +321,20 @@
    "params": {
     "name": "DRV_DIFF_W",
     "expression": "25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GB_GAP",
+    "expression": "0.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_MCM_T",
+    "expression": "4 mm"
    }
   },
   {
@@ -675,7 +689,7 @@
     "width": "BATT_W",
     "height": "BATT_H",
     "corner": [
-     "X_R1 + DRV_GB_FAR + 2",
+     "X_R1 + DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T + 1 mm",
      "-BATT_W/2",
      "RIDE_HEIGHT - BATT_H + 2"
     ],

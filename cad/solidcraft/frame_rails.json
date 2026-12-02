@@ -101,22 +101,8 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "HSG_SPLIT_A_V",
-    "expression": "50 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "HSG_SPLIT_B_V",
-    "expression": "-2 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "HSG_BOLT_OFF",
-    "expression": "6 mm"
+    "name": "HSG_SPLIT_V",
+    "expression": "30 mm"
    }
   },
   {
@@ -150,22 +136,8 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "SPLIT_R",
-    "expression": "X_R1 + HSG_SPLIT_A_V"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "SPLIT_L",
-    "expression": "X_R1 + HSG_SPLIT_B_V"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "V_MCM",
-    "expression": "DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T/2"
+    "name": "SPLIT",
+    "expression": "X_R1 + HSG_SPLIT_V"
    }
   },
   {
@@ -185,7 +157,7 @@
   {
    "command": "solid.box",
    "params": {
-    "length": "RAIL_FRONT - SPLIT_L",
+    "length": "RAIL_FRONT - SPLIT",
     "width": "FRAME_RAIL_H",
     "height": "FRAME_RAIL_T",
     "corner": [
@@ -194,8 +166,8 @@
      0
     ],
     "operation": "new",
-    "name": "RailL_F",
-    "body_name": "RailL_F"
+    "name": "Rail_F",
+    "body_name": "Rail_F"
    }
   },
   {
@@ -209,9 +181,9 @@
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_CmFront",
+    "name": "H_Rail_F_CmFront",
     "targets": [
-     "RailL_F"
+     "Rail_F"
     ]
    }
   },
@@ -226,9 +198,9 @@
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_FaxleF",
+    "name": "H_Rail_F_FaxleF",
     "targets": [
-     "RailL_F"
+     "Rail_F"
     ]
    }
   },
@@ -243,9 +215,9 @@
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_FaxleR",
+    "name": "H_Rail_F_FaxleR",
     "targets": [
-     "RailL_F"
+     "Rail_F"
     ]
    }
   },
@@ -260,9 +232,9 @@
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_BattF",
+    "name": "H_Rail_F_BattF",
     "targets": [
-     "RailL_F"
+     "Rail_F"
     ]
    }
   },
@@ -277,9 +249,9 @@
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_BattR",
+    "name": "H_Rail_F_BattR",
     "targets": [
-     "RailL_F"
+     "Rail_F"
     ]
    }
   },
@@ -289,14 +261,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "RAIL_FRONT - (X_R1 + (HSG_SPLIT_B_V + HSG_BOLT_OFF))",
+     "RAIL_FRONT - (X_R1 + 36 mm)",
      "0*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_R1B0",
+    "name": "H_Rail_F_R1_3",
     "targets": [
-     "RailL_F"
+     "Rail_F"
     ]
    }
   },
@@ -306,21 +278,38 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "RAIL_FRONT - (X_R1 + V_MCM)",
+     "RAIL_FRONT - (X_R1 + 50 mm)",
      "0*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_F_R1Mcm",
+    "name": "H_Rail_F_R1_4",
     "targets": [
-     "RailL_F"
+     "Rail_F"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SCREW_CLEAR",
+    "height": "FRAME_RAIL_T",
+    "base": [
+     "RAIL_FRONT - (X_R1 + 64 mm)",
+     "0*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
+     0
+    ],
+    "operation": "cut",
+    "name": "H_Rail_F_R1_5",
+    "targets": [
+     "Rail_F"
     ]
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "length": "SPLIT_L - RAIL_REAR",
+    "length": "SPLIT - RAIL_REAR",
     "width": "FRAME_RAIL_H",
     "height": "FRAME_RAIL_T",
     "corner": [
@@ -329,8 +318,8 @@
      0
     ],
     "operation": "new",
-    "name": "RailL_R",
-    "body_name": "RailL_R"
+    "name": "Rail_R",
+    "body_name": "Rail_R"
    }
   },
   {
@@ -339,14 +328,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "SPLIT_L - (X_R1 + (HSG_SPLIT_B_V - HSG_BOLT_OFF))",
+     "SPLIT - (-WHEELBASE)",
      "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_R_R1B1",
+    "name": "H_Rail_R_CmFifth",
     "targets": [
-     "RailL_R"
+     "Rail_R"
     ]
    }
   },
@@ -356,14 +345,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "SPLIT_L - (-WHEELBASE)",
+     "SPLIT - (X_R1 + -4 mm)",
      "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_R_CmFifth",
+    "name": "H_Rail_R_R1_0",
     "targets": [
-     "RailL_R"
+     "Rail_R"
     ]
    }
   },
@@ -373,14 +362,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "SPLIT_L - (X_R2 - (HSG_SPLIT_A_V + 2*HSG_BOLT_OFF))",
+     "SPLIT - (X_R2 - -4 mm)",
      "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_R_R2A0",
+    "name": "H_Rail_R_R2_0",
     "targets": [
-     "RailL_R"
+     "Rail_R"
     ]
    }
   },
@@ -390,14 +379,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "SPLIT_L - (X_R2 - (HSG_SPLIT_A_V + HSG_BOLT_OFF))",
+     "SPLIT - (X_R1 + 10 mm)",
      "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_R_R2A1",
+    "name": "H_Rail_R_R1_1",
     "targets": [
-     "RailL_R"
+     "Rail_R"
     ]
    }
   },
@@ -407,14 +396,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "SPLIT_L - (X_R2 - (HSG_SPLIT_A_V - HSG_BOLT_OFF))",
+     "SPLIT - (X_R2 - 10 mm)",
      "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_R_R2A2",
+    "name": "H_Rail_R_R2_1",
     "targets": [
-     "RailL_R"
+     "Rail_R"
     ]
    }
   },
@@ -424,47 +413,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "SPLIT_L - (X_R2 - (HSG_SPLIT_A_V - 2*HSG_BOLT_OFF))",
+     "SPLIT - (X_R1 + 24 mm)",
      "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailL_R_R2A3",
+    "name": "H_Rail_R_R1_2",
     "targets": [
-     "RailL_R"
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "RAIL_FRONT - SPLIT_R",
-    "width": "FRAME_RAIL_H",
-    "height": "FRAME_RAIL_T",
-    "corner": [
-     0,
-     "2*(FRAME_RAIL_H + PIECE_GAP)",
-     0
-    ],
-    "operation": "new",
-    "name": "RailR_F",
-    "body_name": "RailR_F"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "RAIL_FRONT - (RAIL_FRONT - CM_FRONT_IN)",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_F_CmFront",
-    "targets": [
-     "RailR_F"
+     "Rail_R"
     ]
    }
   },
@@ -474,14 +430,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "RAIL_FRONT - (FAXLE_HOLE)",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
+     "SPLIT - (X_R2 - 24 mm)",
+     "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailR_F_FaxleF",
+    "name": "H_Rail_R_R2_2",
     "targets": [
-     "RailR_F"
+     "Rail_R"
     ]
    }
   },
@@ -491,14 +447,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "RAIL_FRONT - (-FAXLE_HOLE)",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
+     "SPLIT - (X_R2 - 36 mm)",
+     "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailR_F_FaxleR",
+    "name": "H_Rail_R_R2_3",
     "targets": [
-     "RailR_F"
+     "Rail_R"
     ]
    }
   },
@@ -508,14 +464,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "RAIL_FRONT - (X_BATT_R + BATT_L - BATT_HOLE_IN)",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
+     "SPLIT - (X_R2 - 50 mm)",
+     "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailR_F_BattF",
+    "name": "H_Rail_R_R2_4",
     "targets": [
-     "RailR_F"
+     "Rail_R"
     ]
    }
   },
@@ -525,166 +481,14 @@
     "diameter": "SCREW_CLEAR",
     "height": "FRAME_RAIL_T",
     "base": [
-     "RAIL_FRONT - (X_BATT_R + BATT_HOLE_IN)",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
+     "SPLIT - (X_R2 - 64 mm)",
+     "1*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
      0
     ],
     "operation": "cut",
-    "name": "H_RailR_F_BattR",
+    "name": "H_Rail_R_R2_5",
     "targets": [
-     "RailR_F"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "RAIL_FRONT - (X_R1 + (HSG_SPLIT_A_V + 2*HSG_BOLT_OFF))",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_F_R1A0",
-    "targets": [
-     "RailR_F"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "RAIL_FRONT - (X_R1 + (HSG_SPLIT_A_V + HSG_BOLT_OFF))",
-     "2*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_F_R1A1",
-    "targets": [
-     "RailR_F"
-    ]
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "SPLIT_R - RAIL_REAR",
-    "width": "FRAME_RAIL_H",
-    "height": "FRAME_RAIL_T",
-    "corner": [
-     0,
-     "3*(FRAME_RAIL_H + PIECE_GAP)",
-     0
-    ],
-    "operation": "new",
-    "name": "RailR_R",
-    "body_name": "RailR_R"
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "SPLIT_R - (X_R1 + (HSG_SPLIT_A_V - HSG_BOLT_OFF))",
-     "3*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_R_R1A2",
-    "targets": [
-     "RailR_R"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "SPLIT_R - (X_R1 + (HSG_SPLIT_A_V - 2*HSG_BOLT_OFF))",
-     "3*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_R_R1A3",
-    "targets": [
-     "RailR_R"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "SPLIT_R - (-WHEELBASE)",
-     "3*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_R_CmFifth",
-    "targets": [
-     "RailR_R"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "SPLIT_R - (X_R2 - (HSG_SPLIT_B_V + HSG_BOLT_OFF))",
-     "3*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_R_R2B0",
-    "targets": [
-     "RailR_R"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "SPLIT_R - (X_R2 - (HSG_SPLIT_B_V - HSG_BOLT_OFF))",
-     "3*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_R_R2B1",
-    "targets": [
-     "RailR_R"
-    ]
-   }
-  },
-  {
-   "command": "solid.cylinder",
-   "params": {
-    "diameter": "SCREW_CLEAR",
-    "height": "FRAME_RAIL_T",
-    "base": [
-     "SPLIT_R - (X_R2 - V_MCM)",
-     "3*(FRAME_RAIL_H + PIECE_GAP) + FRAME_RAIL_H/2",
-     0
-    ],
-    "operation": "cut",
-    "name": "H_RailR_R_R2Mcm",
-    "targets": [
-     "RailR_R"
+     "Rail_R"
     ]
    }
   }

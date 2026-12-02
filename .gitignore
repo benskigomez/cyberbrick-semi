@@ -6,3 +6,6 @@ __pycache__/
 ~$*
 .~*.lock
 *.sc.bak
+
+# Built from Bambu geometry (reference/): not redistributed
+cad/solidcraft/derived/

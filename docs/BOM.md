@@ -19,6 +19,8 @@ contents list before ordering extras.
 | 030 motor + 1:48 gearbox | 2 | 4 | 4 | 0 | CyberBrick |
 | LA026 plastic differential gear kit (1 pack = 1 diff) | 2 (one per tandem axle) | 4 | VERIFY | **up to 4** | CyberBrick |
 | Official Truck printed diff parts (diff housing + ring gear, from MakerWorld 1396031; download and print, not in this repo) | 2 sets | 4 sets | 0 | print | Bambu design, printed |
+| Official Truck rear half-shafts 01-0009 + 01-B0002 (singles; duals use our shortened copies) | 2 pairs | 4 pairs | 0 | print | Bambu design, printed |
+| Official Truck rear rims (singles; duals: inner rim, outer rim TBD) | 4 | 8 | 0 | print | Bambu design, printed |
 | 9g 180° servo, steering | 1 | 2 | 1 | **1** | CyberBrick |
 | 9g 180° servo, fifth-wheel release (stretch) | 1 | 2 | 0 | 2 if stretch | CyberBrick |
 | WS2812 LED | 6 (2 head, 2 marker, 2 tail) | 12 | 6 | **6** | CyberBrick |
@@ -35,8 +37,9 @@ contents list before ordering extras.
 | Ø33.7 tires, single rears | 6 | 12 | 4 | **8** | CyberBrick |
 | Ø33.7 tires, dual rears (alternative) | 10 | 20 | 4 | 16 | CyberBrick |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
-| M2.5×8 BHCS (26 rail bolts + 8 drive-housing floor screws per truck) | 34 | 68 | 0 | **68** | common |
-| M2.5 BHCS 10/12 | as needed | | 0 | as needed | common |
+| M2.5×8 BHCS (rail bolts: 18 per rail) | 36 | 72 | 0 | **72** | common |
+| M2.5×12 BHCS (drive housing Lower → Cage, 6 per housing) | 12 | 24 | 0 | **24** | common |
+| M2.5 BHCS 10 | as needed | | 0 | as needed | common |
 | 4×2 mm magnets | 12–16 | 24–32 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
 | Springs 0.5×5×20, 0.6×8×20 | fifth-wheel latch | | VERIFY | VERIFY | Kit |
 | Optional: 3 mm steel rod, 683ZZ bearings, M2.5 heat-set inserts | | | 0 | optional | common |
@@ -52,5 +55,5 @@ contents list before ordering extras.
 - 2 × 3×AAA battery case (XA012)
 - 2 × power switch module (if not in the kit)
 - 16 × tires: enough for both trucks in dual config (singles use 12 of the 20)
-- 1 pack M2.5×6 BHCS, 70 × M2.5×8 BHCS, 1 pack 4×2 magnets
+- 1 pack M2.5×6 BHCS, 75 × M2.5×8 BHCS, 25 × M2.5×12 BHCS, 1 pack 4×2 magnets
 - Check the kit contents list: joysticks, rocker, button, charger, springs
