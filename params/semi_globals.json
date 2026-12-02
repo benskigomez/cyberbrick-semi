@@ -62,6 +62,20 @@
     "BRG_OD": {"value": 15, "status": "SET", "note": "6700ZZ bearing (Bambu b-ea032; standard 10x15x4)"},
     "BRG_ID": {"value": 10, "status": "SET", "note": ""},
     "BRG_W": {"value": 4, "status": "SET", "note": ""},
-    "PRINT_BED": {"value": 256, "status": "VERIFY", "note": "largest part edge; 256 for X1/P1/A1, 180 for an A1 mini. Confirm Jody's printer"}
+    "PRINT_BED": {"value": 256, "status": "SET", "note": "Bambu X1C (Jody, 2026-12-02): 256 x 256 x 256"},
+    "DIFF_M": {"value": 1.5, "status": "SET", "note": "ring/pinion bevel module (printed PETG); m1.5 for strength at 1:14"},
+    "RING_T": {"value": 22, "status": "SET", "note": "bevel ring gear teeth: pitch dia 33, tip r ~17.7 leaves ~16 ground clearance under the housing"},
+    "PINION_T": {"value": 12, "status": "SET", "note": "bevel pinion teeth; 22/12 = 1.83 reduction -> 200 rpm motor ~109 rpm wheel, 0.43 m/s (~22 km/h scale) at 12 V"},
+    "PD_M": {"value": 1.25, "status": "SET", "note": "power-divider spur pair module (input shaft -> pinion shaft, 1:1)"},
+    "PD_T": {"value": 18, "status": "SET", "note": "power-divider spur teeth (each gear); center distance 22.5 = input shaft height above the axle"},
+    "SHAFT_D": {"value": 5, "status": "VERIFY", "note": "drive shafts; printed or common steel rod; set once the diff is designed"},
+    "PROP_D": {"value": 10, "status": "SET", "note": "propshaft envelope dia (tube + joints) for the layout"},
+    "AXLE_HSG_D": {"value": 44, "status": "SET", "note": "diff housing (banjo) envelope dia: placeholder until the diff is designed"},
+    "AXLE_HSG_W": {"value": 40, "status": "SET", "note": "diff housing envelope width across the frame: placeholder"},
+    "AXLE_TUBE_D": {"value": 16, "status": "SET", "note": "axle tube envelope dia: placeholder"},
+    "PD_HSG_W": {"value": 34, "status": "SET", "note": "power-divider housing envelope width (across): placeholder"},
+    "PD_HSG_L": {"value": 30, "status": "SET", "note": "power-divider housing envelope length (along the frame): placeholder"},
+    "MOTOR_OUT_BEHIND_CAB": {"value": 30, "status": "SET", "note": "motor output end this far behind the cab back (motor sits under the sleeper like a transmission)"},
+    "BATT_BOX_GAP": {"value": 2, "status": "SET", "note": "battery box inner wall clearance outside the left rail; pack stands on edge (W vertical, H across)"}
   }
 }

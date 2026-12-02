@@ -179,7 +179,7 @@ Tractor receiver (v1):
 
 | Port | Device | Notes |
 |---|---|---|
-| Motor A | 030 motor + 1:48 gearbox, rear axle 1 | The only drive motor |
+| Motor A | JGB37-520 12 V (1:14, 2026-12-02), drives both rear axles via propshaft + power dividers | The only drive motor; port rated 1 A, check the motor's stall current |
 | Motor B | spare | Axle 2 is driven by the idler (2026-12-02); free for e.g. powered landing gear or a winch later |
 | Servo 1 | 180° servo, steering | Center trim + endpoint limits in software |
 | Servo 2 | 180° servo, fifth wheel release (stretch) | Extra servo needed beyond the kit's one 180° |
@@ -187,7 +187,7 @@ Tractor receiver (v1):
 | Servo 4 | spare | |
 | LED 1 | LED hub → front: 2 headlights + 2 cab marker | 4 beads |
 | LED 2 | LED hub → rear: 2 tail/brake | Brake = brighter red when throttle drops / reverses |
-| Power | Battery → power switch → receiver XH2.54 | 7.4V; total draw must stay under 3A |
+| Power | 3S 18650 pack (side battery box) → power switch → receiver XH2.54 | 11.1 V (receiver takes 7.4–12.6 V); total draw must stay under 3A |
 
 Electrical limits (official spec): each motor port max **1 A** at battery voltage (030 motor
 start current ≤350 mA, so fine); servo ports are **5 V**; each side's servo + LED ports share

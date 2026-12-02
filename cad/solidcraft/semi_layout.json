@@ -228,6 +228,91 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "MOTOR_GB_D",
+    "expression": "37 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_L",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MOTOR_OUT_BEHIND_CAB",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PROP_D",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "44 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_W",
+    "expression": "40 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BATT_BOX_GAP",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "X_R1",
     "expression": "-(WHEELBASE - TANDEM_SPACING/2)"
    }
@@ -272,6 +357,34 @@
    "params": {
     "name": "TRACK_R_ACT",
     "expression": "TRACK_REAR + REAR_DUALS*(TRACK_REAR_DUAL - TRACK_REAR)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Z_PROP",
+    "expression": "TIRE_OD/2 + PD_M*PD_T"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "X_MOT1",
+    "expression": "FRONT_OVERHANG - BBC - MOTOR_OUT_BEHIND_CAB"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "X_PD1F",
+    "expression": "-(WHEELBASE - TANDEM_SPACING/2) + PD_HSG_L/2"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Y_BB0",
+    "expression": "FRAME_RAIL_GAP/2 + FRAME_RAIL_T + BATT_BOX_GAP"
    }
   },
   {
@@ -574,12 +687,12 @@
    "command": "solid.box",
    "params": {
     "length": "BATT_L",
-    "width": "BATT_W",
-    "height": "BATT_H",
+    "width": "BATT_H",
+    "height": "BATT_W",
     "corner": [
-     "X_CAB_BACK - SLEEPER_L + 10",
-     "-BATT_W/2",
-     "Z_FRAME_TOP - BATT_H"
+     "X_CAB_BACK - 10 - BATT_L",
+     "Y_BB0",
+     "Z_FRAME_TOP - BATT_W"
     ],
     "operation": "new",
     "name": "Battery",
@@ -600,6 +713,178 @@
     "operation": "new",
     "name": "Receiver",
     "body_name": "Receiver"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MOTOR_GB_D",
+    "height": "MOTOR_L",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "base": [
+     "X_MOT1",
+     0,
+     "Z_PROP"
+    ],
+    "operation": "new",
+    "name": "Motor",
+    "body_name": "Motor"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "PROP_D",
+    "height": "X_MOT1 - X_PD1F",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "base": [
+     "X_PD1F",
+     0,
+     "Z_PROP"
+    ],
+    "operation": "new",
+    "name": "Propshaft",
+    "body_name": "Propshaft"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "AXLE_HSG_D",
+    "height": "AXLE_HSG_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "-AXLE_HSG_W/2",
+     "AXLE_Z"
+    ],
+    "operation": "new",
+    "name": "DiffHsg_R1",
+    "body_name": "DiffHsg_R1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "AXLE_TUBE_D",
+    "height": "TRACK_R_ACT - TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R1",
+     "-(TRACK_R_ACT/2 - TIRE_W/2)",
+     "AXLE_Z"
+    ],
+    "operation": "new",
+    "name": "AxleTube_R1",
+    "body_name": "AxleTube_R1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "PD_HSG_L",
+    "width": "PD_HSG_W",
+    "height": "Z_PROP + PD_M*(PD_T + 2)/2 + 2 - (AXLE_Z + AXLE_HSG_D/2)",
+    "corner": [
+     "X_R1 - PD_HSG_L/2",
+     "-PD_HSG_W/2",
+     "AXLE_Z + AXLE_HSG_D/2"
+    ],
+    "operation": "new",
+    "name": "PowerDiv_R1",
+    "body_name": "PowerDiv_R1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "AXLE_HSG_D",
+    "height": "AXLE_HSG_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "-AXLE_HSG_W/2",
+     "AXLE_Z"
+    ],
+    "operation": "new",
+    "name": "DiffHsg_R2",
+    "body_name": "DiffHsg_R2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "AXLE_TUBE_D",
+    "height": "TRACK_R_ACT - TIRE_W",
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "base": [
+     "X_R2",
+     "-(TRACK_R_ACT/2 - TIRE_W/2)",
+     "AXLE_Z"
+    ],
+    "operation": "new",
+    "name": "AxleTube_R2",
+    "body_name": "AxleTube_R2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "PD_HSG_L",
+    "width": "PD_HSG_W",
+    "height": "Z_PROP + PD_M*(PD_T + 2)/2 + 2 - (AXLE_Z + AXLE_HSG_D/2)",
+    "corner": [
+     "X_R2 - PD_HSG_L/2",
+     "-PD_HSG_W/2",
+     "AXLE_Z + AXLE_HSG_D/2"
+    ],
+    "operation": "new",
+    "name": "PowerDiv_R2",
+    "body_name": "PowerDiv_R2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "PROP_D",
+    "height": "TANDEM_SPACING - PD_HSG_L",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "base": [
+     "X_R2 + PD_HSG_L/2",
+     0,
+     "Z_PROP"
+    ],
+    "operation": "new",
+    "name": "Interaxle",
+    "body_name": "Interaxle"
    }
   }
  ]
