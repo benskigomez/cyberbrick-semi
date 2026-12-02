@@ -19,3 +19,7 @@ PDFs, whose zip names had broken Unicode escapes.
 | File | Made from | How |
 |---|---|---|
 | official_halfshaft_01-0009.step, official_halfshaft_01-B0002.step | official-designs/CB_Truck_Assembly.stp | Insert the assembly in SolidCraft (headless), `file.export_step` with `bodies: ["01-0009"]` / `["01-B0002"]`. Coordinates kept (official frame). Input for `scripts/gen_dual_halfshafts.py` (2026-12-01) |
+
+## goral/ (Jody's copies of GORAL 815 files, MakerWorld 2467631; not tracked)
+
+Copied 2026-12-02 from Jody's network share. Licenses: Standard Digital File License (gearboxes) and MakerWorld Exclusive License (rims, accessories): personal printing only, no redistribution, so nothing derived from them is committed. Files: AllGearboxes.3mf, BOM xlsx, PARTS LIST docx, GORAL+815+V2.1.json (RC config), Small_Battery_holder, Big_Battery_Crate, Small_GasTank, GORAL-split-rim. Used for ideas only.

@@ -37,7 +37,7 @@ contents list before ordering extras.
 | Ø33.7 tires, single rears | 6 | 12 | 4 | **8** | CyberBrick |
 | Ø33.7 tires, dual rears (alternative) | 10 | 20 | 4 | 16 | CyberBrick |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
-| M2.5×8 BHCS (rail bolts: 15 per rail) | 30 | 60 | 0 | **60** | common |
+| M2.5×8 BHCS (rail bolts: 18 per rail: housings, 3 crossmembers ×4, battery cradle ×4) | 36 | 72 | 0 | **72** | common |
 | M2.5×12 BHCS (Lower → Cage: 6 drive housing + 4 tag housing) | 10 | 20 | 0 | **20** | common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
 | 4×2 mm magnets | 12–16 | 24–32 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
@@ -55,5 +55,5 @@ contents list before ordering extras.
 - 2 × 3×AAA battery case (XA012)
 - 2 × power switch module (if not in the kit)
 - 16 × tires: enough for both trucks in dual config (singles use 12 of the 20)
-- 1 pack M2.5×6 BHCS, 60 × M2.5×8 BHCS, 20 × M2.5×12 BHCS, 1 pack 4×2 magnets
+- 1 pack M2.5×6 BHCS, 75 × M2.5×8 BHCS, 20 × M2.5×12 BHCS, 1 pack 4×2 magnets
 - Check the kit contents list: joysticks, rocker, button, charger, springs

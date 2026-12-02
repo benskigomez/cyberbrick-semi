@@ -347,6 +347,27 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "CRADLE_HSG_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CRADLE_T",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BATT_CLR",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "X_R1",
     "expression": "-(WHEELBASE - TANDEM_SPACING/2)"
    }
@@ -696,9 +717,9 @@
     "width": "BATT_W",
     "height": "BATT_H",
     "corner": [
-     "X_R1 + DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T + 1 mm",
+     "X_R1 + DRV_GB_FAR + HSG_GB_GAP + HSG_MCM_T + CRADLE_HSG_GAP + CRADLE_T + BATT_CLR",
      "-BATT_W/2",
-     "RIDE_HEIGHT - BATT_H + 2"
+     "RIDE_HEIGHT - CRADLE_T - BATT_CLR - BATT_H"
     ],
     "operation": "new",
     "name": "Battery",
