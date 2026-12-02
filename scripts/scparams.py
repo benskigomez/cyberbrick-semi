@@ -1,0 +1,40 @@
+"""Shared helper for the scripts/gen_*.py part generators.
+
+Reads the master params/semi_globals.json and turns the values a part needs into SolidCraft
+`parameters.add` batch steps, so every generated design carries live, editable parameters.
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PARAMS_FILE = ROOT / "params" / "semi_globals.json"
+UNITLESS = {"SCALE", "REAR_DUALS"}
+
+
+def load():
+    return json.loads(PARAMS_FILE.read_text(encoding="utf-8"))["params"]
+
+
+def unit(name):
+    if name in UNITLESS:
+        return ""
+    return " deg" if name.endswith("_DEG") else " mm"
+
+
+def steps(names, local=None):
+    """parameters.add steps for the named globals, then any part-local {name: 'expr'}."""
+    p = load()
+    out = []
+    for n in names:
+        out.append({"command": "parameters.add",
+                    "params": {"name": n, "expression": f"{p[n]['value']}{unit(n)}"}})
+    for n, e in (local or {}).items():
+        out.append({"command": "parameters.add", "params": {"name": n, "expression": e}})
+    return out
+
+
+def write(name, commands):
+    path = ROOT / "cad" / "solidcraft" / f"{name}.json"
+    path.write_text(json.dumps({"commands": commands}, indent=1), encoding="utf-8")
+    print(f"wrote {len(commands)} steps to {path}")
+    return path

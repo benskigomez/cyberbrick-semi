@@ -1,0 +1,562 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_SHAFT_D",
+    "expression": "5.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_SHAFT_FLATS",
+    "expression": "3.64 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_LOOSE",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_DEPTH",
+    "expression": "2.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CT",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PILOT_MIN",
+    "expression": "2.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAG_MIN",
+    "expression": "4.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "STEP",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GB_STEP",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PEG",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_W",
+    "expression": "23.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_HOLES",
+    "expression": "27.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_PILOT",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ST",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 100,
+    "width": 52,
+    "height": "CT",
+    "corner": [
+     0,
+     0,
+     0
+    ],
+    "operation": "new",
+    "name": "Plate",
+    "body_name": "Coupon"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 3,
+    "width": 3,
+    "height": "CT",
+    "corner": [
+     0,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "StartNotch"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "PILOT_MIN + 0*STEP",
+    "height": "CT",
+    "base": [
+     10,
+     44,
+     0
+    ],
+    "operation": "cut",
+    "name": "Pilot0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "PILOT_MIN + 1*STEP",
+    "height": "CT",
+    "base": [
+     20,
+     44,
+     0
+    ],
+    "operation": "cut",
+    "name": "Pilot1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "PILOT_MIN + 2*STEP",
+    "height": "CT",
+    "base": [
+     30,
+     44,
+     0
+    ],
+    "operation": "cut",
+    "name": "Pilot2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "PILOT_MIN + 3*STEP",
+    "height": "CT",
+    "base": [
+     40,
+     44,
+     0
+    ],
+    "operation": "cut",
+    "name": "Pilot3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAG_MIN + 0*STEP",
+    "height": "MAGNET_DEPTH",
+    "base": [
+     60,
+     44,
+     "CT - MAGNET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Magnet0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAG_MIN + 1*STEP",
+    "height": "MAGNET_DEPTH",
+    "base": [
+     70,
+     44,
+     "CT - MAGNET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Magnet1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAG_MIN + 2*STEP",
+    "height": "MAGNET_DEPTH",
+    "base": [
+     80,
+     44,
+     "CT - MAGNET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Magnet2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAG_MIN + 3*STEP",
+    "height": "MAGNET_DEPTH",
+    "base": [
+     90,
+     44,
+     "CT - MAGNET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Magnet3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2*(GB_SHAFT_D/2 + 0*GB_STEP)",
+    "height": "CT",
+    "base": [
+     15,
+     27,
+     0
+    ],
+    "operation": "cut",
+    "name": "GbBore0"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 0*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "15 - (GB_SHAFT_D/2 + 0*GB_STEP) - 0.5",
+     "27 - (GB_SHAFT_D/2 + 0*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatL0"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 0*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "15 + (GB_SHAFT_FLATS/2 + 0*GB_STEP)",
+     "27 - (GB_SHAFT_D/2 + 0*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatR0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2*(GB_SHAFT_D/2 + 1*GB_STEP)",
+    "height": "CT",
+    "base": [
+     38,
+     27,
+     0
+    ],
+    "operation": "cut",
+    "name": "GbBore1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 1*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "38 - (GB_SHAFT_D/2 + 1*GB_STEP) - 0.5",
+     "27 - (GB_SHAFT_D/2 + 1*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatL1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 1*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "38 + (GB_SHAFT_FLATS/2 + 1*GB_STEP)",
+     "27 - (GB_SHAFT_D/2 + 1*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatR1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2*(GB_SHAFT_D/2 + 2*GB_STEP)",
+    "height": "CT",
+    "base": [
+     61,
+     27,
+     0
+    ],
+    "operation": "cut",
+    "name": "GbBore2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 2*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "61 - (GB_SHAFT_D/2 + 2*GB_STEP) - 0.5",
+     "27 - (GB_SHAFT_D/2 + 2*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatL2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 2*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "61 + (GB_SHAFT_FLATS/2 + 2*GB_STEP)",
+     "27 - (GB_SHAFT_D/2 + 2*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatR2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2*(GB_SHAFT_D/2 + 3*GB_STEP)",
+    "height": "CT",
+    "base": [
+     84,
+     27,
+     0
+    ],
+    "operation": "cut",
+    "name": "GbBore3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 3*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "84 - (GB_SHAFT_D/2 + 3*GB_STEP) - 0.5",
+     "27 - (GB_SHAFT_D/2 + 3*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatL3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
+    "width": "2*(GB_SHAFT_D/2 + 3*GB_STEP) + 1",
+    "height": "CT",
+    "corner": [
+     "84 + (GB_SHAFT_FLATS/2 + 3*GB_STEP)",
+     "27 - (GB_SHAFT_D/2 + 3*GB_STEP) - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "GbFlatR3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(PEG + 2*FIT_PRESS)",
+    "width": "(PEG + 2*FIT_PRESS)",
+    "height": "CT",
+    "corner": [
+     "15 - (PEG + 2*FIT_PRESS)/2",
+     "10 - (PEG + 2*FIT_PRESS)/2",
+     0
+    ],
+    "operation": "cut",
+    "name": "Socket0"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(PEG + 2*FIT_SLIDE)",
+    "width": "(PEG + 2*FIT_SLIDE)",
+    "height": "CT",
+    "corner": [
+     "35 - (PEG + 2*FIT_SLIDE)/2",
+     "10 - (PEG + 2*FIT_SLIDE)/2",
+     0
+    ],
+    "operation": "cut",
+    "name": "Socket1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(PEG + 2*FIT_LOOSE)",
+    "width": "(PEG + 2*FIT_LOOSE)",
+    "height": "CT",
+    "corner": [
+     "55 - (PEG + 2*FIT_LOOSE)/2",
+     "10 - (PEG + 2*FIT_LOOSE)/2",
+     0
+    ],
+    "operation": "cut",
+    "name": "Socket2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "PEG",
+    "width": "PEG",
+    "height": 14,
+    "corner": [
+     104,
+     4,
+     0
+    ],
+    "operation": "new",
+    "name": "Peg",
+    "body_name": "Peg"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 40,
+    "width": 20,
+    "height": "ST",
+    "corner": [
+     0,
+     60,
+     0
+    ],
+    "operation": "new",
+    "name": "ServoPlate",
+    "body_name": "ServoSlice"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(SERVO_W + 2*FIT_SLIDE)",
+    "width": "(SERVO_D + 2*FIT_SLIDE)",
+    "height": "ST",
+    "corner": [
+     "20 - (SERVO_W + 2*FIT_SLIDE)/2",
+     "70 - (SERVO_D + 2*FIT_SLIDE)/2",
+     0
+    ],
+    "operation": "cut",
+    "name": "ServoPocket"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SERVO_PILOT",
+    "height": "ST",
+    "base": [
+     "20 - SERVO_HOLES/2",
+     70,
+     0
+    ],
+    "operation": "cut",
+    "name": "ServoPilotL"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SERVO_PILOT",
+    "height": "ST",
+    "base": [
+     "20 + SERVO_HOLES/2",
+     70,
+     0
+    ],
+    "operation": "cut",
+    "name": "ServoPilotR"
+   }
+  }
+ ]
+}

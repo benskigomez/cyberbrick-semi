@@ -41,7 +41,7 @@ Last updated: 2026-12-01 (extracted from official Bambu files Jody supplied)
 | Item | Value |
 |---|---|
 | Envelope incl. connectors | 20.5 × 32.0 × 19.8 |
-| Mounting | 1 × Ø2.7 hole (M2.5) + 2 × Ø2.0 holes 8.0 apart. Confirm hole positions in SolidWorks against the STEP |
+| Mounting | 1 × Ø2.7 hole (M2.5) + 2 × Ø2.0 holes 8.0 apart. Confirm hole positions in SolidCraft against the STEP |
 | Rating | max 12.7 V, XH2.54 2P in/out, 4.1 g |
 
 ### WS2812 LED Hub (XA006): OFFICIAL
@@ -92,7 +92,21 @@ Last updated: 2026-12-01 (extracted from official Bambu files Jody supplied)
 | Output shaft protrusion | 8.1 beyond the housing face (incl. a Ø5.7 × 1.8 collar at the face) |
 | Output axis location | centered in width, 11.0 below the top (non-motor) end of the housing |
 | Housing features | 2 × Ø4.0 cross holes, 6.0 apart, through the width near the motor end; 2 × screw bosses Ø4.5 at ±5.8 |
-| **Mount interface** | **VERIFY**. Open `reference/official-designs/CB_Truck_Assembly.stp` in SolidWorks, find how the gearbox is held, and copy that interface (pocket/clamp geometry) |
+| **Mount interface** | **VERIFY (partly extracted 2026-12-01, see below)** |
+
+**Gearbox housing features, from the official Truck STEP** (housing frame: origin at the
+non-motor end, "width" = the 22 dimension, "thickness" = 18, A face = side opposite the output):
+- Output shaft exits the B face; axis 11.0 from the non-motor end, centered in width.
+- 2 × Ø4.0 holes through the width, 3.0 from the A face, at 40.15 and 46.15 from the non-motor end (6.0 apart).
+- 2 × Ø6.0 × 1.0 features on the A face, mid-width, at 38.15 and 48.15 from the non-motor end.
+- Transverse Ø4 rounded features on both width faces (top/bottom, symmetric): one on the face at 29.83, one 2.0 in from the face at 26.17 from the non-motor end, spanning 15.85 of the thickness from the A face.
+- The 2 × M2.5 screws at 33.0 from the non-motor end (±5.8 about center) hold the housing halves together. They are not a chassis mount.
+
+**How the official Truck holds it (interpretation, VERIFY visually):** no screws. The gearbox lies flat
+on the 3 mm floor of part `01-00` (floor top = housing face), and the floor carries matching transverse
+Ø4 rib geometry offset about 0.3 mm, which keys it fore and aft. Side walls and the deck above
+(`01-020002`) box it in. Check this visually in SolidCraft (insert the Truck STEP, hide the deck, view the gearbox area) through the housing at 26–30 mm
+from its non-motor end before copying it.
 | Wheel speed (calc) | 6,900 rpm ÷ 48 ≈ 144 rpm at 8 V rated load → ≈133 rpm at 7.4 V → ≈0.23 m/s with Ø33.7 tires (≈25 km/h scale speed at 1:30) |
 
 Hub design: a printed hub with a 3.7 × 5.4 double-D bore (tune with coupon), retained with a
@@ -124,7 +138,7 @@ screw into the Ø2.0 center bore (likely M2/M2.3 self-tapper, VERIFY length).
 |---|---|
 | Envelope (assembled incl. half-shafts) | Ø22.4 × 65.0 |
 | Axle bore | Ø2.4 through |
-| Output/half-shaft interface | VERIFY in SolidWorks |
+| Output/half-shaft interface | VERIFY in SolidCraft |
 
 ### Compression springs: OFFICIAL
 0.5 × 5 × 20 (BB007) and 0.6 × 8 × 20 (BB016): wire × OD × free length.
@@ -156,10 +170,11 @@ gearbox + hub stack fits that width.
 
 ---
 
-## Still VERIFY (do these in SolidWorks against the STEP files, then caliper-check)
+## Still VERIFY (do these in SolidCraft against the STEP files, then caliper-check)
 1. Gearbox mounting interface (copy from the official Truck)
 2. Power switch module hole positions
 3. Differential half-shaft interface
 4. Gearbox output retaining screw size/length
 5. WS2812 LED lead length
 6. Servo horn geometry for the steering linkage (horn STEPs are in `reference/modules/9g Servo .../`)
+7. Servo tab mounting screw size (coupon uses Ø1.6 pilots, which assumes M2 self-tappers)
