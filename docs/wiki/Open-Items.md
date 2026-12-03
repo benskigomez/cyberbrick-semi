@@ -43,6 +43,8 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 
 ## Tune with the fit coupon
 
+The coupon (see [Printing](Printing.md#fit-coupon)) now tests `SCREW_PILOT`, `MAGNET_D`, `LED_POCKET`, `M2_PILOT`, `M3_PILOT`, `KP_HOLE`, `SPIDER_PIN_HOLE`, the D-bores, the bearing pocket and seat fits, `FIT_*` and the servo pocket in one print. The rest below need the real part.
+
 `SCREW_PILOT` 2.15, `MAGNET_D` 4.2, `MAGNET_DEPTH` 2.1, `FIT_PRESS` 0.10, `FIT_SLIDE` 0.25,
 `FIT_LOOSE` 0.40, `LED_POCKET` 6.2 (bead press fit, no glue). After the gears and carrier are printed: `BEVEL_CLR` 0.15,
 `SPIDER_PIN_HOLE` 3.0 (press fit on the 3 mm pin), `SIDE_THRUST_GAP` 0.2. After the housing and

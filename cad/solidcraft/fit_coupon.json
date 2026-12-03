@@ -3,15 +3,120 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "GB_SHAFT_D",
-    "expression": "5.3 mm"
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
-    "name": "GB_SHAFT_FLATS",
-    "expression": "3.64 mm"
+    "name": "MAGNET_D",
+    "expression": "4.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_DEPTH",
+    "expression": "2.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LED_POCKET",
+    "expression": "6.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LED_POCKET_DEPTH",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M2_PILOT",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_PILOT",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_HOLE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
    }
   },
   {
@@ -38,8 +143,29 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "MAGNET_DEPTH",
-    "expression": "2.1 mm"
+    "name": "SERVO_L",
+    "expression": "23.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_W",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_PITCH",
+    "expression": "27.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_PILOT",
+    "expression": "1.6 mm"
    }
   },
   {
@@ -52,15 +178,15 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "PILOT_MIN",
-    "expression": "2.0 mm"
+    "name": "PL",
+    "expression": "140 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
-    "name": "MAG_MIN",
-    "expression": "4.0 mm"
+    "name": "PW",
+    "expression": "86 mm"
    }
   },
   {
@@ -73,7 +199,7 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "GB_STEP",
+    "name": "FSTEP",
     "expression": "0.05 mm"
    }
   },
@@ -87,43 +213,29 @@
   {
    "command": "parameters.add",
    "params": {
-    "name": "SERVO_W",
-    "expression": "23.0 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "SERVO_D",
-    "expression": "12.0 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "SERVO_HOLES",
-    "expression": "27.8 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
-    "name": "SERVO_PILOT",
-    "expression": "1.6 mm"
-   }
-  },
-  {
-   "command": "parameters.add",
-   "params": {
     "name": "ST",
     "expression": "3 mm"
    }
   },
   {
+   "command": "parameters.add",
+   "params": {
+    "name": "PUSH",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "STUB_H",
+    "expression": "BRG_W + 1 mm"
+   }
+  },
+  {
    "command": "solid.box",
    "params": {
-    "length": 100,
-    "width": 52,
+    "length": "PL",
+    "width": "PW",
     "height": "CT",
     "corner": [
      0,
@@ -153,11 +265,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "PILOT_MIN + 0*STEP",
+    "diameter": "SCREW_PILOT + (-1.5)*STEP",
     "height": "CT",
     "base": [
-     10,
-     44,
+     8,
+     74,
      0
     ],
     "operation": "cut",
@@ -167,11 +279,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "PILOT_MIN + 1*STEP",
+    "diameter": "SCREW_PILOT + (-0.5)*STEP",
     "height": "CT",
     "base": [
-     20,
-     44,
+     18,
+     74,
      0
     ],
     "operation": "cut",
@@ -181,11 +293,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "PILOT_MIN + 2*STEP",
+    "diameter": "SCREW_PILOT + (0.5)*STEP",
     "height": "CT",
     "base": [
-     30,
-     44,
+     28,
+     74,
      0
     ],
     "operation": "cut",
@@ -195,11 +307,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "PILOT_MIN + 3*STEP",
+    "diameter": "SCREW_PILOT + (1.5)*STEP",
     "height": "CT",
     "base": [
-     40,
-     44,
+     38,
+     74,
      0
     ],
     "operation": "cut",
@@ -209,11 +321,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "MAG_MIN + 0*STEP",
+    "diameter": "MAGNET_D + (-2)*STEP",
     "height": "MAGNET_DEPTH",
     "base": [
-     60,
-     44,
+     52,
+     74,
      "CT - MAGNET_DEPTH"
     ],
     "operation": "cut",
@@ -223,11 +335,25 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "MAG_MIN + 1*STEP",
+    "diameter": "PUSH",
+    "height": "CT - MAGNET_DEPTH",
+    "base": [
+     52,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "MagnetPush0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAGNET_D + (-1)*STEP",
     "height": "MAGNET_DEPTH",
     "base": [
-     70,
-     44,
+     62,
+     74,
      "CT - MAGNET_DEPTH"
     ],
     "operation": "cut",
@@ -237,11 +363,25 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "MAG_MIN + 2*STEP",
+    "diameter": "PUSH",
+    "height": "CT - MAGNET_DEPTH",
+    "base": [
+     62,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "MagnetPush1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAGNET_D + (0)*STEP",
     "height": "MAGNET_DEPTH",
     "base": [
-     80,
-     44,
+     72,
+     74,
      "CT - MAGNET_DEPTH"
     ],
     "operation": "cut",
@@ -251,11 +391,25 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "MAG_MIN + 3*STEP",
+    "diameter": "PUSH",
+    "height": "CT - MAGNET_DEPTH",
+    "base": [
+     72,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "MagnetPush2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "MAGNET_D + (1)*STEP",
     "height": "MAGNET_DEPTH",
     "base": [
-     90,
-     44,
+     82,
+     74,
      "CT - MAGNET_DEPTH"
     ],
     "operation": "cut",
@@ -265,177 +419,556 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "2*(GB_SHAFT_D/2 + 0*GB_STEP)",
-    "height": "CT",
+    "diameter": "PUSH",
+    "height": "CT - MAGNET_DEPTH",
     "base": [
-     15,
-     27,
+     82,
+     74,
      0
     ],
     "operation": "cut",
-    "name": "GbBore0"
+    "name": "MagnetPush3"
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 0*GB_STEP) + 1",
-    "height": "CT",
+    "length": "(LED_POCKET + (-2)*STEP)",
+    "width": "(LED_POCKET + (-2)*STEP)",
+    "height": "LED_POCKET_DEPTH",
     "corner": [
-     "15 - (GB_SHAFT_D/2 + 0*GB_STEP) - 0.5",
-     "27 - (GB_SHAFT_D/2 + 0*GB_STEP) - 0.5",
-     0
+     "98 - (LED_POCKET + (-2)*STEP)/2",
+     "74 - (LED_POCKET + (-2)*STEP)/2",
+     "CT - LED_POCKET_DEPTH"
     ],
-    "operation": "join",
-    "name": "GbFlatL0"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 0*GB_STEP) + 1",
-    "height": "CT",
-    "corner": [
-     "15 + (GB_SHAFT_FLATS/2 + 0*GB_STEP)",
-     "27 - (GB_SHAFT_D/2 + 0*GB_STEP) - 0.5",
-     0
-    ],
-    "operation": "join",
-    "name": "GbFlatR0"
+    "operation": "cut",
+    "name": "Led0"
    }
   },
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "2*(GB_SHAFT_D/2 + 1*GB_STEP)",
+    "diameter": 3,
+    "height": "CT - LED_POCKET_DEPTH",
+    "base": [
+     98,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "LedPush0"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(LED_POCKET + (-1)*STEP)",
+    "width": "(LED_POCKET + (-1)*STEP)",
+    "height": "LED_POCKET_DEPTH",
+    "corner": [
+     "108 - (LED_POCKET + (-1)*STEP)/2",
+     "74 - (LED_POCKET + (-1)*STEP)/2",
+     "CT - LED_POCKET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Led1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 3,
+    "height": "CT - LED_POCKET_DEPTH",
+    "base": [
+     108,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "LedPush1"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(LED_POCKET + (0)*STEP)",
+    "width": "(LED_POCKET + (0)*STEP)",
+    "height": "LED_POCKET_DEPTH",
+    "corner": [
+     "118 - (LED_POCKET + (0)*STEP)/2",
+     "74 - (LED_POCKET + (0)*STEP)/2",
+     "CT - LED_POCKET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Led2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 3,
+    "height": "CT - LED_POCKET_DEPTH",
+    "base": [
+     118,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "LedPush2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(LED_POCKET + (1)*STEP)",
+    "width": "(LED_POCKET + (1)*STEP)",
+    "height": "LED_POCKET_DEPTH",
+    "corner": [
+     "128 - (LED_POCKET + (1)*STEP)/2",
+     "74 - (LED_POCKET + (1)*STEP)/2",
+     "CT - LED_POCKET_DEPTH"
+    ],
+    "operation": "cut",
+    "name": "Led3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": 3,
+    "height": "CT - LED_POCKET_DEPTH",
+    "base": [
+     128,
+     74,
+     0
+    ],
+    "operation": "cut",
+    "name": "LedPush3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "M2_PILOT + (-1)*STEP",
+    "height": "CT",
+    "base": [
+     8,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "M2Pilot0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "M2_PILOT + (0)*STEP",
+    "height": "CT",
+    "base": [
+     16,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "M2Pilot1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "M2_PILOT + (1)*STEP",
+    "height": "CT",
+    "base": [
+     24,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "M2Pilot2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "M3_PILOT + (-1)*STEP",
     "height": "CT",
     "base": [
      38,
-     27,
+     58,
      0
     ],
     "operation": "cut",
-    "name": "GbBore1"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 1*GB_STEP) + 1",
-    "height": "CT",
-    "corner": [
-     "38 - (GB_SHAFT_D/2 + 1*GB_STEP) - 0.5",
-     "27 - (GB_SHAFT_D/2 + 1*GB_STEP) - 0.5",
-     0
-    ],
-    "operation": "join",
-    "name": "GbFlatL1"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 1*GB_STEP) + 1",
-    "height": "CT",
-    "corner": [
-     "38 + (GB_SHAFT_FLATS/2 + 1*GB_STEP)",
-     "27 - (GB_SHAFT_D/2 + 1*GB_STEP) - 0.5",
-     0
-    ],
-    "operation": "join",
-    "name": "GbFlatR1"
+    "name": "M3Pilot0"
    }
   },
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "2*(GB_SHAFT_D/2 + 2*GB_STEP)",
+    "diameter": "M3_PILOT + (0)*STEP",
     "height": "CT",
     "base": [
-     61,
-     27,
+     46,
+     58,
      0
     ],
     "operation": "cut",
-    "name": "GbBore2"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 2*GB_STEP) + 1",
-    "height": "CT",
-    "corner": [
-     "61 - (GB_SHAFT_D/2 + 2*GB_STEP) - 0.5",
-     "27 - (GB_SHAFT_D/2 + 2*GB_STEP) - 0.5",
-     0
-    ],
-    "operation": "join",
-    "name": "GbFlatL2"
-   }
-  },
-  {
-   "command": "solid.box",
-   "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 2*GB_STEP) + 1",
-    "height": "CT",
-    "corner": [
-     "61 + (GB_SHAFT_FLATS/2 + 2*GB_STEP)",
-     "27 - (GB_SHAFT_D/2 + 2*GB_STEP) - 0.5",
-     0
-    ],
-    "operation": "join",
-    "name": "GbFlatR2"
+    "name": "M3Pilot1"
    }
   },
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "2*(GB_SHAFT_D/2 + 3*GB_STEP)",
+    "diameter": "M3_PILOT + (1)*STEP",
+    "height": "CT",
+    "base": [
+     54,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "M3Pilot2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "KP_HOLE + (-1)*STEP",
+    "height": "CT",
+    "base": [
+     68,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "KpHole0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "KP_HOLE + (0)*STEP",
+    "height": "CT",
+    "base": [
+     76,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "KpHole1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "KP_HOLE + (1)*STEP",
     "height": "CT",
     "base": [
      84,
-     27,
+     58,
      0
     ],
     "operation": "cut",
-    "name": "GbBore3"
+    "name": "KpHole2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SPIDER_PIN_HOLE + (-1)*STEP",
+    "height": "CT",
+    "base": [
+     98,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "PinHole0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SPIDER_PIN_HOLE + (0)*STEP",
+    "height": "CT",
+    "base": [
+     106,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "PinHole1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "SPIDER_PIN_HOLE + (1)*STEP",
+    "height": "CT",
+    "base": [
+     114,
+     58,
+     0
+    ],
+    "operation": "cut",
+    "name": "PinHole2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "(SHAFT_BORE + (-2)*FSTEP)",
+    "height": "CT",
+    "base": [
+     10,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "DBore0"
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 3*GB_STEP) + 1",
+    "length": "(SHAFT_BORE + (-2)*FSTEP)/2 - (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (-2)*FSTEP) - SHAFT_D)/2) + 0.5",
+    "width": "(SHAFT_BORE + (-2)*FSTEP) + 1",
     "height": "CT",
     "corner": [
-     "84 - (GB_SHAFT_D/2 + 3*GB_STEP) - 0.5",
-     "27 - (GB_SHAFT_D/2 + 3*GB_STEP) - 0.5",
+     "10 + (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (-2)*FSTEP) - SHAFT_D)/2)",
+     "38 - (SHAFT_BORE + (-2)*FSTEP)/2 - 0.5",
      0
     ],
     "operation": "join",
-    "name": "GbFlatL3"
+    "name": "DFlat0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "(SHAFT_BORE + (-1)*FSTEP)",
+    "height": "CT",
+    "base": [
+     22,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "DBore1"
    }
   },
   {
    "command": "solid.box",
    "params": {
-    "length": "GB_SHAFT_D/2 - GB_SHAFT_FLATS/2 + 0.5",
-    "width": "2*(GB_SHAFT_D/2 + 3*GB_STEP) + 1",
+    "length": "(SHAFT_BORE + (-1)*FSTEP)/2 - (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (-1)*FSTEP) - SHAFT_D)/2) + 0.5",
+    "width": "(SHAFT_BORE + (-1)*FSTEP) + 1",
     "height": "CT",
     "corner": [
-     "84 + (GB_SHAFT_FLATS/2 + 3*GB_STEP)",
-     "27 - (GB_SHAFT_D/2 + 3*GB_STEP) - 0.5",
+     "22 + (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (-1)*FSTEP) - SHAFT_D)/2)",
+     "38 - (SHAFT_BORE + (-1)*FSTEP)/2 - 0.5",
      0
     ],
     "operation": "join",
-    "name": "GbFlatR3"
+    "name": "DFlat1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "(SHAFT_BORE + (0)*FSTEP)",
+    "height": "CT",
+    "base": [
+     34,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "DBore2"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(SHAFT_BORE + (0)*FSTEP)/2 - (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (0)*FSTEP) - SHAFT_D)/2) + 0.5",
+    "width": "(SHAFT_BORE + (0)*FSTEP) + 1",
+    "height": "CT",
+    "corner": [
+     "34 + (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (0)*FSTEP) - SHAFT_D)/2)",
+     "38 - (SHAFT_BORE + (0)*FSTEP)/2 - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "DFlat2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "(SHAFT_BORE + (1)*FSTEP)",
+    "height": "CT",
+    "base": [
+     46,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "DBore3"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(SHAFT_BORE + (1)*FSTEP)/2 - (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (1)*FSTEP) - SHAFT_D)/2) + 0.5",
+    "width": "(SHAFT_BORE + (1)*FSTEP) + 1",
+    "height": "CT",
+    "corner": [
+     "46 + (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (1)*FSTEP) - SHAFT_D)/2)",
+     "38 - (SHAFT_BORE + (1)*FSTEP)/2 - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "DFlat3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "(SHAFT_BORE + (2)*FSTEP)",
+    "height": "CT",
+    "base": [
+     58,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "DBore4"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "(SHAFT_BORE + (2)*FSTEP)/2 - (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (2)*FSTEP) - SHAFT_D)/2) + 0.5",
+    "width": "(SHAFT_BORE + (2)*FSTEP) + 1",
+    "height": "CT",
+    "corner": [
+     "58 + (SHAFT_FLAT - SHAFT_D/2 + ((SHAFT_BORE + (2)*FSTEP) - SHAFT_D)/2)",
+     "38 - (SHAFT_BORE + (2)*FSTEP)/2 - 0.5",
+     0
+    ],
+    "operation": "join",
+    "name": "DFlat4"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_OD + 2*0",
+    "height": "BRG_W",
+    "base": [
+     74,
+     38,
+     "CT - BRG_W"
+    ],
+    "operation": "cut",
+    "name": "BrgPocket0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_LIP_HOLE",
+    "height": "CT - BRG_W",
+    "base": [
+     74,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgLip0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_OD + 2*0.05",
+    "height": "BRG_W",
+    "base": [
+     92,
+     38,
+     "CT - BRG_W"
+    ],
+    "operation": "cut",
+    "name": "BrgPocket1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_LIP_HOLE",
+    "height": "CT - BRG_W",
+    "base": [
+     92,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgLip1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_OD + 2*0.1",
+    "height": "BRG_W",
+    "base": [
+     110,
+     38,
+     "CT - BRG_W"
+    ],
+    "operation": "cut",
+    "name": "BrgPocket2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_LIP_HOLE",
+    "height": "CT - BRG_W",
+    "base": [
+     110,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgLip2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_OD + 2*0.15",
+    "height": "BRG_W",
+    "base": [
+     128,
+     38,
+     "CT - BRG_W"
+    ],
+    "operation": "cut",
+    "name": "BrgPocket3"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_LIP_HOLE",
+    "height": "CT - BRG_W",
+    "base": [
+     128,
+     38,
+     0
+    ],
+    "operation": "cut",
+    "name": "BrgLip3"
    }
   },
   {
@@ -445,8 +978,8 @@
     "width": "(PEG + 2*FIT_PRESS)",
     "height": "CT",
     "corner": [
-     "15 - (PEG + 2*FIT_PRESS)/2",
-     "10 - (PEG + 2*FIT_PRESS)/2",
+     "12 - (PEG + 2*FIT_PRESS)/2",
+     "14 - (PEG + 2*FIT_PRESS)/2",
      0
     ],
     "operation": "cut",
@@ -460,8 +993,8 @@
     "width": "(PEG + 2*FIT_SLIDE)",
     "height": "CT",
     "corner": [
-     "35 - (PEG + 2*FIT_SLIDE)/2",
-     "10 - (PEG + 2*FIT_SLIDE)/2",
+     "30 - (PEG + 2*FIT_SLIDE)/2",
+     "14 - (PEG + 2*FIT_SLIDE)/2",
      0
     ],
     "operation": "cut",
@@ -475,12 +1008,68 @@
     "width": "(PEG + 2*FIT_LOOSE)",
     "height": "CT",
     "corner": [
-     "55 - (PEG + 2*FIT_LOOSE)/2",
-     "10 - (PEG + 2*FIT_LOOSE)/2",
+     "48 - (PEG + 2*FIT_LOOSE)/2",
+     "14 - (PEG + 2*FIT_LOOSE)/2",
      0
     ],
     "operation": "cut",
     "name": "Socket2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_ID - 0.15",
+    "height": "STUB_H",
+    "base": [
+     76,
+     14,
+     "CT"
+    ],
+    "operation": "join",
+    "name": "BrgStub0"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_ID - 0.1",
+    "height": "STUB_H",
+    "base": [
+     92,
+     14,
+     "CT"
+    ],
+    "operation": "join",
+    "name": "BrgStub1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_ID - 0.05",
+    "height": "STUB_H",
+    "base": [
+     108,
+     14,
+     "CT"
+    ],
+    "operation": "join",
+    "name": "BrgStub2"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "BRG_ID - 0",
+    "height": "STUB_H",
+    "base": [
+     124,
+     14,
+     "CT"
+    ],
+    "operation": "join",
+    "name": "BrgStub3"
    }
   },
   {
@@ -490,7 +1079,7 @@
     "width": "PEG",
     "height": 14,
     "corner": [
-     104,
+     144,
      4,
      0
     ],
@@ -507,7 +1096,7 @@
     "height": "ST",
     "corner": [
      0,
-     60,
+     92,
      0
     ],
     "operation": "new",
@@ -518,12 +1107,12 @@
   {
    "command": "solid.box",
    "params": {
-    "length": "(SERVO_W + 2*FIT_SLIDE)",
-    "width": "(SERVO_D + 2*FIT_SLIDE)",
+    "length": "(SERVO_L + 2*FIT_SLIDE)",
+    "width": "(SERVO_W + 2*FIT_SLIDE)",
     "height": "ST",
     "corner": [
-     "20 - (SERVO_W + 2*FIT_SLIDE)/2",
-     "70 - (SERVO_D + 2*FIT_SLIDE)/2",
+     "20 - (SERVO_L + 2*FIT_SLIDE)/2",
+     "102 - (SERVO_W + 2*FIT_SLIDE)/2",
      0
     ],
     "operation": "cut",
@@ -533,11 +1122,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "SERVO_PILOT",
+    "diameter": "SERVO_TAB_PILOT",
     "height": "ST",
     "base": [
-     "20 - SERVO_HOLES/2",
-     70,
+     "20 - SERVO_TAB_PITCH/2",
+     102,
      0
     ],
     "operation": "cut",
@@ -547,11 +1136,11 @@
   {
    "command": "solid.cylinder",
    "params": {
-    "diameter": "SERVO_PILOT",
+    "diameter": "SERVO_TAB_PILOT",
     "height": "ST",
     "base": [
-     "20 + SERVO_HOLES/2",
-     70,
+     "20 + SERVO_TAB_PITCH/2",
+     102,
      0
     ],
     "operation": "cut",

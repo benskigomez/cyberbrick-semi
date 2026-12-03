@@ -27,7 +27,7 @@ ready to print. Print files are in `export/print/` (3MF, open straight in Bambu 
 | [Battery box](#battery-box) | `battery_box.3mf` | PETG (+ red handle) | Hold until the 3S pack is measured |
 | [Fifth wheel](#fifth-wheel) | `fifth_wheel.3mf` | PETG | Ready; check the kit spring's solid length first |
 | [Electronics tray](#electronics-tray) | `electronics_tray.3mf` | PETG | Ready (holds the tray and the cab mount) |
-| [Cab and sleeper](#cab-and-sleeper) | `body_cab.3mf` | PLA (body colour) | Ready; tune `MAGNET_D` on the fit coupon first |
+| [Cab and sleeper](#cab-and-sleeper) | `body_cab.3mf` | PLA (body colour) | Ready; tune `MAGNET_D` and `LED_POCKET` on the fit coupon first |
 | [Hood](#hood) | `hood.3mf` | PLA (hood) + PETG (pads) | Ready; tune `MAGNET_D` first |
 
 ## Printer and general settings
@@ -58,20 +58,36 @@ values in the parameters are only valid for the setup they were tuned on.
 | | |
 |---|---|
 | File | `export/print/fit_coupon.3mf` (generator `scripts/gen_fit_coupon.py`) |
-| Quantity | 1 (3 pieces on one plate: plate, peg, servo slice) |
-| Material | PETG (the same spool as the real parts) |
+| Quantity | 1 plate (3 pieces: test plate 140 x 86 x 6, 6 mm peg, servo slice) |
+| Material | PETG, the same spool and profile as the real parts. Most magnet and LED pockets sit in **PLA** body parts: print a second plate in the body PLA and test those rows on it too |
 | Layer / walls / infill | 0.20 mm, 4 walls, 40 % gyroid |
-| Orientation | As exported: plate flat, peg standing up |
+| Orientation | As exported: plate flat (bearing stubs up), peg standing up |
 | Supports | None |
 
-**What to test.** Every row goes smallest to largest, starting at the notched corner.
-- Pilot holes 2.0 / 2.1 / 2.2 / 2.3: drive an M2.5×6 screw into each. Pick the one that bites firmly without cracking → `SCREW_PILOT`.
-- Magnet pockets 4.0 / 4.1 / 4.2 / 4.3: press a 4×2 magnet into each. Pick a firm push fit → `MAGNET_D`.
-- Peg sockets: try the 6 mm peg in each. Snug press, free slide, loose → `FIT_PRESS`, `FIT_SLIDE`, `FIT_LOOSE`.
-- Servo slice: the 9g servo should drop in with light friction. The screw-tab pilots should hold.
-- Ignore the double-D row: that tested the 1:30 gearbox, which is no longer used.
+Hardware to have on hand: M2.5 x 6, an M2 screw (servo horn type), an M3 set screw and an M3 screw (kingpin),
+4 x 2 magnets, a WS2812 bead, a 6700ZZ bearing, the 5 mm D-shaft, 3 mm pin, the 9 g servo.
 
-Report the winning sizes. They get locked in `params/semi_globals.json` and every part is regenerated.
+**What to test.** The notched corner is front-left; every row goes smallest to largest, left to right, and the
+middle-ish size is the current value (marked **bold**).
+
+| Row (back to front) | Sizes | Test | Sets |
+|---|---|---|---|
+| 1, left | 2.0 / 2.1 / **2.2** / 2.3 (current 2.15) | Drive an M2.5 x 6 into each. Firm bite, no cracking, no stripping when snugged | `SCREW_PILOT` |
+| 1, middle | 4.0 / 4.1 / **4.2** / 4.3 | Press a magnet in by thumb. Must hold upside down and need a push (Ø2 hole underneath) to come out. Depth: flush with the top | `MAGNET_D`, `MAGNET_DEPTH` |
+| 1, right (square) | 6.0 / 6.1 / **6.2** / 6.3 | Press a bead in: snug, flush or just under the top; pushes out from the Ø3 hole | `LED_POCKET` |
+| 2 | M2 1.5 / **1.6** / 1.7 | M2 screw bites firmly | `M2_PILOT` |
+| 2 | M3 2.4 / **2.5** / 2.6 | M3 set screw threads in by hex key and holds | `M3_PILOT` |
+| 2 | 3.1 / **3.2** / 3.3 | M3 screw (kingpin) turns freely by hand with no wobble | `KP_HOLE` |
+| 2 | 2.9 / **3.0** / 3.1 | 3 mm pin presses in by hand or with a light tap and stays put | `SPIDER_PIN_HOLE` |
+| 3, left (D) | 5.05 / 5.10 / **5.15** / 5.20 / 5.25 | 5 mm D-shaft slides in with no rattle (flat lined up); measure the shaft's flat with calipers too | `SHAFT_BORE`, `PINION_BORE`, `SIDE_BORE`; `SHAFT_FLAT` (VERIFY) |
+| 3, right (big) | 15.0 / 15.1 / **15.2** / 15.3 (0 / 0.05 / 0.10 / 0.15 per side) | Press a 6700ZZ in: firm press, no wobble, comes out with a push through the lip | `FIT_PRESS` (bearing pockets) |
+| 4, left (square) | peg in press / slide / loose sockets | Snug press, free slide, loose | `FIT_PRESS`, `FIT_SLIDE`, `FIT_LOOSE` |
+| 4, right (stubs) | 9.85 / 9.90 / **9.95** / 10.0 (clearance 0.15 / 0.10 / 0.05 / 0) | The bearing slides onto the stub by hand with no rattle | `BRG_SEAT_CLR` |
+| Servo slice | 23.5 x 12.5 pocket, tab pilots at 27.8 | Servo drops in with light friction; tab screws hold | `FIT_SLIDE`, `SERVO_TAB_PILOT` (VERIFY) |
+
+Report the winning sizes (and which plate, PETG or PLA). They get locked in `params/semi_globals.json`
+(status TUNE -> SET) and every part is regenerated. If PLA and PETG disagree by more than 0.05, the parameter gets
+split per material.
 
 ### Diff bevel gears
 

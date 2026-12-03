@@ -5,7 +5,7 @@ Print details are on [Printing](Printing.md).
 
 | Part | Phase | Generator | CAD | Print file | Status |
 |---|---|---|---|---|---|
-| Fit coupon | 0 | `scripts/gen_fit_coupon.py` | built from `cad/solidcraft/fit_coupon.json` | `export/print/fit_coupon.3mf` | Ready, print first |
+| Fit coupon (1:14: screw pilots, magnet, LED, D-bore, bearing, pin, peg and servo fits) | 0 | `scripts/gen_fit_coupon.py` | `cad/solidcraft/parts/fit_coupon.sc` | `export/print/fit_coupon.3mf` | Ready, print first |
 | Layout (axles, rails, envelopes, placeholders) | 1 | `scripts/gen_layout.py` | `cad/solidcraft/SEMI_LAYOUT.sc` | not printed | Reference for every part |
 | Diff bevel gears (pinion, side, spider) | 1 | `scripts/gen_diff_gears.py` | `cad/solidcraft/parts/diff_gears.sc` | `export/print/diff_gears.3mf` | Designed, mesh-checked; bores VERIFY |
 | Diff carrier A (with ring gear) + B | 1 | `scripts/gen_diff_carrier.py` | `cad/solidcraft/parts/diff_carrier.sc`; assembly check `cad/solidcraft/diff_assembly.sc` | `export/print/diff_carrier.3mf` | Designed, interference- and motion-checked; axle hole VERIFY |
