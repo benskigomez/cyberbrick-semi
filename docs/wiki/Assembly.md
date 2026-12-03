@@ -219,3 +219,26 @@ handle the diff as a unit until it is in the housing.
 3. Stack a magnet on each pad magnet, put glue on top, and lower the hood so its bars pick them up. Lift off once the glue has set.
 4. From inside the hood, glue a WS2812 bead LED-forward over the square hole behind each headlight pod (hot glue). Route the leads back along the inside of the hood to the front LED hub (hub mounting comes with the lights).
 5. **Check:** the hood drops into place and lifts straight off; steer lock to lock by hand: the tyres stay clear of the arches.
+
+## Bumper
+
+**Parts:**
+- Bumper
+- 4 × M2.5 × 12 BHCS (these **replace** the front crossmember's 4 rail screws, M2.5 × 10, at x 62 and 50)
+
+**Steps:**
+1. Take out the front crossmember's 2 rail screws on each side (the 2 front-most screws on each rail's outer face).
+2. Slide the bumper's brackets back along the rails' outer faces until the bar sits just ahead of the rail ends.
+3. Drive the 4 M2.5 × 12 through the brackets and rails into the crossmember flanges. Snug, don't strip: 5 mm of thread is in the flange.
+4. **Check:** the hood still drops on and lifts off (the bumper covers its front notch); steer lock to lock: nothing touches.
+
+## Fuel tank
+
+**Parts:**
+- Fuel tank (left)
+- 2 × M2.5 × 8 BHCS
+
+**Steps:**
+1. Hold the tank's plate flat on the left rail's outer face behind the step box, the pockets over the splice screw heads.
+2. From between the rails, drive the 2 M2.5 × 8 through the rail holes (x −214 and −240) into the plate's pilots.
+3. **Check:** finger room between the tank and the red disconnect handle; the first rear tyre clears the tank's rear end (≈ 12 mm).

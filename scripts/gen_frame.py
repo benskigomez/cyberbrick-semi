@@ -28,6 +28,7 @@ import gen_driveline as D
 import gen_front_axle as FA
 import gen_battery_box as BB
 import gen_fifth_wheel as FW
+import gen_fuel_tank as TANK
 
 P = D.P
 H = D.H
@@ -67,6 +68,8 @@ for s in (S1, S2):                                 # splices
 for hx, hz in FA.RAIL_HOLES:                       # front axle brackets, steering servo crossmember
     HOLES.append((hx, hz))
 for hx, hz in BB.RAIL_HOLES:                       # battery box (screws from inside the rail)
+    HOLES.append((hx, hz))
+for hx, hz in TANK.RAIL_HOLES:                     # fuel tank, left rail only (screws from inside the rail)
     HOLES.append((hx, hz))
 PILOTS = list(FW.RAIL_PILOTS)                     # fifth-wheel brackets: M2.5 x 6 from outside into the rail
 END_X = {"CMFront": (X_FRONT - 6, X_FRONT - 18), "CMRear": (X_REAR + 6, X_REAR + 18)}

@@ -312,6 +312,17 @@
     "HL_WALL": {"value": 1.5, "status": "SET", "note": "pod walls around the light cavity (one WS2812 bead lights both lamps)"},
     "HOOD_MAG_Y": {"value": 33, "status": "SET", "note": "hood magnets at y +-33 (pads over the rails, screws at +-27.75)"},
     "HOOD_PAD_L": {"value": 12, "status": "SET", "note": "hood pad length (x)"},
-    "HOOD_PAD_Y1": {"value": 38, "status": "SET", "note": "hood pad outer edge (|y|), 3 past the rail's outer face"}
+    "HOOD_PAD_Y1": {"value": 38, "status": "SET", "note": "hood pad outer edge (|y|), 3 past the rail's outer face"},
+    "BUMPER_D": {"value": 8, "status": "SET", "note": "bumper bar depth (x) ahead of the rail ends; face at x 76.5"},
+    "BUMPER_Z0": {"value": 60, "status": "SET", "note": "bumper bottom (z)"},
+    "BUMPER_Z1": {"value": 87, "status": "SET", "note": "bumper top: covers the hood front notch (86), stays under the headlight pods (87)"},
+    "BUMPER_YB": {"value": 68, "status": "SET", "note": "half width of the straight centre section"},
+    "BUMPER_YE": {"value": 90, "status": "SET", "note": "half width at the wing tips (fenders 92.5)"},
+    "BUMPER_SWEEP": {"value": 9, "status": "SET", "note": "wing tips swept back this far (x)"},
+    "BUMPER_BRK_T": {"value": 3, "status": "SET", "note": "bracket plate on the rail outer face; M2.5 x 12 through it and the rail into the front crossmember flange"},
+    "FUEL_TANK_D": {"value": 46, "status": "SET", "note": "fuel tank diameter (real ~26 in = 660 mm / 14 = 47)"},
+    "FUEL_TANK_X1": {"value": -190, "status": "SET", "note": "tank front end (x): behind the step box's disconnect handle (x -177) with finger room"},
+    "FUEL_TANK_L": {"value": 88, "status": "SET", "note": "tank length; rear end clears the first rear tire (front at x -290.5)"},
+    "FUEL_TANK_PLATE_T": {"value": 4.5, "status": "SET", "note": "tank mounting plate on the rail outer face; M2.5 x 8 from inside the rail"}
   }
 }

@@ -415,4 +415,38 @@ won't go on, lower it. Then print the plates.
 - Each fender's inner face lies flat against the hood side, with the bottoms (z 70) and rear faces flush.
 - Set on the frame with the pads fitted, the hood sits on all 4 pads and clears the cab front by 0.5 mm.
 
+### Bumper
+
+| | |
+|---|---|
+| File | `export/print/bumper.3mf` (generator `scripts/gen_bumper.py`) |
+| Plate holds | The bumper: bar (180 wide, swept wings) with 2 tow-hook lugs and the 2 rail brackets in one piece |
+| Quantity per truck | 1 |
+| Material | PETG (it takes the knocks) |
+| Layer height | 0.2 mm |
+| Walls / infill | 4 walls, 25 % gyroid (≈ 42 cm³ solid, ≈ 30 g) |
+| Orientation | As exported: **standing on its bottom face**, front face toward −Y; the brackets are vertical plates |
+| Supports | None. The tow-hook eyes are 3.5 mm horizontal holes |
+
+**Check after printing:**
+- The 2 screw holes in each bracket pass an M2.5; the 4 rivet pockets on the bracket inner faces are open.
+- Offered up to the frame, each bracket lies flat on the rail's outer face and the bar clears the rail ends (0.5 mm).
+
+### Fuel tank
+
+| | |
+|---|---|
+| File | `export/print/fuel_tank.3mf` (generator `scripts/gen_fuel_tank.py`) |
+| Plate holds | The left fuel tank with its mounting plate, straps, filler cap and drain plug in one piece |
+| Quantity per truck | 1 (left, behind the step box) |
+| Material | PLA (body colour or aluminium grey) |
+| Layer height | 0.2 mm |
+| Walls / infill | Solid part: **3 walls, 10 % gyroid** (≈ 155 cm³ solid, ≈ 50 g) |
+| Orientation | As exported: **standing on its rear end**, axis vertical |
+| Supports | None. Beads, straps and the strap brackets are ledges of 0.7–2.5 mm; the filler cap is at 45° |
+
+**Check after printing:**
+- The 2 pilot holes in the plate (from the rail side) take an M2.5 × 8.
+- The 4 pockets in the plate clear the splice screw heads when the plate lies on the rail.
+
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->
