@@ -1,0 +1,2176 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_M",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RING_T",
+    "expression": "28",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_T",
+    "expression": "15",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_FACE_W",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_T",
+    "expression": "16",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_T",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_FACE_W",
+    "expression": "3.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_PA_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEVEL_CLR",
+    "expression": "0.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PINION_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_BORE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_AXLE_HOLE",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_D",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_FLAT",
+    "expression": "4.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_R",
+    "expression": "14.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CARRIER_END_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SIDE_THRUST_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "GEAR_SWEEP_CLR",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_SWEEP_CLR",
+    "expression": "0.35 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPIDER_PIN_HOLE",
+    "expression": "3.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_W",
+    "expression": "7.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PIN_BOSS_DROP",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_OD",
+    "expression": "15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_W",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_PRESS",
+    "expression": "0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_SLIDE",
+    "expression": "0.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_BORE",
+    "expression": "5.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SHAFT_PASS",
+    "expression": "6.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_ID",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_SEAT_CLR",
+    "expression": "0.05 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_RACE_D",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BRG_LIP_HOLE",
+    "expression": "12.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_END_GAP",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_CAV_CLR",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_GEAR_CLR",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_HSG_D",
+    "expression": "52 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_TUBE_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "AXLE_BELL_D",
+    "expression": "21 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_DN",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HSG_FLANGE_UP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_W",
+    "expression": "34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_L",
+    "expression": "39.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_HSG_REAR",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_M",
+    "expression": "1.25 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "PD_T",
+    "expression": "18",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SPUR_FACE_W",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_FLANGE_T",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_HUB_GAP",
+    "expression": "1.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_REAR_DUAL",
+    "expression": "119 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEVE_W_EXT",
+    "expression": "5.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_SET_DY",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_CLEAR",
+    "expression": "3.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_W",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_PILOT",
+    "expression": "2.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SCREW_CLEAR",
+    "expression": "2.7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DIFF_PINION_OFFSET",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_OD",
+    "expression": "75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_SEAT_D",
+    "expression": "41 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DUAL_GAP",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_STRETCH",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIRE_SHOULDER_R",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TREAD_DEPTH",
+    "expression": "1.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_DEPTH",
+    "expression": "2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_W",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_L",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LUG_COUNT",
+    "expression": "30",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_WALL",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_FLANGE_D",
+    "expression": "45 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_DISC_T",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIM_RIDGE_H",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HAND_HOLE_D",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_PCD",
+    "expression": "24 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEEL_LUGS",
+    "expression": "10",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_D",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_FLANGE_D",
+    "expression": "30 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_FLANGE_T",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_CAP",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M3_PILOT",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TRACK_FRONT",
+    "expression": "146 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "WHEELBASE",
+    "expression": "375 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_HOLE_Z",
+    "expression": "72 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "STEER_LOCK_DEG",
+    "expression": "30 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KINGPIN_INSET",
+    "expression": "8.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "STEER_ARM_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRAG_ARM_DY",
+    "expression": "5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_BOSS_D",
+    "expression": "9 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_BOSS_H",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_HOLE",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KP_GAP",
+    "expression": "0.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KNUCKLE_FORK_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "KNUCKLE_WEB_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEAM_W",
+    "expression": "8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BEAM_H",
+    "expression": "7.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LINK_W",
+    "expression": "3.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LINK_EYE_D",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TIE_ROD_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "DRAG_LINK_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LINK_GAP",
+    "expression": "0.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_L",
+    "expression": "23.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_W",
+    "expression": "12.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_L",
+    "expression": "32.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_PITCH",
+    "expression": "27.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_H",
+    "expression": "16.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_T",
+    "expression": "2.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TOWER_H",
+    "expression": "27.3 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_SPLINE_OFF",
+    "expression": "5.34 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SERVO_TAB_PILOT",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HORN_R",
+    "expression": "10.75 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HORN_HUB_H",
+    "expression": "4.15 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "M2_PILOT",
+    "expression": "1.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_HUB_CAP",
+    "expression": "5.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_BRACKET_L",
+    "expression": "16 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HANGER_WEB_T",
+    "expression": "6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_H",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_T",
+    "expression": "2.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_X0",
+    "expression": "-278 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_X1",
+    "expression": "-172 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_L",
+    "expression": "29.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_W",
+    "expression": "30.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_H",
+    "expression": "22.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_HOLE_L",
+    "expression": "23.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_HOLE_W",
+    "expression": "24.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_X",
+    "expression": "-215 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RX_STANDOFF",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "EB_WIRE_SLOT_W",
+    "expression": "28 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRAME_RAIL_T",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_SPLIT_1",
+    "expression": "-100 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RAIL_SPLIT_2",
+    "expression": "-260 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_D",
+    "expression": "4.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MAGNET_DEPTH",
+    "expression": "2.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_Y",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_X_REAR",
+    "expression": "-270 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_MOUNT_L",
+    "expression": "20 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_W",
+    "expression": "150 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FRONT_OVERHANG",
+    "expression": "71 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BBC",
+    "expression": "230 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_L",
+    "expression": "96 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "SLEEPER_L",
+    "expression": "131 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_ROOF_H",
+    "expression": "228 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_WALL",
+    "expression": "2.0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_EDGE_R",
+    "expression": "10 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_Z0",
+    "expression": "160 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_Z1",
+    "expression": "210 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_LEAN_DEG",
+    "expression": "20 deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_ROOF_FRONT_R",
+    "expression": "18 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_WS_V",
+    "expression": "0 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_NECK_L",
+    "expression": "4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "CAB_NECK_D",
+    "expression": "10.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_COL",
+    "expression": "7 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_GROOVE_W",
+    "expression": "0.8 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_GROOVE_D",
+    "expression": "0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BODY_RECESS_D",
+    "expression": "0.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BAR_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BEAD_Y",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BAR_W",
+    "expression": "80 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BAR_H",
+    "expression": "9 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TAIL_BAR_W",
+    "expression": "128 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "TAIL_LAMP_Y",
+    "expression": "50 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_CLIP_FRONT_X",
+    "expression": "-46 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "HUB_CLIP_REAR_X",
+    "expression": "-453 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LED_POCKET",
+    "expression": "6.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "LED_POCKET_DEPTH",
+    "expression": "3.2 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIVET_D",
+    "expression": "2.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "RIVET_H",
+    "expression": "0.6 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "FIT_LOOSE",
+    "expression": "0.4 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "BUMPER_BRK_T",
+    "expression": "3 mm"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -112.85371161787653,
+     -40.0,
+     228
+    ],
+    "length": "12.000000 mm",
+    "width": "80.000000 mm",
+    "height": "9.000000 mm",
+    "operation": "new",
+    "name": "MarkerBarBody",
+    "body_name": "MarkerBar"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -106.65371161787652,
+     -37.0,
+     229.5
+    ],
+    "length": "4.600000 mm",
+    "width": "74.000000 mm",
+    "height": "6.000000 mm",
+    "operation": "cut",
+    "name": "MarkerBarCavity",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -109.85371161787653,
+     10.8,
+     227
+    ],
+    "length": "3.700000 mm",
+    "width": "6.400000 mm",
+    "height": "7.400000 mm",
+    "operation": "cut",
+    "name": "MarkerBarPocketL",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -109.85371161787653,
+     -17.2,
+     227
+    ],
+    "length": "3.700000 mm",
+    "width": "6.400000 mm",
+    "height": "7.400000 mm",
+    "operation": "cut",
+    "name": "MarkerBarPocketR",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -102.55371161787653,
+     -30.5,
+     230.75
+    ],
+    "length": "2.700000 mm",
+    "width": "5.000000 mm",
+    "height": "3.500000 mm",
+    "operation": "cut",
+    "name": "MarkerBarLamp0",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -102.55371161787653,
+     -16.5,
+     230.75
+    ],
+    "length": "2.700000 mm",
+    "width": "5.000000 mm",
+    "height": "3.500000 mm",
+    "operation": "cut",
+    "name": "MarkerBarLamp1",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -102.55371161787653,
+     -2.5,
+     230.75
+    ],
+    "length": "2.700000 mm",
+    "width": "5.000000 mm",
+    "height": "3.500000 mm",
+    "operation": "cut",
+    "name": "MarkerBarLamp2",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -102.55371161787653,
+     11.5,
+     230.75
+    ],
+    "length": "2.700000 mm",
+    "width": "5.000000 mm",
+    "height": "3.500000 mm",
+    "operation": "cut",
+    "name": "MarkerBarLamp3",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -102.55371161787653,
+     25.5,
+     230.75
+    ],
+    "length": "2.700000 mm",
+    "width": "5.000000 mm",
+    "height": "3.500000 mm",
+    "operation": "cut",
+    "name": "MarkerBarLamp4",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -494.5,
+     -64.0,
+     60
+    ],
+    "length": "8.000000 mm",
+    "width": "128.000000 mm",
+    "height": "20.000000 mm",
+    "operation": "new",
+    "name": "TailBarBody",
+    "body_name": "TailBar"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -487.5,
+     35.0,
+     60
+    ],
+    "length": "23.500000 mm",
+    "width": "3.000000 mm",
+    "height": "21.600000 mm",
+    "operation": "join",
+    "name": "TailBarBrkL",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -480.0,
+     34.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarScrL0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -468.0,
+     34.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarScrL1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -480.0,
+     34.0,
+     66
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivL0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -480.0,
+     34.0,
+     78
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivL1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -468.0,
+     34.0,
+     66
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivL2",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -468.0,
+     34.0,
+     78
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivL3",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -487.5,
+     -38.0,
+     60
+    ],
+    "length": "23.500000 mm",
+    "width": "3.000000 mm",
+    "height": "21.600000 mm",
+    "operation": "join",
+    "name": "TailBarBrkR",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -480.0,
+     -39.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarScrR0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -468.0,
+     -39.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarScrR1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -480.0,
+     -36.0,
+     66
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivR0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -480.0,
+     -36.0,
+     78
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivR1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -468.0,
+     -36.0,
+     66
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivR2",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "3.200000 mm",
+    "height": "2.000000 mm",
+    "base": [
+     -468.0,
+     -36.0,
+     78
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarRivR3",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "10.000000 mm",
+    "height": "1.500000 mm",
+    "base": [
+     -494.0,
+     44.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "join",
+    "name": "TailBarBezelL0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "10.000000 mm",
+    "height": "1.500000 mm",
+    "base": [
+     -494.0,
+     56.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "join",
+    "name": "TailBarBezelL1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -493.0,
+     40.5,
+     64.5
+    ],
+    "length": "3.300000 mm",
+    "width": "19.000000 mm",
+    "height": "11.000000 mm",
+    "operation": "cut",
+    "name": "TailBarCavityL",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "7.000000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -492.5,
+     44.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarLensL0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "7.000000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -492.5,
+     56.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarLensL1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -490.2,
+     46.8,
+     66.8
+    ],
+    "length": "4.700000 mm",
+    "width": "6.400000 mm",
+    "height": "6.400000 mm",
+    "operation": "cut",
+    "name": "TailBarPocketL",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "10.000000 mm",
+    "height": "1.500000 mm",
+    "base": [
+     -494.0,
+     -44.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "join",
+    "name": "TailBarBezelR0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "10.000000 mm",
+    "height": "1.500000 mm",
+    "base": [
+     -494.0,
+     -56.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "join",
+    "name": "TailBarBezelR1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -493.0,
+     -59.5,
+     64.5
+    ],
+    "length": "3.300000 mm",
+    "width": "19.000000 mm",
+    "height": "11.000000 mm",
+    "operation": "cut",
+    "name": "TailBarCavityR",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "7.000000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -492.5,
+     -44.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarLensR0",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "7.000000 mm",
+    "height": "4.500000 mm",
+    "base": [
+     -492.5,
+     -56.0,
+     70.0
+    ],
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "operation": "cut",
+    "name": "TailBarLensR1",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -490.2,
+     -53.2,
+     66.8
+    ],
+    "length": "4.700000 mm",
+    "width": "6.400000 mm",
+    "height": "6.400000 mm",
+    "operation": "cut",
+    "name": "TailBarPocketR",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -495.5,
+     -16.0,
+     63.0
+    ],
+    "length": "1.800000 mm",
+    "width": "32.000000 mm",
+    "height": "14.000000 mm",
+    "operation": "cut",
+    "name": "TailBarPlate",
+    "targets": [
+     "TailBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -52.0,
+     -36.775,
+     82
+    ],
+    "length": "12.000000 mm",
+    "width": "10.450000 mm",
+    "height": "2.000000 mm",
+    "operation": "new",
+    "name": "HubClipFBridge",
+    "body_name": "HubClipF"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -52.0,
+     -30.825,
+     52.0
+    ],
+    "length": "12.000000 mm",
+    "width": "4.500000 mm",
+    "height": "30.000000 mm",
+    "operation": "join",
+    "name": "HubClipFPlate",
+    "targets": [
+     "HubClipF"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -52.0,
+     -36.775,
+     74
+    ],
+    "length": "12.000000 mm",
+    "width": "1.600000 mm",
+    "height": "8.000000 mm",
+    "operation": "join",
+    "name": "HubClipFLeg",
+    "targets": [
+     "HubClipF"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -46,
+     -30.325,
+     78.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HubClipFPilot",
+    "targets": [
+     "HubClipF"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -459.0,
+     26.325,
+     82
+    ],
+    "length": "12.000000 mm",
+    "width": "10.450000 mm",
+    "height": "2.000000 mm",
+    "operation": "new",
+    "name": "HubClipRBridge",
+    "body_name": "HubClipR"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -459.0,
+     26.325,
+     52.0
+    ],
+    "length": "12.000000 mm",
+    "width": "4.500000 mm",
+    "height": "30.000000 mm",
+    "operation": "join",
+    "name": "HubClipRPlate",
+    "targets": [
+     "HubClipR"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -459.0,
+     35.175,
+     74
+    ],
+    "length": "12.000000 mm",
+    "width": "1.600000 mm",
+    "height": "8.000000 mm",
+    "operation": "join",
+    "name": "HubClipRLeg",
+    "targets": [
+     "HubClipR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "5.000000 mm",
+    "base": [
+     -453,
+     25.325,
+     78.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "HubClipRPilot",
+    "targets": [
+     "HubClipR"
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "MarkerBar"
+    ],
+    "matrix": [
+     0,
+     -1,
+     0,
+     50.0,
+     1,
+     0,
+     0,
+     122.85371161787653,
+     0,
+     0,
+     1,
+     -228
+    ],
+    "name": "MarkerBarToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "TailBar"
+    ],
+    "matrix": [
+     0,
+     -1,
+     0,
+     74.0,
+     1,
+     0,
+     0,
+     529.5,
+     0,
+     0,
+     1,
+     -60
+    ],
+    "name": "TailBarToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HubClipR"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     613,
+     0,
+     -1,
+     0,
+     120,
+     0,
+     0,
+     -1,
+     84.0
+    ],
+    "name": "HubClipRToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "HubClipF"
+    ],
+    "matrix": [
+     1,
+     0,
+     0,
+     226,
+     0,
+     -1,
+     0,
+     60,
+     0,
+     0,
+     -1,
+     84.0
+    ],
+    "name": "HubClipFToBed"
+   }
+  }
+ ]
+}

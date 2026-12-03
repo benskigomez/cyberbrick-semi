@@ -333,6 +333,19 @@
     "STACK_Z0": {"value": 90, "status": "SET", "note": "stack bottom (slip-joint flange), above the sleeper floor line"},
     "STACK_TOP": {"value": 262, "status": "SET", "note": "stack top at the slash's low (rear) side: 34 above the roof"},
     "STACK_GAP": {"value": 3, "status": "SET", "note": "stack to the bracket's glue pad"},
-    "STACK_SLASH_DEG": {"value": 30, "status": "SET", "note": "slash-cut top, open to the rear"}
+    "STACK_SLASH_DEG": {"value": 30, "status": "SET", "note": "slash-cut top, open to the rear"},
+    "MIRROR_X": {"value": -85.5, "status": "SET", "note": "mirror foot / door pad centre x: on the door's front edge, behind the pillar round"},
+    "MIRROR_Z0": {"value": 126, "status": "SET", "note": "mirror foot / door pad bottom"},
+    "MIRROR_Z1": {"value": 164, "status": "SET", "note": "mirror foot / door pad top: under the vent window (166)"},
+    "MIRROR_REACH": {"value": 17, "status": "SET", "note": "arm length from the foot to the head"},
+    "MIRROR_HEAD_W": {"value": 13, "status": "SET", "note": "mirror head width (y); 36 tall (real West Coast ~7 x 16 in)"},
+    "MARKER_BAR_L": {"value": 12, "status": "SET", "note": "cab roof marker bar depth (x), behind the rounded roof front"},
+    "MARKER_BAR_W": {"value": 80, "status": "SET", "note": "cab roof marker bar width (y): 5 amber lamps at a 14 pitch"},
+    "MARKER_BAR_H": {"value": 9, "status": "SET", "note": "cab roof marker bar height (a bead stands 6.4 inside)"},
+    "MARKER_BEAD_Y": {"value": 14, "status": "SET", "note": "the 2 marker beads |y| (under lamps 2 and 4; light spreads to all 5)"},
+    "TAIL_BAR_W": {"value": 128, "status": "SET", "note": "rear light bar width (y), across the frame end"},
+    "TAIL_LAMP_Y": {"value": 50, "status": "SET", "note": "tail lamp group centre |y| (2 round lenses each, one bead)"},
+    "HUB_CLIP_FRONT_X": {"value": -46, "status": "SET", "note": "front LED hub clip on the right rail, under the hood just ahead of the cab"},
+    "HUB_CLIP_REAR_X": {"value": -453, "status": "SET", "note": "rear LED hub clip on the left rail, ahead of the rear crossmember flange"}
   }
 }

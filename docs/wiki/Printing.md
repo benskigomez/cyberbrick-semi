@@ -496,4 +496,37 @@ won't go on, lower it. Then print the plates.
 
 **Check after printing:** the top bore is open; both glue pads of a stack lie flat on a table together.
 
+### Mirrors
+
+| | |
+|---|---|
+| File | `export/print/mirrors.3mf` (generator `scripts/gen_mirrors.py`) |
+| Plate holds | 2 West Coast mirrors (foot, 2 arms, head with a glass recess) and 2 door pads |
+| Quantity per truck | 1 plate |
+| Material | PLA (black, or silver for the head) |
+| Layer height | 0.12-0.16 mm (small detail) |
+| Walls / infill | 3 walls, 100 % (small parts) |
+| Orientation | As exported: mirrors **on their feet** (magnet face down; arms upright, the head bridges across their tops); pads **on their glue faces** |
+| Supports | None. The head's underside bridges about 26 mm between the arms |
+
+**Check after printing:** the 2 magnet pockets in each foot and pad take a 4 x 2 magnet flush.
+
+### Lights (marker bar, tail bar, LED hub clips)
+
+| | |
+|---|---|
+| File | `export/print/lights.3mf` (generator `scripts/gen_lights.py`) |
+| Plate holds | Cab roof marker bar (5 lamps), rear light bar (4 round lenses, plate panel, rail brackets), 2 LED hub clips |
+| Quantity per truck | 1 plate |
+| Material | Marker bar PLA (body colour); tail bar and clips **PETG** |
+| Layer height | 0.2 mm (0.12 for the marker bar if you want crisper lamps) |
+| Walls / infill | 4 walls, 30 % (the clips and the tail bar brackets take screws) |
+| Orientation | As exported: bars **on their bottom faces**; clips **upside down on their bridge** |
+| Supports | None. The light cavities are short bridges; the bead pockets open from below (marker bar) or from the front face (tail bar) |
+
+**Check after printing:**
+- A WS2812 bead (6 x 6 x 2.9) slides into each bead pocket (2 in the marker bar, 2 in the tail bar).
+- Each clip pushes down over a rail's top edge and stays put; the hub's M2.5 x 6 bites into the clip's pilot.
+- Lenses: fill the marker windows with amber and the tail lenses with red (translucent filament inserts, or tinted UV resin).
+
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

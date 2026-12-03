@@ -36,7 +36,7 @@ E = H.E
 NAMES = list(dict.fromkeys(EB.NAMES + [
     "BODY_W", "FRONT_OVERHANG", "BBC", "CAB_L", "SLEEPER_L", "CAB_ROOF_H", "BODY_WALL", "BODY_EDGE_R", "CAB_WS_Z0",
     "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_ROOF_FRONT_R", "CAB_WS_V", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
-    "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D"]))
+    "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D", "MARKER_BAR_L", "MARKER_BEAD_Y"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz = FW.prism_xz
 
@@ -254,8 +254,23 @@ def shell():
     return nm, c, v
 
 
+def marker_x():
+    """Roof marker bar x range (gen_lights): on the flat roof just behind the rounded roof front."""
+    x1 = A0[0] - 0.5
+    return x1 - P["MARKER_BAR_L"], x1
+
+
+def marker_holes():
+    """Lead holes through the roof under the 2 marker beads: (x0, x1, y0, y1)."""
+    x0, _ = marker_x()
+    return [(x0 + 2.5, x0 + 7.0, s * P["MARKER_BEAD_Y"] - 4.0, s * P["MARKER_BEAD_Y"] + 4.0) for s in (1, -1)]
+
+
 def details(nm):
     c, v = [], 0.0
+    for i, (x0, x1, y0, y1) in enumerate(marker_holes()):          # marker bead leads into the cab
+        c.append(box(f"{nm}MarkerHole{i}", x0, x1, y0, y1, ZR - T - 1, ZR + 1, op="cut", target=nm))
+        v -= (x1 - x0) * (y1 - y0) * T
     # windshield: 2 recessed panes either side of a center post, from 8 above the base up to CAB_WS_Z1
     L = math.hypot(X_WT - X_CF, ZR - WZ0)
     u = ((X_WT - X_CF) / L, (ZR - WZ0) / L)

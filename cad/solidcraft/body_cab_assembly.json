@@ -1093,6 +1093,20 @@
    }
   },
   {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BAR_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BEAD_Y",
+    "expression": "14 mm"
+   }
+  },
+  {
    "command": "solid.cylinder",
    "params": {
     "diameter": "52.000000 mm",
@@ -12358,6 +12372,42 @@
     "height": "2.000000 mm",
     "operation": "join",
     "name": "CabBodyNeckTop",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -110.35371161787653,
+     10.0,
+     225.0
+    ],
+    "length": "4.500000 mm",
+    "width": "8.000000 mm",
+    "height": "4.000000 mm",
+    "operation": "cut",
+    "name": "CabBodyMarkerHole0",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -110.35371161787653,
+     -18.0,
+     225.0
+    ],
+    "length": "4.500000 mm",
+    "width": "8.000000 mm",
+    "height": "4.000000 mm",
+    "operation": "cut",
+    "name": "CabBodyMarkerHole1",
     "targets": [
      "CabBody"
     ]

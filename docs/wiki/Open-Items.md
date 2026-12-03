@@ -7,6 +7,8 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 
 | Item | Current guess | Blocks |
 |---|---|---|
+| WS2812 bead lead length (headlight beads to the front hub at x -46: about 110-150 mm routed; marker beads down the cab front: about 160 mm; tail beads to the rear hub: about 60-110 mm) | VERIFY | where the 2 hub clips go (they slide along the rails) |
+| LED port cable runs: receiver (x about -215) to the front hub about 170 mm, to the rear hub about 240 mm | VERIFY (100 mm stock cables; 200 mm extensions?) | lights wiring |
 | JGB37-520 gearbox diameter (`MOTOR_GB_D`) | 37 | motor mount |
 | JGB37-520 overall length (`MOTOR_L`) | 75 | motor mount, sleeper layout |
 | Motor output shaft: Ø, across the flat, length (`MOTOR_SHAFT_D` / `_FLAT` / `_L`) | 6 / 5.5 / 15 | motor hub (C1) |

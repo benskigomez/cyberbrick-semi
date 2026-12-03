@@ -263,3 +263,23 @@ handle the diff as a unit until it is in the housing.
 1. Set the cab on the frame and the hood in place. Hold each air cleaner with its glue pad flat on the cab side ahead of the door, its intake stub just off the hood side (≈ 1 mm) and its bottom just above the fender; mark, lift the cab off, and glue.
 2. Glue each stack's 2 pads to the sleeper's back face, the pipe vertical, inboard of the rounded corner (pad edges ≈ 10 from the corner), the slash opening to the rear.
 3. **Check:** the hood lifts straight off without touching the air cleaners; the body lifts off with the cleaners and stacks.
+
+## Mirrors
+
+**Parts:** 2 mirrors, 2 door pads, 8 magnets (4 x 2), CA glue.
+
+**Steps:**
+1. Glue 2 magnets into each pad and 2 into each mirror foot, polarity matched so foot and pad pull together (check before gluing).
+2. Snap each mirror onto its pad, then glue the pad to the door's front edge under the vent window (pad x -90 to -81, z 126-164: about 8 mm behind the windshield pillar), head pointing out and back.
+3. **Check:** a knock pulls the mirror off the pad; it snaps back on.
+
+## Lights
+
+**Parts:** marker bar, tail bar, 2 hub clips, 6 WS2812 beads (2 headlights already in the hood, 2 markers, 2 tails), 2 LED hubs, 2 x M2.5 x 6 BHCS (hubs), 4 x M2.5 x 12 BHCS (these **replace** the rear crossmember's 4 rail screws, M2.5 x 10), CA glue, hot glue, amber / red lens filler.
+
+**Steps:**
+1. **Marker bar:** feed the 2 marker beads' leads down through the 2 holes in the cab roof (behind the rounded roof front), press each bead upright, LED forward, into its pocket in the marker bar's underside, and glue the bar to the roof over the holes, its front edge where the roof starts to curve down. Fill the 5 windows with amber.
+2. **Front hub:** push the front clip down over the **right** rail's top edge just ahead of the cab (x about -46, under the hood), and screw the LED hub upright to its inner plate (M2.5 x 6, the hub's hole at the top). Plug in the 2 headlight beads (from the hood), the 2 marker beads (down the cab's front wall), and the receiver's LED 1 cable.
+3. **Tail bar:** take out the rear crossmember's 2 rail screws each side, slide the bar's brackets onto the rails' outer faces behind the frame end, and fit the 4 M2.5 x 12. Slide a bead into each pocket from the bar's front face (outboard of the rails), LED facing back, and fix with hot glue. Fill the 4 lenses with red.
+4. **Rear hub:** push the rear clip over the **left** rail's top edge just ahead of the rear crossmember (x about -453) and screw the hub to it. Plug in the 2 tail beads and the receiver's LED 2 cable.
+5. Lead lengths are still unmeasured (Open-Items): if a lead is short, move a clip along its rail.
