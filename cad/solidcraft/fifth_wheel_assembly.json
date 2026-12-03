@@ -7300,7 +7300,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLFH23",
+    "name": "RailLFH25",
     "targets": [
      "RailLF"
     ]
@@ -7322,7 +7322,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLFH24",
+    "name": "RailLFH26",
     "targets": [
      "RailLF"
     ]
@@ -7642,7 +7642,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRFH23",
+    "name": "RailRFH25",
     "targets": [
      "RailRF"
     ]
@@ -7664,7 +7664,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRFH24",
+    "name": "RailRFH26",
     "targets": [
      "RailRF"
     ]
@@ -8518,6 +8518,50 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
+     -458.5,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLRH23",
+    "targets": [
+     "RailLR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -453.5,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLRH24",
+    "targets": [
+     "RailLR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
      -480.0,
      30.0,
      72
@@ -8528,7 +8572,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLRH25",
+    "name": "RailLRH27",
     "targets": [
      "RailLR"
     ]
@@ -8550,7 +8594,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLRH26",
+    "name": "RailLRH28",
     "targets": [
      "RailLR"
     ]
@@ -9036,6 +9080,50 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
+     -458.5,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRRH23",
+    "targets": [
+     "RailRR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -453.5,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRRH24",
+    "targets": [
+     "RailRR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
      -480.0,
      -36.0,
      72
@@ -9046,7 +9134,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRRH25",
+    "name": "RailRRH27",
     "targets": [
      "RailRR"
     ]
@@ -9068,7 +9156,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRRH26",
+    "name": "RailRRH28",
     "targets": [
      "RailRR"
     ]
@@ -10986,6 +11074,78 @@
    "command": "solid.box",
    "params": {
     "corner": [
+     -368.40000000000003,
+     31.5,
+     90.49999999999999
+    ],
+    "length": "5.200000 mm",
+    "width": "2.000000 mm",
+    "height": "1.500000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck0",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -368.40000000000003,
+     31.5,
+     87.39999999999999
+    ],
+    "length": "5.200000 mm",
+    "width": "2.000000 mm",
+    "height": "1.500000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck1",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -368.40000000000003,
+     31.5,
+     87.39999999999999
+    ],
+    "length": "1.800000 mm",
+    "width": "2.000000 mm",
+    "height": "4.600000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck2",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -365.0,
+     31.5,
+     87.39999999999999
+    ],
+    "length": "1.800000 mm",
+    "width": "2.000000 mm",
+    "height": "4.600000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck3",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
      -372.6,
      5.0,
      85.99999999999999
@@ -11116,15 +11276,51 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -367.2,
+     -367.25,
      29.0,
-     88.29999999999998
+     86.19999999999999
     ],
-    "length": "2.800000 mm",
-    "width": "6.500000 mm",
-    "height": "2.800000 mm",
+    "length": "2.900000 mm",
+    "width": "2.650000 mm",
+    "height": "4.950000 mm",
     "operation": "cut",
-    "name": "FWHandleSocket",
+    "name": "FWHandleSlotA",
+    "targets": [
+     "FWHandle"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -367.25,
+     33.35,
+     86.19999999999999
+    ],
+    "length": "2.900000 mm",
+    "width": "2.150000 mm",
+    "height": "4.950000 mm",
+    "operation": "cut",
+    "name": "FWHandleSlotB",
+    "targets": [
+     "FWHandle"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -366.75,
+     31.639999999999997,
+     86.19999999999999
+    ],
+    "length": "1.900000 mm",
+    "width": "1.720000 mm",
+    "height": "4.450000 mm",
+    "operation": "cut",
+    "name": "FWHandleKey",
     "targets": [
      "FWHandle"
     ]

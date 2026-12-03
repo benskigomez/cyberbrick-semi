@@ -7,6 +7,8 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 
 | Item | Current guess | Blocks |
 |---|---|---|
+| Magnet pockets as a press fit (no glue anywhere on the truck): pick `MAGNET_D` from the coupon's 4.0/4.1/4.2/4.3 pockets so a magnet presses in and stays | 4.2 (TUNE) | every magnet mount |
+| Bead pocket press fit (`LED_POCKET`): a bead must press in and stay upside down | 6.2 (TUNE) | headlights, marker bar, tail bar |
 | WS2812 bead lead length (headlight beads to the front hub at x -46: about 110-150 mm routed; marker beads down the cab front: about 160 mm; tail beads to the rear hub: about 60-110 mm) | VERIFY | where the 2 hub clips go (they slide along the rails) |
 | LED port cable runs: receiver (x about -215) to the front hub about 170 mm, to the rear hub about 240 mm | VERIFY (100 mm stock cables; 200 mm extensions?) | lights wiring |
 | JGB37-520 gearbox diameter (`MOTOR_GB_D`) | 37 | motor mount |
@@ -41,7 +43,7 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 ## Tune with the fit coupon
 
 `SCREW_PILOT` 2.15, `MAGNET_D` 4.2, `MAGNET_DEPTH` 2.1, `FIT_PRESS` 0.10, `FIT_SLIDE` 0.25,
-`FIT_LOOSE` 0.40, `LED_POCKET` 6.4. After the gears and carrier are printed: `BEVEL_CLR` 0.15,
+`FIT_LOOSE` 0.40, `LED_POCKET` 6.2 (bead press fit, no glue). After the gears and carrier are printed: `BEVEL_CLR` 0.15,
 `SPIDER_PIN_HOLE` 3.0 (press fit on the 3 mm pin), `SIDE_THRUST_GAP` 0.2. After the housing and
 sleeves are printed: `SHAFT_BORE` / `PINION_BORE` / `SIDE_BORE` 5.15 (D-bore fit), `BRG_SEAT_CLR` 0.05.
 After the couplers are printed: `COUPLER_CLR` 0.1 (jaw-to-spider fit), `M3_PILOT` 2.5 (set screw thread).

@@ -1095,6 +1095,20 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "MARKER_BAR_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BEAD_Y",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "HOOD_W",
     "expression": "150 mm"
    }
@@ -1341,7 +1355,7 @@
    "command": "parameters.add",
    "params": {
     "name": "LED_POCKET",
-    "expression": "6.4 mm"
+    "expression": "6.2 mm"
    }
   },
   {
@@ -1565,7 +1579,7 @@
     "base": [
      -60,
      89.5,
-     100
+     98
     ],
     "axis": [
      0,
@@ -1587,7 +1601,7 @@
     "base": [
      -60,
      89.5,
-     126
+     124
     ],
     "axis": [
      0,
@@ -1623,13 +1637,13 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -70.0,
+     -72.0,
      75.1,
-     100
+     98
     ],
-    "length": "6.500000 mm",
+    "length": "8.500000 mm",
     "width": "14.400000 mm",
-    "height": "4.000000 mm",
+    "height": "7.000000 mm",
     "operation": "join",
     "name": "AirCleanerLWeb0",
     "targets": [
@@ -1641,15 +1655,59 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -70.0,
+     -72.0,
      75.1,
-     126
+     124
     ],
-    "length": "6.500000 mm",
+    "length": "8.500000 mm",
     "width": "14.400000 mm",
-    "height": "4.000000 mm",
+    "height": "7.000000 mm",
     "operation": "join",
     "name": "AirCleanerLWeb1",
+    "targets": [
+     "AirCleanerL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "9.000000 mm",
+    "base": [
+     -68.0,
+     74.1,
+     101.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "AirCleanerLPilot0",
+    "targets": [
+     "AirCleanerL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "9.000000 mm",
+    "base": [
+     -68.0,
+     74.1,
+     127.5
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "AirCleanerLPilot1",
     "targets": [
      "AirCleanerL"
     ]

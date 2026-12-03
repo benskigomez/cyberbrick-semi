@@ -36,7 +36,7 @@ E = H.E
 NAMES = list(dict.fromkeys(EB.NAMES + [
     "BODY_W", "FRONT_OVERHANG", "BBC", "CAB_L", "SLEEPER_L", "CAB_ROOF_H", "BODY_WALL", "BODY_EDGE_R", "CAB_WS_Z0",
     "CAB_WS_Z1", "CAB_WS_LEAN_DEG", "CAB_ROOF_FRONT_R", "CAB_WS_V", "CAB_NECK_L", "CAB_NECK_D", "BODY_COL",
-    "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D", "MARKER_BAR_L", "MARKER_BEAD_Y"]))
+    "BODY_GROOVE_W", "BODY_GROOVE_D", "BODY_RECESS_D", "MARKER_BAR_L", "MARKER_BEAD_Y", "SCREW_CLEAR"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz = FW.prism_xz
 
@@ -266,8 +266,22 @@ def marker_holes():
     return [(x0 + 2.5, x0 + 7.0, s * P["MARKER_BEAD_Y"] - 4.0, s * P["MARKER_BEAD_Y"] + 4.0) for s in (1, -1)]
 
 
+def wall_screws():
+    """Clearance holes for the screws that hold the add-on parts to the body from inside (no glue).
+    Each part generator lists (key, point on the wall's inner face, outward axis) in its cab_screws()."""
+    import gen_air_cleaner, gen_mirrors, gen_exhaust, gen_lights, gen_cab_steps
+    out = []
+    for m in (gen_air_cleaner, gen_mirrors, gen_exhaust, gen_lights, gen_cab_steps):
+        out += m.cab_screws()
+    return out
+
+
 def details(nm):
     c, v = [], 0.0
+    for key, pt, ax in wall_screws():                              # add-on parts screwed on from inside
+        base = [pt[i] - ax[i] for i in range(3)]
+        c.append(cyl(f"{nm}Scr{key}", base, ax, P["SCREW_CLEAR"], T + 2, op="cut", target=nm))
+        v -= math.pi * (P["SCREW_CLEAR"] / 2) ** 2 * T
     for i, (x0, x1, y0, y1) in enumerate(marker_holes()):          # marker bead leads into the cab
         c.append(box(f"{nm}MarkerHole{i}", x0, x1, y0, y1, ZR - T - 1, ZR + 1, op="cut", target=nm))
         v -= (x1 - x0) * (y1 - y0) * T

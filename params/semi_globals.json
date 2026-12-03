@@ -26,7 +26,7 @@
     "FRAME_REAR_OVERHANG": {"value": 64, "status": "SET", "note": "frame end behind rear axle 2 (~0.9 m real)"},
     "CAB_L": {"value": 96, "status": "SET", "note": "day-cab length; hood length = BBC - CAB_L"},
     "FIFTH_WHEEL_W": {"value": 76, "status": "SET", "note": "fifth-wheel top plate, square (1.06 m real; real plates 0.9-1.07 m). Wider than 64 so it covers the brackets on the 70-wide frame"},
-    "LED_POCKET": {"value": 6.4, "status": "TUNE", "note": "WS2812 bead pocket (bead 6.0 OFFICIAL + 0.2/side)"},
+    "LED_POCKET": {"value": 6.2, "status": "TUNE", "note": "WS2812 bead pocket: bead 6.0 OFFICIAL + FIT_PRESS per side, a press fit (no glue); tune with the coupon"},
     "LED_POCKET_DEPTH": {"value": 3.2, "status": "SET", "note": "bead 2.9 thick + 0.3"},
     "LED_LEAD_SLOT_W": {"value": 4, "status": "VERIFY", "note": "lead slot behind each bead pocket; where the lead leaves the bead is unconfirmed"},
     "LED_LEAD_SLOT_H": {"value": 2.5, "status": "VERIFY", "note": ""},
@@ -346,6 +346,13 @@
     "TAIL_BAR_W": {"value": 128, "status": "SET", "note": "rear light bar width (y), across the frame end"},
     "TAIL_LAMP_Y": {"value": 50, "status": "SET", "note": "tail lamp group centre |y| (2 round lenses each, one bead)"},
     "HUB_CLIP_FRONT_X": {"value": -46, "status": "SET", "note": "front LED hub clip on the right rail, under the hood just ahead of the cab"},
-    "HUB_CLIP_REAR_X": {"value": -453, "status": "SET", "note": "rear LED hub clip on the left rail, ahead of the rear crossmember flange"}
+    "HUB_CLIP_REAR_X": {"value": -443, "status": "SET", "note": "rear LED hub clip on the left rail, ahead of the mud flap mounts"},
+    "MUDFLAP_Z0": {"value": 16, "status": "SET", "note": "mud flap bottom (real ~9 in off the ground)"},
+    "MUDFLAP_Y1": {"value": 95, "status": "SET", "note": "mud flap outer edge |y| (just past the outer dual, 92.5)"},
+    "MUDFLAP_T": {"value": 2.5, "status": "SET", "note": "mud flap thickness (x)"},
+    "CAB_STEP_X0": {"value": -138, "status": "SET", "note": "cab entry step rear end (door x -146..-75)"},
+    "CAB_STEP_X1": {"value": -100, "status": "SET", "note": "cab entry step front end"},
+    "CAB_STEP_Z": {"value": 80, "status": "SET", "note": "cab entry step tread top (box tread at ~51, cab bottom 84.5)"},
+    "CAB_STEP_Y0": {"value": 63.5, "status": "SET", "note": "cab entry step inner edge |y| (box cover face 62.7)"}
   }
 }

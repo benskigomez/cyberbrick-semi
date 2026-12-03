@@ -18,10 +18,11 @@ Headlights: a pod each side of the grille with twin rectangular lamp windows and
 back past the tapered, rounded hood corner and overhangs it a little, above the fender nose, like a lamp
 bracket. One WS2812 bead glued inside the hood behind a hole lights both lamps.
 
-Fenders: like real bolt-on fenders, separate parts glued to the hood sides; their inner faces follow the
-hood taper. Side profile: an ellipse about the front axle (70 long, 62.5 high: crown 100), down to z 70 ahead
+Fenders: like real bolt-on fenders, separate parts bolted to the hood sides; their inner faces follow the
+hood taper. No glue: 3 x M2.5 x 8 per fender go from inside the hood, square through the tapered side wall,
+into blind pilots in the solid fender (ahead of, over and behind the wheel arch). Side profile: an ellipse about the front axle (70 long, 62.5 high: crown 100), down to z 70 ahead
 of the wheel and following the arch down to z 45 behind it, toward the step box; r 46 wheel arch; the crown
-rolls over to the outer side with an r 8 round. Solid (print with sparse infill), flat on the glue face.
+rolls over to the outer side with an r 8 round. Solid (print with sparse infill), flat on the inner face.
 
 Mounting: 2 bars inside the hood at y +-33 carry 4 magnets onto 4 identical pads screwed to the rail tops
 (front crossmember and steering servo crossmember flange-top pilots). Lift the hood (with its fenders)
@@ -45,7 +46,7 @@ NAMES = list(dict.fromkeys(GB.NAMES + [
     "FENDER_EDGE_R", "GRILLE_W", "GRILLE_Z0", "GRILLE_Z1", "GRILLE_FRAME", "GRILLE_PROUD", "GRILLE_SLOT",
     "GRILLE_PITCH", "HL_POD_D", "HL_POD_BACK", "HL_POD_Y0", "HL_POD_Y1", "HL_POD_Z0", "HL_POD_Z1", "HL_LAMP_W",
     "HL_LAMP_H", "HL_LAMP_Y0", "HL_LAMP_Y1", "HL_WALL", "LED_POCKET", "HOOD_MAG_Y", "HOOD_PAD_L", "HOOD_PAD_Y1",
-    "STEER_LOCK_DEG"]))
+    "STEER_LOCK_DEG", "SCREW_CLEAR", "SCREW_PILOT"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz, offset, area, kf, turn = GB.prism_xz, GB.offset, GB.area, GB.kf, GB.turn
 prism_xy = FA.prism
@@ -103,6 +104,9 @@ SCREW_Y = FA.HOOD_PILOTS[0][1]
 PAD_L, PAD_Y0, PAD_Y1 = P["HOOD_PAD_L"], FA.PLY - FA.WEB_T, P["HOOD_PAD_Y1"]
 ZP0, ZP1 = FA.CMZ1 + 1, BZ0                         # pads on the rail tops (82), up to the bar bottoms
 MAG_R, MAG_DEP = GB.MAG_R, GB.MAG_DEP
+# fender screws (x, z): ahead of the arch, over it, behind it; square to the tapered side wall
+FENDER_SCREWS = [(47.0, 77.0), (-2.0, 92.0), (-51.0, 75.0)]
+FS_DEPTH = 7.5                                      # pilot from the fender's inner face (M2.5 x 8: 2 wall + 6)
 
 
 def top_in(x):
@@ -123,6 +127,23 @@ def in_plan(x, y, d):
     if x > xf - r and y > ys - r:
         return (x - (xf - r)) ** 2 + (y - (ys - r)) ** 2 <= r * r
     return True
+
+
+def side_normal(sg):
+    """Outward unit normal of the tapered hood side on side sg."""
+    n = math.hypot(TK, 1.0)
+    return [TK / n, sg / n, 0.0]
+
+
+def fender_screw_holes(nm, sg, target, d, x_off, depth):
+    """Cylinders square to the side face at each FENDER_SCREWS point, starting x_off along the normal."""
+    c = []
+    nx, ny, _ = side_normal(sg)
+    for i, (x, z) in enumerate(FENDER_SCREWS):
+        y = sg * side(x)
+        c.append(cyl(f"{nm}{i}", [x + nx * x_off, y + ny * x_off, z], [nx, ny, 0.0], d, depth, op="cut",
+                     target=target))
+    return c
 
 
 def taper_tool(name, sg, target, inner=False):
@@ -160,6 +181,10 @@ def hood():
     for s, sg in (("L", 1), ("R", -1)):
         c.append(cyl(f"{nm}Arch{s}", [0, ya if sg > 0 else -HWC - 1, WCZ], Y, 2 * AR, HWC + 1 - ya, op="cut", target=nm))
         v -= T * seg
+    # fender screw clearance holes through the side walls (screws from inside)
+    for s, sg in (("L", 1), ("R", -1)):
+        c += fender_screw_holes(f"{nm}FScr{s}", sg, nm, P["SCREW_CLEAR"], -T - 1, T + 2)
+        v -= 3 * math.pi * (P["SCREW_CLEAR"] / 2) ** 2 * T
     # end-wall notches over the rails
     c.append(box(f"{nm}NotchF", XF - T - 1, XF + 1, -NY, NY, HZ0 - 1, NZ, op="cut", target=nm))
     c.append(box(f"{nm}NotchR", XR - 1, XR + T + 1, -NY, NY, HZ0 - 1, NZ, op="cut", target=nm))
@@ -254,10 +279,11 @@ def fender(side_):
     c.append(box(f"{nm}BottomR", -FA_ - 1, 0, ya, yb, WCZ - FB - 1, FZR, op="cut", target=nm))
     c.append(box(f"{nm}RearTrim", -FA_ - 1, XR, ya, yb, WCZ - FB - 1, WCZ + FB + 1, op="cut", target=nm))
     c.append(cyl(f"{nm}Arch", [0, -FY1 - 1, WCZ], Y, 2 * AR, 2 * FY1 + 2, op="cut", target=nm))
-    c += taper_tool(f"{nm}Glue", sg, nm, inner=True)  # inner face on the tapered hood side
+    c += taper_tool(f"{nm}Inner", sg, nm, inner=True)  # inner face on the tapered hood side
     c.append({"command": "solid.fillet", "params": {"edges": [[0.0, sg * FY1, WCZ + FB],
                                                               [XR, sg * FY1, (FZR + z_ell(XR)) / 2]],
                                                     "radius": E(FR), "body": nm, "name": f"{nm}Round"}})
+    c += fender_screw_holes(f"{nm}Pilot", sg, nm, P["SCREW_PILOT"], -1.0, FS_DEPTH + 1)
     return nm, c, fender_volume()
 
 
@@ -306,6 +332,11 @@ def checks():
     assert WCZ + AR + 1 < WCZ + FB - FR and FX_END <= XF + 0.01 and FA_ > -XR
     # fender crown under the hood top; front end over the arch; rear tail behind the arch
     assert WCZ + FB < HHF - R and ARCH_X < FX_END - 10 and -ARCH_XR > XR + 10
+    # fender screws: inside the fender (above its bottom, under the crown, clear of the arch) with the head
+    # (4.7) on the hood wall above its bottom edge and clear of the arch cut and the rear wall
+    for x, z in FENDER_SCREWS:
+        assert zlo(x) + 3 < z < z_ell(x) - 3 and math.hypot(x, z - WCZ) > AR + 3.5
+        assert z - 2.35 > HZ0 + 0.3 and x - 2.35 > XR + T + 0.3 and FY1 - side(x) > FS_DEPTH + 2
     # grille on the flat front face
     assert GW / 2 < HWF - R - 0.5 and GZ1 < HHF - R and GZ0 > NZ + 1
     # pods: lamps inside the cavity, beside the grille, above the fender nose, over the hood corner

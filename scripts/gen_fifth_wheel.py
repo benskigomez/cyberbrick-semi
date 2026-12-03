@@ -94,6 +94,12 @@ Y_ROD1 = Y_EW1 + SOCK - 0.1                          # rod end
 Y_GRIP0 = 40.0                                       # handle grip (outside the pivot screw head)
 GRIP_T = 2.5
 STEM = 5.0
+# handle-to-rod joint without glue: a neck on the rod end, a keyed slot in the handle that drops onto it from
+# above and is held down by gravity (the slot opens downward); the key's shoulders take the pull and the spring
+NECK = 1.6                                           # neck section (square)
+Y_N0 = Y_EW1 + 2.0                                   # neck start / end (outside the end wall)
+Y_N1 = Y_N0 + 2.0
+KEY_CLR = 0.15
 
 # ---- lugs, pedestals, brackets ----
 LT, LR = P["FW_LUG_T"], P["FW_LUG_R"]
@@ -184,6 +190,13 @@ def lock_bar():
     v = FA.area(pts) * P["FW_BAR_H"]
     c.append(box(f"{nm}Rod", RC - ROD / 2, RC + ROD / 2, Y_BE, Y_ROD1, Z_BAR0, Z_ROD1, target=nm))
     v += ROD * ROD * (Y_ROD1 - Y_BE)
+    zr, h = (Z_BAR0 + Z_ROD1) / 2, (ROD - NECK) / 2      # neck: trim the rod to NECK square between Y_N0 and Y_N1
+    for k, (xa, xb, za, zb) in enumerate(((RC - ROD, RC + ROD, Z_ROD1 - h, Z_ROD1 + 1),
+                                          (RC - ROD, RC + ROD, Z_BAR0 - 1, Z_BAR0 + h),
+                                          (RC - ROD, RC - NECK / 2, Z_BAR0 - 1, Z_ROD1 + 1),
+                                          (RC + NECK / 2, RC + ROD, Z_BAR0 - 1, Z_ROD1 + 1))):
+        c.append(box(f"{nm}Neck{k}", xa, xb, Y_N0, Y_N1, za, zb, op="cut", target=nm))
+    v -= (ROD * ROD - NECK * NECK) * (Y_N1 - Y_N0)
     return nm, c, v
 
 
@@ -209,9 +222,15 @@ def handle():
          box(f"{nm}Grip", RC - gw, RC + gw, Y_GRIP0, Y_GRIP0 + GRIP_T, zs0, zs1, target=nm)]
     s = ROD + 2 * P["FIT_PRESS"]
     zr = (Z_BAR0 + Z_ROD1) / 2
-    c.append(box(f"{nm}Socket", RC - s / 2, RC + s / 2, Y_EW1 - 0.5, Y_EW1 + SOCK, zr - s / 2, zr + s / 2, op="cut",
+    # keyed slot, open at the bottom: rod width outside the key, neck width (+ clearance) at the key
+    s = ROD + 2 * KEY_CLR
+    sk = NECK + 2 * KEY_CLR
+    ya, yb = Y_N0 + KEY_CLR, Y_N1 - KEY_CLR
+    c.append(box(f"{nm}SlotA", RC - s / 2, RC + s / 2, Y_EW1 - 0.5, ya, zs0 - 1, zr + s / 2, op="cut", target=nm))
+    c.append(box(f"{nm}SlotB", RC - s / 2, RC + s / 2, yb, Y_EW1 + SOCK, zs0 - 1, zr + s / 2, op="cut", target=nm))
+    c.append(box(f"{nm}Key", RC - sk / 2, RC + sk / 2, ya - 0.01, yb + 0.01, zs0 - 1, zr + sk / 2, op="cut",
                  target=nm))
-    v = STEM * STEM * (Y_GRIP0 - Y_EW1) + 2 * gw * GRIP_T * STEM - s * s * SOCK
+    v = STEM * STEM * (Y_GRIP0 - Y_EW1) + 2 * gw * GRIP_T * STEM         - s * (zr + s / 2 - zs0) * (SOCK - (yb - ya)) - sk * (zr + sk / 2 - zs0) * (yb - ya)
     return nm, c, v
 
 

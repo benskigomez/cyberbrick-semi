@@ -10,7 +10,7 @@ beads; LED 2 -> rear hub -> 2 tail / brake beads. The bead leads are short (lead
 hub sits near its light group.
 
 Cab marker bar: classic 5 amber lamps across the roof front, on the flat roof just behind the rounded roof
-line (glued). Inside, a light cavity behind the 5 lens windows; 2 beads stand in pockets under lamps 2 and
+line, held by 2 x M2.5 x 8 from inside the cab up through the roof into its solid ends (no glue). Inside, a light cavity behind the 5 lens windows; 2 beads stand in pockets under lamps 2 and
 4, LED forward, their leads down through 2 holes in the roof (gen_body_cab marker_holes) into the cab.
 Fill the windows with amber (translucent print, or clear UV resin tinted amber).
 
@@ -59,7 +59,10 @@ LAMP_Y = [-28.0, -14.0, 0.0, 14.0, 28.0]
 LAMP_W, LAMP_H = 5.0, 3.5
 M_WALL = 1.2
 M_POCKET_X = (MX0 + 3.0, MX0 + 3.0 + BEAD_T)
-M_CAV = (M_POCKET_X[1], MX1 - M_WALL, -MW / 2 + 3, MW / 2 - 3, MZ0 + 1.5, MZ1 - 1.5)
+M_CAV = (M_POCKET_X[1], MX1 - M_WALL, -32.0, 32.0, MZ0 + 1.5, MZ1 - 1.5)
+M_SCR_Y = (32.0 + MW / 2) / 2                        # roof screws up into the solid bar ends
+M_SCR_X = (MX0 + MX1) / 2
+M_SCR_DEPTH = 7.0                                    # blind pilot from the bar bottom (M2.5 x 8: 2 roof + 6)
 LAMP_Z = (MZ0 + 1.5 + MZ1 - 1.5) / 2
 
 # ---- rear light bar ----
@@ -99,6 +102,9 @@ def marker_bar():
         y = s * MBY
         c.append(box(f"{nm}Pocket{'L' if s > 0 else 'R'}", M_POCKET_X[0], M_POCKET_X[1] + 0.5, y - BEAD / 2, y + BEAD / 2,
                      MZ0 - 1, MZ0 + BEAD, op="cut", target=nm))
+    for s, sg in (("L", 1), ("R", -1)):
+        c.append(cyl(f"{nm}Pilot{s}", [M_SCR_X, sg * M_SCR_Y, MZ0 - 1], Z, P["SCREW_PILOT"], M_SCR_DEPTH + 1,
+                     op="cut", target=nm))
     for i, y in enumerate(LAMP_Y):
         c.append(box(f"{nm}Lamp{i}", cx1 - 0.5, MX1 + 1, y - LAMP_W / 2, y + LAMP_W / 2, LAMP_Z - LAMP_H / 2,
                      LAMP_Z + LAMP_H / 2, op="cut", target=nm))
@@ -172,11 +178,18 @@ def parts():
     return mc + tc + fc + rc
 
 
+def cab_screws():
+    """Marker bar screws up through the cab roof (gen_body_cab cuts the clearance holes)."""
+    return [(f"Mkr{s}", [M_SCR_X, sg * M_SCR_Y, ZR - GB.T], [0, 0, 1]) for s, sg in (("L", 1), ("R", -1))]
+
+
 def checks():
     # marker bar on the flat roof, lamps inside the cavity, beads over the roof holes
     assert MX1 < GB.A0[0] and MW / 2 < GB.HW - GB.R - 2
     for y in LAMP_Y:
         assert M_CAV[2] <= y - LAMP_W / 2 and y + LAMP_W / 2 <= M_CAV[3]
+    assert M_SCR_Y - P["SCREW_PILOT"] / 2 > M_CAV[3] + 1 and M_SCR_Y + P["SCREW_PILOT"] / 2 < MW / 2 - 1
+    assert M_SCR_DEPTH < MH - 1 and abs(M_SCR_Y) - 2.4 > 25 + 0.5      # head clear of the cab's magnet columns
     assert M_CAV[4] <= LAMP_Z - LAMP_H / 2 and LAMP_Z + LAMP_H / 2 <= M_CAV[5] and MZ0 + BEAD < MZ1 - 0.8
     for x0, x1, y0, y1 in GB.marker_holes():
         assert x0 >= M_POCKET_X[0] - 1 and x1 <= M_CAV[1] and min(abs(y0), abs(y1)) < MBY < max(abs(y0), abs(y1))

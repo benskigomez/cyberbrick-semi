@@ -404,14 +404,15 @@ won't go on, lower it. Then print the plates.
 | Quantity per truck | 1 plate |
 | Material | Hood: PLA (body colour). Pads: PETG |
 | Layer height | 0.2 mm (0.16 for a finer grille) |
-| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; fenders are solid: **3 walls, 15 % gyroid** (≈ 20 g each); pads 4 walls, 100 % |
-| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; fenders **on their flat inner (glue) faces**, turned to match the hood taper; pads flat |
+| Walls / infill | Hood **5 walls** (2 mm shell), 15 % infill for the magnet bars; fenders are solid: **4 walls, 15 % gyroid** (≈ 20 g each; they take 3 screws); pads 4 walls, 100 % |
+| Orientation | As exported: hood **standing on its flat rear face** (the side against the cab), grille up; fenders **on their flat inner faces**, turned to match the hood taper; pads flat |
 | Supports | None. The light cavity in each pod is a short bridge |
 
 **Check after printing:**
 - The 4 magnet pockets under the hood bars and the 4 in the pads take a 4 × 2 magnet flush.
 - The grille slots are open through the front wall.
-- Each pod's 2 lamp windows open into the light cavity, and the 6.4 square hole behind it is open through the front wall.
+- Each pod's 2 lamp windows open into the light cavity, and the 6.2 square hole behind it is open through the front wall (the bead presses in).
+- The 3 screw holes in each hood side wall are open; each fender has 3 pilots in its inner face.
 - Each fender's inner face lies flat against the hood side, with the bottoms (z 70) and rear faces flush.
 - Set on the frame with the pads fitted, the hood sits on all 4 pads and clears the cab front by 0.5 mm.
 
@@ -471,30 +472,30 @@ won't go on, lower it. Then print the plates.
 | | |
 |---|---|
 | File | `export/print/air_cleaner.3mf` (generator `scripts/gen_air_cleaner.py`) |
-| Plate holds | Left and right air cleaners (mirror images): canister, cap, bands, dust cup, intake stub, glue pad and webs in one piece |
+| Plate holds | Left and right air cleaners (mirror images): canister, cap, bands, dust cup, intake stub, mounting pad and 2 screw bosses in one piece |
 | Quantity per truck | 1 plate |
 | Material | PLA (black or body colour) |
 | Layer height | 0.2 mm |
-| Walls / infill | 3 walls, 15 % (≈ 33 cm³ solid each) |
-| Orientation | As exported: **standing upright** on the dust cup, glue pad vertical |
+| Walls / infill | 4 walls, 15 % (≈ 33 cm³ solid each; 2 screws each) |
+| Orientation | As exported: **standing upright** on the dust cup, pad vertical |
 | Supports | None. The webs bridge ≈ 5 mm; the intake stub is a short horizontal cylinder |
 
-**Check after printing:** the glue pad is flat (it goes on the cab side).
+**Check after printing:** the pad is flat (it goes on the cab side) and its 2 pilots are open.
 
 ### Exhaust stacks
 
 | | |
 |---|---|
 | File | `export/print/exhaust.3mf` (generator `scripts/gen_exhaust.py`) |
-| Plate holds | Left and right stacks (mirror images), each with flange, ribbed heat shield, 2 clamps and 2 brackets with glue pads |
+| Plate holds | Left and right stacks (mirror images), each with flange, ribbed heat shield, 2 clamps and 2 brackets with screw pads |
 | Quantity per truck | 1 plate |
 | Material | PLA (silver / chrome-look) |
 | Layer height | 0.2 mm |
-| Walls / infill | 3 walls, 20 % |
+| Walls / infill | 4 walls, 20 % |
 | Orientation | As exported: **standing upright** (176 tall, thin): **use a brim** |
 | Supports | None. The brackets have 45° undersides |
 
-**Check after printing:** the top bore is open; both glue pads of a stack lie flat on a table together.
+**Check after printing:** the top bore is open; both pads of a stack lie flat on a table together and their pilots are open.
 
 ### Mirrors
 
@@ -505,11 +506,11 @@ won't go on, lower it. Then print the plates.
 | Quantity per truck | 1 plate |
 | Material | PLA (black, or silver for the head) |
 | Layer height | 0.12-0.16 mm (small detail) |
-| Walls / infill | 3 walls, 100 % (small parts) |
-| Orientation | As exported: mirrors **on their feet** (magnet face down; arms upright, the head bridges across their tops); pads **on their glue faces** |
+| Walls / infill | 4 walls, 100 % (small parts) |
+| Orientation | As exported: mirrors **on their feet** (magnet face down; arms upright, the head bridges across their tops); pads **on their inner (cab-side) faces** |
 | Supports | None. The head's underside bridges about 26 mm between the arms |
 
-**Check after printing:** the 2 magnet pockets in each foot and pad take a 4 x 2 magnet flush.
+**Check after printing:** the 2 magnet pockets in each foot and pad take a 4 x 2 magnet as a snug press fit, flush; the 2 pilots in each pad's inner face are open.
 
 ### Lights (marker bar, tail bar, LED hub clips)
 
@@ -525,8 +526,39 @@ won't go on, lower it. Then print the plates.
 | Supports | None. The light cavities are short bridges; the bead pockets open from below (marker bar) or from the front face (tail bar) |
 
 **Check after printing:**
-- A WS2812 bead (6 x 6 x 2.9) slides into each bead pocket (2 in the marker bar, 2 in the tail bar).
+- A WS2812 bead (6 x 6 x 2.9) presses snugly into each bead pocket (2 in the marker bar, 2 in the tail bar) and stays put upside down.
+- The marker bar's 2 pilots (in its solid ends, from below) are open.
 - Each clip pushes down over a rail's top edge and stays put; the hub's M2.5 x 6 bites into the clip's pilot.
 - Lenses: fill the marker windows with amber and the tail lenses with red (translucent filament inserts, or tinted UV resin).
+
+### Cab steps
+
+| | |
+|---|---|
+| File | `export/print/cab_steps.3mf` (generator `scripts/gen_cab_steps.py`) |
+| Plate holds | Left and right cab entry steps (slotted tread, 2 hangers with gussets) |
+| Quantity per truck | 1 plate |
+| Material | PETG (black or body colour) |
+| Layer height | 0.2 mm |
+| Walls / infill | 4 walls, 40 % (they take screws and get stepped on by fingers) |
+| Orientation | As exported: **on the hangers' outer face**; the tread stands up as a wall, the gussets recede |
+| Supports | None. The tread slots are 5 mm bridges |
+
+**Check after printing:** each hanger's pilot (inner face) is open; the tread is square to the hangers.
+
+### Mud flaps
+
+| | |
+|---|---|
+| File | `export/print/mud_flaps.3mf` (generator `scripts/gen_mud_flaps.py`) |
+| Plate holds | Left and right mud flaps (flap with a recessed panel, hanger arm, rail mount plate) |
+| Quantity per truck | 1 plate |
+| Material | PETG (black); TPU works too if you want them to flex |
+| Layer height | 0.2 mm |
+| Walls / infill | 4 walls, 30 % |
+| Orientation | As exported: **on the flap's rear face** (the border is the contact face) |
+| Supports | None |
+
+**Check after printing:** the 2 pilots in each mount plate are open; the flap is flat.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

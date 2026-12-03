@@ -1753,6 +1753,78 @@
    }
   },
   {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -368.40000000000003,
+     31.5,
+     90.49999999999999
+    ],
+    "length": "5.200000 mm",
+    "width": "2.000000 mm",
+    "height": "1.500000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck0",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -368.40000000000003,
+     31.5,
+     87.39999999999999
+    ],
+    "length": "5.200000 mm",
+    "width": "2.000000 mm",
+    "height": "1.500000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck1",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -368.40000000000003,
+     31.5,
+     87.39999999999999
+    ],
+    "length": "1.800000 mm",
+    "width": "2.000000 mm",
+    "height": "4.600000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck2",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -365.0,
+     31.5,
+     87.39999999999999
+    ],
+    "length": "1.800000 mm",
+    "width": "2.000000 mm",
+    "height": "4.600000 mm",
+    "operation": "cut",
+    "name": "FWLockBarNeck3",
+    "targets": [
+     "FWLockBar"
+    ]
+   }
+  },
+  {
    "command": "solid.move",
    "params": {
     "bodies": [
@@ -1932,15 +2004,51 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -367.2,
+     -367.25,
      29.0,
-     88.29999999999998
+     86.19999999999999
     ],
-    "length": "2.800000 mm",
-    "width": "6.500000 mm",
-    "height": "2.800000 mm",
+    "length": "2.900000 mm",
+    "width": "2.650000 mm",
+    "height": "4.950000 mm",
     "operation": "cut",
-    "name": "FWHandleSocket",
+    "name": "FWHandleSlotA",
+    "targets": [
+     "FWHandle"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -367.25,
+     33.35,
+     86.19999999999999
+    ],
+    "length": "2.900000 mm",
+    "width": "2.150000 mm",
+    "height": "4.950000 mm",
+    "operation": "cut",
+    "name": "FWHandleSlotB",
+    "targets": [
+     "FWHandle"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "corner": [
+     -366.75,
+     31.639999999999997,
+     86.19999999999999
+    ],
+    "length": "1.900000 mm",
+    "width": "1.720000 mm",
+    "height": "4.450000 mm",
+    "operation": "cut",
+    "name": "FWHandleKey",
     "targets": [
      "FWHandle"
     ]

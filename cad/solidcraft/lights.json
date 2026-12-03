@@ -1145,14 +1145,14 @@
    "command": "parameters.add",
    "params": {
     "name": "HUB_CLIP_REAR_X",
-    "expression": "-453 mm"
+    "expression": "-443 mm"
    }
   },
   {
    "command": "parameters.add",
    "params": {
     "name": "LED_POCKET",
-    "expression": "6.4 mm"
+    "expression": "6.2 mm"
    }
   },
   {
@@ -1211,11 +1211,11 @@
    "params": {
     "corner": [
      -106.65371161787652,
-     -37.0,
+     -32.0,
      229.5
     ],
     "length": "4.600000 mm",
-    "width": "74.000000 mm",
+    "width": "64.000000 mm",
     "height": "6.000000 mm",
     "operation": "cut",
     "name": "MarkerBarCavity",
@@ -1229,12 +1229,12 @@
    "params": {
     "corner": [
      -109.85371161787653,
-     10.8,
+     10.9,
      227
     ],
     "length": "3.700000 mm",
-    "width": "6.400000 mm",
-    "height": "7.400000 mm",
+    "width": "6.200000 mm",
+    "height": "7.200000 mm",
     "operation": "cut",
     "name": "MarkerBarPocketL",
     "targets": [
@@ -1247,14 +1247,58 @@
    "params": {
     "corner": [
      -109.85371161787653,
-     -17.2,
+     -17.1,
      227
     ],
     "length": "3.700000 mm",
-    "width": "6.400000 mm",
-    "height": "7.400000 mm",
+    "width": "6.200000 mm",
+    "height": "7.200000 mm",
     "operation": "cut",
     "name": "MarkerBarPocketR",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -106.85371161787653,
+     36.0,
+     227
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "MarkerBarPilotL",
+    "targets": [
+     "MarkerBar"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.000000 mm",
+    "base": [
+     -106.85371161787653,
+     -36.0,
+     227
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "operation": "cut",
+    "name": "MarkerBarPilotR",
     "targets": [
      "MarkerBar"
     ]
@@ -1777,12 +1821,12 @@
    "params": {
     "corner": [
      -490.2,
-     46.8,
-     66.8
+     46.9,
+     66.9
     ],
     "length": "4.700000 mm",
-    "width": "6.400000 mm",
-    "height": "6.400000 mm",
+    "width": "6.200000 mm",
+    "height": "6.200000 mm",
     "operation": "cut",
     "name": "TailBarPocketL",
     "targets": [
@@ -1901,12 +1945,12 @@
    "params": {
     "corner": [
      -490.2,
-     -53.2,
-     66.8
+     -53.1,
+     66.9
     ],
     "length": "4.700000 mm",
-    "width": "6.400000 mm",
-    "height": "6.400000 mm",
+    "width": "6.200000 mm",
+    "height": "6.200000 mm",
     "operation": "cut",
     "name": "TailBarPocketR",
     "targets": [
@@ -2010,7 +2054,7 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -459.0,
+     -449.0,
      26.325,
      82
     ],
@@ -2026,7 +2070,7 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -459.0,
+     -449.0,
      26.325,
      52.0
     ],
@@ -2044,7 +2088,7 @@
    "command": "solid.box",
    "params": {
     "corner": [
-     -459.0,
+     -449.0,
      35.175,
      74
     ],
@@ -2064,7 +2108,7 @@
     "diameter": "2.150000 mm",
     "height": "5.000000 mm",
     "base": [
-     -453,
+     -443,
      25.325,
      78.0
     ],
@@ -2136,7 +2180,7 @@
      1,
      0,
      0,
-     613,
+     603,
      0,
      -1,
      0,

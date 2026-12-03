@@ -145,7 +145,7 @@ handle the diff as a unit until it is in the housing.
 - XH2.54 cable, switch to receiver (≈ 120 mm needed)
 
 **Steps:**
-1. Press 4 magnets into the box's end pads and 4 into the cover. Check that the cover snaps on before you glue them (CA).
+1. Press 4 magnets into the box's end pads and 4 into the cover, polarity matched so the cover pulls on. They are a press-fit (no glue: `MAGNET_D` comes from the fit coupon's snug pocket; if one turns out loose, reprint the part with `MAGNET_D` 0.1 smaller).
 2. Plug the receiver cable into the switch board's top connector. Seat the board on the two pegs (switch knob toward the back wall) and screw it down with an M2.5 × 8.
 3. Push the red handle onto the knob through the slot in the back wall. Slide it end to end: it should switch cleanly.
 4. Feed the receiver cable out through the hole in the inner wall. Hold the box against the left rail's outer face (between the front tires and the drive axles) and drive 3 × M2.5 × 8 from **inside** the rail into the box.
@@ -162,12 +162,11 @@ handle the diff as a unit until it is in the housing.
 - 2 × M3 × 12 BHCS (pivots)
 - 4 × M2.5 × 6 BHCS (brackets to rails)
 - 2 × M2.5 × 6 BHCS (keeper)
-- CA glue
 
 **Steps:**
 1. Lay the plate upside down. Slide the spring over the lock bar's square rod and lay the bar in its channel, with the rod in the slot of the end wall (left side).
 2. Screw the keeper over the channel with 2 × M2.5 × 6.
-3. Push the handle onto the rod end until it touches the end wall, and glue it (CA). The spring pulls on this joint all the time.
+3. Drop the handle onto the rod end: its keyed slot (open on the handle's bottom) slides down over the rod, the narrow key into the rod's neck, until the rod sits at the top of the slot and the handle touches the end wall. No glue: the key's shoulders take the spring and the pull, and the handle hangs on the rod (slot opening down) once the plate is right way up.
 4. Pull the handle: the bar must leave the throat completely. Let go: it must snap back across.
 5. Set a bracket on each rail top over the drive tandem (pedestal up, side leg on the outer face). Drive 2 × M2.5 × 6 per bracket through the leg into the rail pilots.
 6. Lower the plate between the pedestals and put an M3 × 12 through each pedestal into the plate lug. Tighten until snug, then back off just enough that the plate rocks freely.
@@ -196,11 +195,10 @@ handle the diff as a unit until it is in the housing.
 **Parts:**
 - Cab + sleeper shell
 - 8 × 4 × 2 magnets (4 in the shell's column feet, 2 in the tray, 2 in the cab mount)
-- CA glue
 
 **Steps:**
-1. Glue a magnet into each tray and cab-mount pocket, all with the **same pole up**.
-2. Put a magnet on top of each frame magnet (they snap on the right way round), dab glue on its top face, and lower the shell onto them so each column foot picks its magnet up. Lift the shell off once the glue has set; the magnets now attract.
+1. Press a magnet into each tray and cab-mount pocket, all with the **same pole up** (a press fit, no glue: `MAGNET_D` comes from the fit coupon's snug pocket; if one turns out loose, reprint the part with `MAGNET_D` 0.1 smaller).
+2. Put a magnet on top of each frame magnet (they snap on the right way round), set the shell on them and press down firmly over each column so each foot pocket swallows its magnet (press fit). Lift the shell off: the magnets stay in the columns and now attract.
 3. **Check:** the shell drops into place by hand and lifts straight off. Lifting it off gives full access to the receiver and the tray.
 
 ## Hood
@@ -210,14 +208,14 @@ handle the diff as a unit until it is in the housing.
 - 4 hood pads
 - 4 × M2.5 × 10 BHCS (pads to frame)
 - 8 × 4 × 2 magnets (4 in the pads, 4 under the hood)
-- 2 WS2812 beads (headlights), CA glue (fenders), hot glue (beads)
+- 2 WS2812 beads (headlights), 6 × M2.5 × 8 BHCS (fenders)
 
 **Steps:**
-0. Glue each fender to the hood side: stand the hood on its rear face on a flat table, lay the fender's inner face against the tapered side wall with its rear face on the table and its front bottom flush with the hood side's bottom (z 70), and clamp until set. Behind the wheel the fender hangs below the hood side, down to z 45.
+0. Screw each fender to the hood side: stand the hood on its rear face on a flat table, hold the fender's inner face against the tapered side wall with its rear face on the table, and drive 3 × M2.5 × 8 from inside the hood through the 3 holes in the side wall (ahead of, over and behind the wheel arch) into the fender's pilots. Behind the wheel the fender hangs below the hood side, down to z 45.
 1. Screw a pad onto each rail top with M2.5 × 10, magnet pocket outboard: the rear pair into the steering servo crossmember's flange tops, the front pair into the front crossmember's.
-2. Glue a magnet into each pad, all with the **same pole up** (and the same as the cab mounts, so any magnet stack works).
-3. Stack a magnet on each pad magnet, put glue on top, and lower the hood so its bars pick them up. Lift off once the glue has set.
-4. From inside the hood, glue a WS2812 bead LED-forward over the square hole behind each headlight pod (hot glue). Route the leads back along the inside of the hood to the front LED hub (hub mounting comes with the lights).
+2. Press a magnet into each pad, all with the **same pole up** (and the same as the cab mounts, so any magnet stack works).
+3. Stack a magnet on each pad magnet, lower the hood and press down over each bar pocket so it swallows its magnet (press fit). Lift off: the magnets stay in the bars.
+4. From inside the hood, press a WS2812 bead LED-forward into the square hole behind each headlight pod (a press fit: `LED_POCKET` 6.2, tuned on the coupon). Route the leads back along the inside of the hood to the front LED hub (hub mounting comes with the lights).
 5. **Check:** the hood drops into place and lifts straight off; steer lock to lock by hand: the tyres stay clear of the arches.
 
 ## Bumper
@@ -251,35 +249,53 @@ handle the diff as a unit until it is in the housing.
 - 8 × 4 × 2 magnets
 
 **Steps:**
-1. Glue the magnets into the box pads and the cover, polarity matched so the cover pulls on (check before gluing).
+1. Press the magnets into the box pads and the cover, polarity matched so the cover pulls on (a press fit, no glue: `MAGNET_D` comes from the fit coupon's snug pocket; if one turns out loose, reprint the part with `MAGNET_D` 0.1 smaller).
 2. Hold the box's inner wall flat on the right rail's outer face under the cab door (same place as the battery box on the left) and drive the 3 M2.5 × 8 from between the rails into its pilots.
 3. Snap the cover on. The box is empty: room for spare screws or a ballast weight.
 
 ## Air cleaners and exhaust stacks (on the body)
 
-**Parts:** 2 air cleaners, 2 exhaust stacks, CA glue.
+**Parts:** 2 air cleaners, 2 exhaust stacks, 4 × M2.5 × 8 BHCS (air cleaners), 4 × M2.5 × 10 BHCS (stacks). No glue.
 
 **Steps:**
-1. Set the cab on the frame and the hood in place. Hold each air cleaner with its glue pad flat on the cab side ahead of the door, its intake stub just off the hood side (≈ 1 mm) and its bottom just above the fender; mark, lift the cab off, and glue.
-2. Glue each stack's 2 pads to the sleeper's back face, the pipe vertical, inboard of the rounded corner (pad edges ≈ 10 from the corner), the slash opening to the rear.
-3. **Check:** the hood lifts straight off without touching the air cleaners; the body lifts off with the cleaners and stacks.
+1. Lift the cab off. Hold each air cleaner with its pad flat on the cab side ahead of the door and drive 2 × M2.5 × 8 from inside the cab through the 2 holes in the side wall (just behind the front wall) into the pilots in its bosses.
+2. Hold each stack's 2 pads on the sleeper's back face, the slash opening to the rear, and drive an M2.5 × 10 per bracket from inside the sleeper through the back wall into the stack.
+3. **Check:** the hood lifts straight off without touching the air cleaners (intake stubs ≈ 1 mm off the hood side); the body lifts off with the cleaners and stacks.
 
 ## Mirrors
 
-**Parts:** 2 mirrors, 2 door pads, 8 magnets (4 x 2), CA glue.
+**Parts:** 2 mirrors, 2 door pads, 8 magnets (4 × 2), 4 × M2.5 × 6 BHCS. No glue.
 
 **Steps:**
-1. Glue 2 magnets into each pad and 2 into each mirror foot, polarity matched so foot and pad pull together (check before gluing).
-2. Snap each mirror onto its pad, then glue the pad to the door's front edge under the vent window (pad x -90 to -81, z 126-164: about 8 mm behind the windshield pillar), head pointing out and back.
-3. **Check:** a knock pulls the mirror off the pad; it snaps back on.
+1. Press 2 magnets into each pad and 2 into each mirror foot, polarity matched so foot and pad pull together (check before pressing; no glue: `MAGNET_D` comes from the fit coupon's snug pocket; if one turns out loose, reprint the part with `MAGNET_D` 0.1 smaller).
+2. Lift the cab off. Hold each pad on the door's front edge under the vent window, magnet side out, and drive 2 × M2.5 × 6 from inside the cab through the 2 holes in the door wall into it.
+3. Snap each mirror onto its pad, head pointing out and back.
+4. **Check:** a knock pulls the mirror off the pad; it snaps back on.
 
 ## Lights
 
-**Parts:** marker bar, tail bar, 2 hub clips, 6 WS2812 beads (2 headlights already in the hood, 2 markers, 2 tails), 2 LED hubs, 2 x M2.5 x 6 BHCS (hubs), 4 x M2.5 x 12 BHCS (these **replace** the rear crossmember's 4 rail screws, M2.5 x 10), CA glue, hot glue, amber / red lens filler.
+**Parts:** marker bar, tail bar, 2 hub clips, 6 WS2812 beads (2 headlights already in the hood, 2 markers, 2 tails), 2 LED hubs, 2 x M2.5 x 6 BHCS (hubs), 2 x M2.5 x 8 BHCS (marker bar), 4 x M2.5 x 12 BHCS (these **replace** the rear crossmember's 4 rail screws, M2.5 x 10), amber / red lens inserts. No glue: the beads are a press fit in their pockets (`LED_POCKET` 6.2, tuned on the coupon).
 
 **Steps:**
-1. **Marker bar:** feed the 2 marker beads' leads down through the 2 holes in the cab roof (behind the rounded roof front), press each bead upright, LED forward, into its pocket in the marker bar's underside, and glue the bar to the roof over the holes, its front edge where the roof starts to curve down. Fill the 5 windows with amber.
+1. **Marker bar:** feed the 2 marker beads' leads down through the 2 holes in the cab roof (behind the rounded roof front), press each bead upright, LED forward, into its pocket in the marker bar's underside, set the bar on the roof over the holes (front edge where the roof starts to curve down) and drive 2 × M2.5 × 8 from inside the cab up through the roof into its solid ends. Fill the 5 windows with amber (press in amber translucent filament strips cut to length, or print the lenses in amber).
 2. **Front hub:** push the front clip down over the **right** rail's top edge just ahead of the cab (x about -46, under the hood), and screw the LED hub upright to its inner plate (M2.5 x 6, the hub's hole at the top). Plug in the 2 headlight beads (from the hood), the 2 marker beads (down the cab's front wall), and the receiver's LED 1 cable.
-3. **Tail bar:** take out the rear crossmember's 2 rail screws each side, slide the bar's brackets onto the rails' outer faces behind the frame end, and fit the 4 M2.5 x 12. Slide a bead into each pocket from the bar's front face (outboard of the rails), LED facing back, and fix with hot glue. Fill the 4 lenses with red.
-4. **Rear hub:** push the rear clip over the **left** rail's top edge just ahead of the rear crossmember (x about -453) and screw the hub to it. Plug in the 2 tail beads and the receiver's LED 2 cable.
+3. **Tail bar:** take out the rear crossmember's 2 rail screws each side, slide the bar's brackets onto the rails' outer faces behind the frame end, and fit the 4 M2.5 x 12. Press a bead into each pocket from the bar's front face (outboard of the rails), LED facing back. Fill the 4 lenses with red.
+4. **Rear hub:** push the rear clip over the **left** rail's top edge just ahead of the rear crossmember (x about -443, ahead of the mud flap mount) and screw the hub to it. Plug in the 2 tail beads and the receiver's LED 2 cable.
 5. Lead lengths are still unmeasured (Open-Items): if a lead is short, move a clip along its rail.
+
+## Cab steps
+
+**Parts:** 2 cab steps, 4 × M2.5 × 6 BHCS. No glue.
+
+**Steps:**
+1. Lift the cab off. Hold each step under its door, the 2 hanger plates flat on the cab side below the door line and the slotted tread under the cab's bottom edge.
+2. Drive an M2.5 × 6 per hanger from inside the cab through the side wall into it.
+3. **Check:** the body sets down and lifts off with the steps; they clear the battery box and the right step box below.
+
+## Mud flaps
+
+**Parts:** 2 mud flaps, 4 × M2.5 × 8 BHCS. No glue.
+
+**Steps:**
+1. Hold each flap behind the rear axle's tyres with its mount plate flat on the rail's outer face (just ahead of the tail bar bracket) and drive 2 × M2.5 × 8 from between the rails through the rail into the plate.
+2. **Check:** the flap hangs square, about 1.5 behind the tyres, and the rear LED hub clip still fits just ahead of it on the left rail.

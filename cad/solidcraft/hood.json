@@ -1095,6 +1095,20 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "MARKER_BAR_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BEAD_Y",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "HOOD_W",
     "expression": "150 mm"
    }
@@ -1341,7 +1355,7 @@
    "command": "parameters.add",
    "params": {
     "name": "LED_POCKET",
-    "expression": "6.4 mm"
+    "expression": "6.2 mm"
    }
   },
   {
@@ -1598,6 +1612,138 @@
     ],
     "operation": "cut",
     "name": "HoodArchR",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     46.82885062838446,
+     65.74774313958521,
+     77.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "HoodFScrL0",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -2.171149371615539,
+     68.54774313958521,
+     92.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "HoodFScrL1",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -51.17114937161554,
+     71.3477431395852,
+     75.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "HoodFScrL2",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     46.82885062838446,
+     -65.74774313958521,
+     77.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     -0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "HoodFScrR0",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -2.171149371615539,
+     -68.54774313958521,
+     92.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     -0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "HoodFScrR1",
+    "targets": [
+     "Hood"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -51.17114937161554,
+     -71.3477431395852,
+     75.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     -0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "HoodFScrR2",
     "targets": [
      "Hood"
     ]
@@ -2256,12 +2402,12 @@
    "params": {
     "corner": [
      45.5,
-     56.8,
-     90.8
+     56.9,
+     90.9
     ],
     "length": "15.000000 mm",
-    "width": "6.400000 mm",
-    "height": "6.400000 mm",
+    "width": "6.200000 mm",
+    "height": "6.200000 mm",
     "operation": "cut",
     "name": "HoodBeadHoleL",
     "targets": [
@@ -2346,12 +2492,12 @@
    "params": {
     "corner": [
      45.5,
-     -63.2,
-     90.8
+     -63.1,
+     90.9
     ],
     "length": "15.000000 mm",
-    "width": "6.400000 mm",
-    "height": "6.400000 mm",
+    "width": "6.200000 mm",
+    "height": "6.200000 mm",
     "operation": "cut",
     "name": "HoodBeadHoleR",
     "targets": [
@@ -2699,7 +2845,7 @@
    "params": {
     "plane": "XY",
     "offset": "-1.000000 mm",
-    "name": "FenderLGlueSk"
+    "name": "FenderLInnerSk"
    }
   },
   {
@@ -2733,10 +2879,10 @@
   {
    "command": "solid.extrude",
    "params": {
-    "sketch": "FenderLGlueSk",
+    "sketch": "FenderLInnerSk",
     "distance": "201.000000 mm",
     "operation": "cut",
-    "name": "FenderLGlue",
+    "name": "FenderLInner",
     "targets": [
      "FenderL"
     ]
@@ -2760,6 +2906,72 @@
     "radius": "8.000000 mm",
     "body": "FenderL",
     "name": "FenderLRound"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     46.942950209461486,
+     67.74448580843317,
+     77.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "FenderLPilot0",
+    "targets": [
+     "FenderL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     -2.057049790538513,
+     70.54448580843317,
+     92.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "FenderLPilot1",
+    "targets": [
+     "FenderL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     -51.057049790538514,
+     73.34448580843316,
+     75.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "FenderLPilot2",
+    "targets": [
+     "FenderL"
+    ]
    }
   },
   {
@@ -2880,7 +3092,7 @@
    "params": {
     "plane": "XY",
     "offset": "-1.000000 mm",
-    "name": "FenderRGlueSk"
+    "name": "FenderRInnerSk"
    }
   },
   {
@@ -2914,10 +3126,10 @@
   {
    "command": "solid.extrude",
    "params": {
-    "sketch": "FenderRGlueSk",
+    "sketch": "FenderRInnerSk",
     "distance": "201.000000 mm",
     "operation": "cut",
-    "name": "FenderRGlue",
+    "name": "FenderRInner",
     "targets": [
      "FenderR"
     ]
@@ -2941,6 +3153,72 @@
     "radius": "8.000000 mm",
     "body": "FenderR",
     "name": "FenderRRound"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     46.942950209461486,
+     -67.74448580843317,
+     77.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     -0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "FenderRPilot0",
+    "targets": [
+     "FenderR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     -2.057049790538513,
+     -70.54448580843317,
+     92.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     -0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "FenderRPilot1",
+    "targets": [
+     "FenderR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "8.500000 mm",
+    "base": [
+     -51.057049790538514,
+     -73.34448580843316,
+     75.0
+    ],
+    "axis": [
+     0.057049790538512946,
+     -0.9983713344239766,
+     0.0
+    ],
+    "operation": "cut",
+    "name": "FenderRPilot2",
+    "targets": [
+     "FenderR"
+    ]
    }
   },
   {

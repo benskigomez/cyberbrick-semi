@@ -1095,6 +1095,20 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "MARKER_BAR_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BEAD_Y",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "HOOD_W",
     "expression": "150 mm"
    }
@@ -1341,7 +1355,7 @@
    "command": "parameters.add",
    "params": {
     "name": "LED_POCKET",
-    "expression": "6.4 mm"
+    "expression": "6.2 mm"
    }
   },
   {

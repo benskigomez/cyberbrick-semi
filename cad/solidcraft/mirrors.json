@@ -1095,6 +1095,20 @@
   {
    "command": "parameters.add",
    "params": {
+    "name": "MARKER_BAR_L",
+    "expression": "12 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "MARKER_BEAD_Y",
+    "expression": "14 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
     "name": "HOOD_W",
     "expression": "150 mm"
    }
@@ -1341,7 +1355,7 @@
    "command": "parameters.add",
    "params": {
     "name": "LED_POCKET",
-    "expression": "6.4 mm"
+    "expression": "6.2 mm"
    }
   },
   {
@@ -1500,7 +1514,7 @@
      126
     ],
     "length": "9.000000 mm",
-    "width": "3.000000 mm",
+    "width": "5.000000 mm",
     "height": "38.000000 mm",
     "operation": "new",
     "name": "MirrorPadLPlate",
@@ -1514,7 +1528,7 @@
     "height": "3.100000 mm",
     "base": [
      -85.5,
-     76.0,
+     78.0,
      134
     ],
     "axis": [
@@ -1536,7 +1550,7 @@
     "height": "3.100000 mm",
     "base": [
      -85.5,
-     76.0,
+     78.0,
      156
     ],
     "axis": [
@@ -1552,11 +1566,55 @@
    }
   },
   {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "5.500000 mm",
+    "base": [
+     -85.5,
+     74.1,
+     141.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "MirrorPadLPilot0",
+    "targets": [
+     "MirrorPadL"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.150000 mm",
+    "height": "5.500000 mm",
+    "base": [
+     -85.5,
+     74.1,
+     149.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "MirrorPadLPilot1",
+    "targets": [
+     "MirrorPadL"
+    ]
+   }
+  },
+  {
    "command": "solid.box",
    "params": {
     "corner": [
      -90.0,
-     78.19999999999999,
+     80.19999999999999,
      126
     ],
     "length": "9.000000 mm",
@@ -1574,7 +1632,7 @@
     "height": "3.100000 mm",
     "base": [
      -85.5,
-     77.19999999999999,
+     79.19999999999999,
      134
     ],
     "axis": [
@@ -1596,7 +1654,7 @@
     "height": "3.100000 mm",
     "base": [
      -85.5,
-     77.19999999999999,
+     79.19999999999999,
      156
     ],
     "axis": [
@@ -1616,7 +1674,7 @@
    "params": {
     "corner": [
      -87.75,
-     80.19999999999999,
+     82.19999999999999,
      130.5
     ],
     "length": "3.000000 mm",
@@ -1634,7 +1692,7 @@
    "params": {
     "corner": [
      -87.75,
-     80.19999999999999,
+     82.19999999999999,
      156.5
     ],
     "length": "3.000000 mm",
@@ -1652,7 +1710,7 @@
    "params": {
     "corner": [
      -88.5,
-     97.69999999999999,
+     99.69999999999999,
      127
     ],
     "length": "4.500000 mm",
@@ -1670,7 +1728,7 @@
    "params": {
     "corner": [
      -89.5,
-     99.19999999999999,
+     101.19999999999999,
      128.5
     ],
     "length": "1.600000 mm",
@@ -1725,7 +1783,7 @@
      0,
      1,
      0,
-     -78.19999999999999
+     -80.19999999999999
     ],
     "name": "MirrorLToBed"
    }
@@ -1748,7 +1806,7 @@
      0,
      -1,
      0,
-     -78.19999999999999
+     -80.19999999999999
     ],
     "name": "MirrorRToBed"
    }

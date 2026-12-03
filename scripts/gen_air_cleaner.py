@@ -10,7 +10,9 @@ Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 Classic long-nose trucks carry their air cleaners outside the hood at the cowl. Here each is a Ø26 x 55
 canister standing just outside the hood side, centred 3 ahead of the cab front, so half of it is beside
 the hood and half beside the cab door's front edge. It is mounted on the CAB, not the hood: a flat pad
-glued to the cab side ahead of the door, with 2 webs and clamp bands to the canister. The hood lifts
+on the cab side ahead of the door, with 2 bosses and clamp bands to the canister. No glue: 2 x M2.5 x 8
+go from inside the cab through the side wall into pilots running through the pad and bosses into the
+canister. The hood lifts
 straight off past it (the canister stays outboard of the hood side), and it lifts off with the body.
 Its bottom (a small dust cup) stays above the fender crown.
 
@@ -30,7 +32,7 @@ import gen_bumper as BU
 P = FA.P
 H = FA.H
 E = H.E
-NAMES = list(dict.fromkeys(BU.NAMES + ["AIR_D", "AIR_H", "AIR_X", "AIR_Z0"]))
+NAMES = list(dict.fromkeys(BU.NAMES + ["AIR_D", "AIR_H", "AIR_X", "AIR_Z0", "SCREW_PILOT"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 
 AD, AH = P["AIR_D"], P["AIR_H"]
@@ -48,7 +50,9 @@ BAND_W, BAND_P = 2.5, 0.6
 PAD_X0, PAD_X1 = -73.0, GB.X_CF - 0.5             # glue pad on the cab side, ahead of the door groove (x -75)
 PAD_Y0, PAD_T = HW + 0.1, 1.5
 PAD_Z0, PAD_Z1 = Z0 + 9, Z1 - 6
-WEBS = [(Z0 + 14, 4.0), (Z1 - 15, 4.0)]            # (z0, height)
+WEBS = [(Z0 + 12, 7.0), (Z1 - 17, 7.0)]            # bosses (z0, height); each takes a screw from inside the cab
+SCR_X = PAD_X0 + 5                                 # screw x: head clear of the cab front wall's inner face
+SCR_DEPTH = 8.0                                    # pilot from the pad face (M2.5 x 8: 2 wall + 6 thread)
 PIPE_D, PIPE_X, PIPE_Z = 9.0, -54.0, Z0 + 26
 
 
@@ -72,7 +76,10 @@ def cleaner(nm):
     c.append(box(f"{nm}Pad", PAD_X0, PAD_X1, PAD_Y0, PAD_Y0 + PAD_T, PAD_Z0, PAD_Z1, target=nm))
     v += (PAD_X1 - PAD_X0) * PAD_T * (PAD_Z1 - PAD_Z0)
     for i, (z0, h) in enumerate(WEBS):
-        c.append(box(f"{nm}Web{i}", PAD_X0 + 3, PAD_X1, PAD_Y0, CY, z0, z0 + h, target=nm))
+        c.append(box(f"{nm}Web{i}", PAD_X0 + 1, PAD_X1, PAD_Y0, CY, z0, z0 + h, target=nm))
+    for i, (z0, h) in enumerate(WEBS):
+        c.append(cyl(f"{nm}Pilot{i}", [SCR_X, PAD_Y0 - 1, z0 + h / 2], Y, P["SCREW_PILOT"], SCR_DEPTH + 1, op="cut",
+                     target=nm))
     # intake stub toward the hood side (ends 1.2 off it)
     y_end = GH.side(PIPE_X + PIPE_D / 2) + 1.2
     c.append(cyl(f"{nm}Pipe", [PIPE_X, y_end, PIPE_Z], Y, PIPE_D, CY - y_end, target=nm))
@@ -84,6 +91,12 @@ def parts():
     c.append({"command": "solid.mirror", "params": {"bodies": [nm], "plane": "XZ", "combine": False,
                                                     "body_name": "AirCleanerR", "name": "AirCleanerMirror"}})
     return c, v
+
+
+def cab_screws():
+    """Screws through the cab side wall (gen_body_cab cuts the clearance holes)."""
+    return [(f"AC{s}{i}", [SCR_X, sg * (HW - GB.T), z0 + h / 2], [0, sg, 0])
+            for s, sg in (("L", 1), ("R", -1)) for i, (z0, h) in enumerate(WEBS)]
 
 
 def fender_top(x, y):
@@ -113,6 +126,9 @@ def checks():
     # canister top under the hood top; clear of the mirror zone above
     assert Z1 + CAP_H + NUT_H < GH.HH
     assert AH + CAP_H + NUT_H + CUP_H + 2 <= P["PRINT_BED"]
+    # screws: head (4.7) clear of the cab front wall inside, pilot inside the boss, thread reaches the canister
+    assert SCR_X + 2.35 < GB.X_CF - GB.T - 0.3 and PAD_X0 + 1 < SCR_X - P["SCREW_PILOT"] / 2 - 1
+    assert CY - math.sqrt(AR ** 2 - (SCR_X - CX) ** 2) < PAD_Y0 + SCR_DEPTH - 1
 
 
 def plate():

@@ -9,8 +9,9 @@ Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 Classic twin stacks: Ø12 pipes standing just behind the sleeper's flat back face, inboard of its rounded
 corners, from z 90 (a slip-joint flange just above the sleeper floor line) to a slash-cut top 34 above the
 roof, open toward the rear. A ribbed heat shield, 2 clamp bands at the 2 brackets. Each bracket is a
-standoff with a 45 deg underside (prints without supports) ending in a glue pad on the sleeper back, so
-the stacks lift off with the body and need no frame mounting.
+standoff with a 45 deg underside (prints without supports) ending in a pad on the sleeper back, so
+the stacks lift off with the body and need no frame mounting. No glue: an M2.5 x 10 per bracket goes
+from inside the sleeper through the back wall, the pad and the standoff into the pipe.
 
 Prints standing upright (172 tall, thin: use a brim). PLA (silver / chrome-look).
 """
@@ -25,7 +26,7 @@ import gen_body_cab as GB
 P = FA.P
 H = FA.H
 E = H.E
-NAMES = list(dict.fromkeys(GB.NAMES + ["STACK_D", "STACK_Y", "STACK_Z0", "STACK_TOP", "STACK_GAP", "STACK_SLASH_DEG"]))
+NAMES = list(dict.fromkeys(GB.NAMES + ["STACK_D", "STACK_Y", "STACK_Z0", "STACK_TOP", "STACK_GAP", "STACK_SLASH_DEG", "SCREW_PILOT"]))
 cyl, box, X, Y, Z = H.cyl, H.box, H.X, H.Y, H.Z
 prism_xz = GB.prism_xz
 
@@ -44,6 +45,7 @@ RIB_D, RIB_H, RIB_P = SH_D + 1.2, 0.8, 6.0
 BRK = [128.0, 210.0]                               # bracket centre heights
 BRK_HZ, BRK_HY = 6.0, 5.0                          # pad / standoff half height, half width
 BORE_D, BORE_L = SD - 3, 12.0
+SCR_DEPTH = 9.0                                    # pilot from the pad face (M2.5 x 10: 2 wall + 8 thread)
 
 
 def stack(nm):
@@ -72,7 +74,16 @@ def stack(nm):
     cut = [(SX - w, ZT - w * t), (SX + w, ZT + w * t), (SX + w, ZT + 40), (SX - w, ZT + 40)]
     c += prism_xz(f"{nm}Slash", cut, SY - w, SY + w, "cut", nm)
     c.append(cyl(f"{nm}Bore", [SX, SY, ZT - BORE_L], Z, BORE_D, BORE_L + 20, op="cut", target=nm))
+    for k, zc in enumerate(BRK):
+        c.append(cyl(f"{nm}Pilot{k}", [X_PAD0 + PAD_T + 1, SY, zc], [-1, 0, 0], P["SCREW_PILOT"], SCR_DEPTH + 1,
+                     op="cut", target=nm))
     return nm, c
+
+
+def cab_screws():
+    """Screws through the sleeper back wall (gen_body_cab cuts the clearance holes)."""
+    return [(f"Stk{s}{k}", [X_BACK + GB.T, sg * SY, zc], [-1, 0, 0]) for s, sg in (("L", 1), ("R", -1))
+            for k, zc in enumerate(BRK)]
 
 
 def parts():
@@ -89,6 +100,9 @@ def checks():
     # clear of the first rear tyre (its top is at z TIRE_OD) and inside the body width
     assert Z0 > P["TIRE_OD"] + 5 and SY + SR < GB.HW
     assert ZT + SD * math.tan(SLASH) - Z0 <= P["PRINT_BED"]
+    # pilot ends inside the pipe, below the top bore; the screw tip (10 from the head) stays inside the pilot
+    assert X_PAD0 + PAD_T - SCR_DEPTH > SX - SR + 2 and max(BRK) < ZT - BORE_L - 3
+    assert X_BACK + GB.T - 10 > X_PAD0 + PAD_T - SCR_DEPTH
 
 
 def plate():
