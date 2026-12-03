@@ -254,3 +254,12 @@ handle the diff as a unit until it is in the housing.
 1. Glue the magnets into the box pads and the cover, polarity matched so the cover pulls on (check before gluing).
 2. Hold the box's inner wall flat on the right rail's outer face under the cab door (same place as the battery box on the left) and drive the 3 M2.5 × 8 from between the rails into its pilots.
 3. Snap the cover on. The box is empty: room for spare screws or a ballast weight.
+
+## Air cleaners and exhaust stacks (on the body)
+
+**Parts:** 2 air cleaners, 2 exhaust stacks, CA glue.
+
+**Steps:**
+1. Set the cab on the frame and the hood in place. Hold each air cleaner with its glue pad flat on the cab side ahead of the door, its intake stub just off the hood side (≈ 1 mm) and its bottom just above the fender; mark, lift the cab off, and glue.
+2. Glue each stack's 2 pads to the sleeper's back face, the pipe vertical, inboard of the rounded corner (pad edges ≈ 10 from the corner), the slash opening to the rear.
+3. **Check:** the hood lifts straight off without touching the air cleaners; the body lifts off with the cleaners and stacks.

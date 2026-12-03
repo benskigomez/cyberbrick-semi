@@ -323,6 +323,16 @@
     "FUEL_TANK_D": {"value": 46, "status": "SET", "note": "fuel tank diameter (real ~26 in = 660 mm / 14 = 47)"},
     "FUEL_TANK_X1": {"value": -190, "status": "SET", "note": "tank front end (x): behind the step box's disconnect handle (x -177) with finger room"},
     "FUEL_TANK_L": {"value": 88, "status": "SET", "note": "tank length; rear end clears the first rear tire (front at x -290.5)"},
-    "FUEL_TANK_PLATE_T": {"value": 4.5, "status": "SET", "note": "tank mounting plate on the rail outer face; M2.5 x 8 from inside the rail"}
+    "FUEL_TANK_PLATE_T": {"value": 4.5, "status": "SET", "note": "tank mounting plate on the rail outer face; M2.5 x 8 from inside the rail"},
+    "AIR_D": {"value": 26, "status": "SET", "note": "air cleaner canister diameter (real ~15 in)"},
+    "AIR_H": {"value": 55, "status": "SET", "note": "air cleaner canister height, body only"},
+    "AIR_X": {"value": -60, "status": "SET", "note": "air cleaner axis x: 3 ahead of the cab front, half beside the hood, half beside the cab"},
+    "AIR_Z0": {"value": 86, "status": "SET", "note": "air cleaner body bottom: above the fender crown under it"},
+    "STACK_D": {"value": 12, "status": "SET", "note": "exhaust stack diameter (real 7 in = 178 mm / 14 = 12.7)"},
+    "STACK_Y": {"value": 58, "status": "SET", "note": "stack axis |y|: on the sleeper's flat back, inboard of the r 10 corner rounds"},
+    "STACK_Z0": {"value": 90, "status": "SET", "note": "stack bottom (slip-joint flange), above the sleeper floor line"},
+    "STACK_TOP": {"value": 262, "status": "SET", "note": "stack top at the slash's low (rear) side: 34 above the roof"},
+    "STACK_GAP": {"value": 3, "status": "SET", "note": "stack to the bracket's glue pad"},
+    "STACK_SLASH_DEG": {"value": 30, "status": "SET", "note": "slash-cut top, open to the rear"}
   }
 }

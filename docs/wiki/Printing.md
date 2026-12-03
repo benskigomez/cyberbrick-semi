@@ -466,4 +466,34 @@ won't go on, lower it. Then print the plates.
 - The 4 magnet pockets in the box pads and the 4 in the cover take a 4 × 2 magnet flush.
 - The 3 pilots in the inner wall take an M2.5 × 8.
 
+### Air cleaners
+
+| | |
+|---|---|
+| File | `export/print/air_cleaner.3mf` (generator `scripts/gen_air_cleaner.py`) |
+| Plate holds | Left and right air cleaners (mirror images): canister, cap, bands, dust cup, intake stub, glue pad and webs in one piece |
+| Quantity per truck | 1 plate |
+| Material | PLA (black or body colour) |
+| Layer height | 0.2 mm |
+| Walls / infill | 3 walls, 15 % (≈ 33 cm³ solid each) |
+| Orientation | As exported: **standing upright** on the dust cup, glue pad vertical |
+| Supports | None. The webs bridge ≈ 5 mm; the intake stub is a short horizontal cylinder |
+
+**Check after printing:** the glue pad is flat (it goes on the cab side).
+
+### Exhaust stacks
+
+| | |
+|---|---|
+| File | `export/print/exhaust.3mf` (generator `scripts/gen_exhaust.py`) |
+| Plate holds | Left and right stacks (mirror images), each with flange, ribbed heat shield, 2 clamps and 2 brackets with glue pads |
+| Quantity per truck | 1 plate |
+| Material | PLA (silver / chrome-look) |
+| Layer height | 0.2 mm |
+| Walls / infill | 3 walls, 20 % |
+| Orientation | As exported: **standing upright** (176 tall, thin): **use a brim** |
+| Supports | None. The brackets have 45° undersides |
+
+**Check after printing:** the top bore is open; both glue pads of a stack lie flat on a table together.
+
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->
