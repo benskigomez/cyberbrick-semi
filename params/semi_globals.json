@@ -193,7 +193,7 @@
     "M2_PILOT": {"value": 1.6, "status": "TUNE", "note": "M2 screw self-tapped into PETG"},
     "FRONT_HUB_CAP": {"value": 5.5, "status": "SET", "note": "front hub cap length beyond the wheel disc (clamped to the spindle; it does not turn)"},
     "FRONT_BRACKET_L": {"value": 16, "status": "SET", "note": "front axle bracket length along the rail (screws at +-4)"},
-    "BATT_BOX_REAR": {"value": -173, "status": "SET", "note": "battery box back-wall outer face (x): the step box sits under the cab door, behind the front fender (classic layout, Jody 2026-12-02); the fuel tank goes behind it under the sleeper"},
+    "BATT_BOX_REAR": {"value": -175.5, "status": "SET", "note": "battery box back-wall outer face (x): the step box sits under the cab door, behind the front fender (classic layout, Jody 2026-12-02); the fuel tank goes behind it under the sleeper; -175.5 (2026-12-02) so the front magnet pads and cover clear the hood rear wall (x -62.5)"},
     "BATT_BOX_WALL": {"value": 2, "status": "SET", "note": "battery box walls (floor, top, ends, divider)"},
     "BATT_BOX_IN_WALL": {"value": 4.5, "status": "SET", "note": "battery box inner wall against the rail: M2.5 x 8 from inside the rail threads 4 mm into it"},
     "BATT_LEAD_SPACE": {"value": 10, "status": "SET", "note": "room for the pack lead and plug at the pack's rear end (which end the lead leaves: VERIFY; the pack can go in either way round)"},

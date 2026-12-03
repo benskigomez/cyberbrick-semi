@@ -432,21 +432,38 @@ won't go on, lower it. Then print the plates.
 - The 2 screw holes in each bracket pass an M2.5; the 4 rivet pockets on the bracket inner faces are open.
 - Offered up to the frame, each bracket lies flat on the rail's outer face and the bar clears the rail ends (0.5 mm).
 
-### Fuel tank
+### Fuel tanks
 
 | | |
 |---|---|
 | File | `export/print/fuel_tank.3mf` (generator `scripts/gen_fuel_tank.py`) |
-| Plate holds | The left fuel tank with its mounting plate, straps, filler cap and drain plug in one piece |
-| Quantity per truck | 1 (left, behind the step box) |
+| Plate holds | The left and right fuel tanks (mirror images), each with its mounting plate, straps, filler cap and drain plug in one piece |
+| Quantity per truck | 1 plate (2 tanks, one behind each step box) |
 | Material | PLA (body colour or aluminium grey) |
 | Layer height | 0.2 mm |
-| Walls / infill | Solid part: **3 walls, 10 % gyroid** (≈ 155 cm³ solid, ≈ 50 g) |
-| Orientation | As exported: **standing on its rear end**, axis vertical |
+| Walls / infill | Solid parts: **3 walls, 10 % gyroid** (≈ 155 cm³ solid, ≈ 50 g each) |
+| Orientation | As exported: both **standing on their rear ends**, axis vertical |
 | Supports | None. Beads, straps and the strap brackets are ledges of 0.7–2.5 mm; the filler cap is at 45° |
 
 **Check after printing:**
 - The 2 pilot holes in the plate (from the rail side) take an M2.5 × 8.
 - The 4 pockets in the plate clear the splice screw heads when the plate lies on the rail.
+
+### Right step box
+
+| | |
+|---|---|
+| File | `export/print/step_box.3mf` (generator `scripts/gen_step_box.py`) |
+| Plate holds | The right step box (an empty storage box) and its cover (step tread, ribs, latch blocks) |
+| Quantity per truck | 1 plate |
+| Material | PLA (body colour or black) |
+| Layer height | 0.2 mm |
+| Walls / infill | Box 4 walls (it holds screws), 20 % infill; cover 3 walls, 20 % |
+| Orientation | As exported: box **on its inner (rail) wall**, open side up; cover **on its inner face** |
+| Supports | None |
+
+**Check after printing:**
+- The 4 magnet pockets in the box pads and the 4 in the cover take a 4 × 2 magnet flush.
+- The 3 pilots in the inner wall take an M2.5 × 8.
 
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

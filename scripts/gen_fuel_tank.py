@@ -1,12 +1,13 @@
-"""Fuel tank (left side, behind the battery step box, under the sleeper)
--> cad/solidcraft/fuel_tank.json (print plate: tank standing on its rear end)
+"""Fuel tanks (both sides, behind the step boxes, under the sleeper)
+-> cad/solidcraft/fuel_tank.json (print plate: left and right tanks standing on their rear ends)
    fuel_tank_assembly.json (vehicle-frame fit check: frame, driveline, rear axles and wheels, battery box,
    electronics bay, cab, tank)
 (run: python -I scripts/gen_fuel_tank.py)
 
 Vehicle frame: X forward, Y left, Z up, origin on the ground at the front axle.
 
-A round tank like the classic long-nose trucks carry: 46 diameter, 88 long, from x -190 (finger room
+The right tank is the left one mirrored (cap outboard), behind the right step box. Each is a round
+tank like the classic long-nose trucks carry: 46 diameter, 88 long, from x -190 (finger room
 behind the step box's red disconnect handle, which ends at x -177) back to x -278 (the first rear tyre
 starts at x -290.5). Its top is level with the step box top, just under the sleeper floor; its inner side
 merges into a 4.5 mm mounting plate lying flat on the rail's outer face. 2 x M2.5 x 8 from inside the
@@ -92,7 +93,7 @@ def seg_area(r, d):
 
 
 def tank():
-    nm = "FuelTank"
+    nm = "FuelTankL"
     L = XT1 - XT0
     c = [cyl(f"{nm}Shell", [XT0, YC, ZC], X, TD, L, op="new", body=nm)]
     v = math.pi * TR ** 2 * L
@@ -131,6 +132,14 @@ def tank():
     return nm, c, v
 
 
+def tanks():
+    """Left tank, and the right one as its mirror image (cap outboard, plate on the right rail)."""
+    nm, c, v = tank()
+    c.append({"command": "solid.mirror", "params": {"bodies": [nm], "plane": "XZ", "combine": False,
+                                                    "body_name": "FuelTankR", "name": "FuelTankMirror"}})
+    return c, v
+
+
 def checks():
     ro = P["TIRE_OD"] / 2
     x_tire = -P["WHEELBASE"] + P["TANDEM_SPACING"] / 2 + ro          # front of the first rear tyre
@@ -145,18 +154,22 @@ def checks():
 
 def plate():
     checks()
-    nm, c, v = tank()
-    # standing on its rear end: (x, y, z) -> (y - Y_RAIL + 10, z - ZC + TR + 10 + BEAD_P, x - XT0)
-    c.append({"command": "solid.move", "params": {"bodies": [nm], "matrix": [0, 1, 0, 10 - Y_RAIL, 0, 0, 1,
-                                                                            TR + 10 + BEAD_P - ZC, 1, 0, 0, -XT0],
-                                                  "name": f"{nm}ToBed"}})
-    return c, v
+    c, v = tanks()
+    # both standing on their rear ends. Left: (x, y, z) -> (y - Y_RAIL + 10, z - ZC + TR + 10 + BEAD_P, x - XT0)
+    c.append({"command": "solid.move", "params": {"bodies": ["FuelTankL"], "matrix": [0, 1, 0, 10 - Y_RAIL, 0, 0, 1,
+                                                                                     TR + 10 + BEAD_P - ZC, 1, 0, 0,
+                                                                                     -XT0], "name": "FuelTankLToBed"}})
+    # right: (x, y, z) -> (-y - Y_RAIL + 10, -z + ZC + TR + 10 + BEAD_P + 70, x - XT0), a proper turn (det +1)
+    c.append({"command": "solid.move", "params": {"bodies": ["FuelTankR"], "matrix": [0, -1, 0, 10 - Y_RAIL, 0, 0, -1,
+                                                                                     ZC + TR + 80 + BEAD_P, 1, 0, 0,
+                                                                                     -XT0], "name": "FuelTankRToBed"}})
+    return c, 2 * v
 
 
 def assembly():
     import gen_electronics_bay as EB
     import gen_body_cab as GB
-    return EB.assembly() + GB.body()[1] + tank()[1]
+    return EB.assembly() + GB.body()[1] + tanks()[0]
 
 
 def main():
@@ -165,7 +178,7 @@ def main():
     scparams.write("fuel_tank_assembly", scparams.steps(NAMES) + assembly())
     print(f"tank x {XT0}..{XT1}, axis y {YC} z {ZC}, outer y {YC + TR + BEAD_P}; rail holes {RAIL_HOLES}; "
           f"reliefs {[(k, x, z) for k, x, z, d, h in reliefs()]}")
-    print(f"expect fuel tank plate: 1 body, ~{v:.0f} mm3 (estimate, tol 0.02)")
+    print(f"expect fuel tank plate: 2 bodies, ~{v:.0f} mm3 together (estimate, tol 0.02)")
 
 
 if __name__ == "__main__":

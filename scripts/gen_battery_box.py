@@ -94,7 +94,7 @@ WIRE_X, WIRE_Z = (XW + X_PCB_F) / 2, D.Z_RAIL0 - P["WIRE_HOLE_D"] / 2 - 4   # un
 
 # ---- box screws through the rail (from inside), clear of the motor plate tabs and existing holes ----
 ZH = P["RAIL_HOLE_Z"]
-SCREW_X = [X_PK0 + 6, XF - W - 14, XF - W - 5]
+SCREW_X = [X_PK0 + 6, XF - W - 10.5, XF - W - 4]   # front pair just ahead of the RAIL_SPLIT_1 lap
 LAPS = [(P[k] - P["RAIL_LAP"] / 2, P[k] + P["RAIL_LAP"] / 2) for k in ("RAIL_SPLIT_1", "RAIL_SPLIT_2")]
 for x in SCREW_X:                          # a hole in a halved splice would split across the two rail pieces
     assert all(not (a - P["SCREW_CLEAR"] / 2 - 1 < x < b + P["SCREW_CLEAR"] / 2 + 1) for a, b in LAPS), f"box screw at x {x} in a rail lap"

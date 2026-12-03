@@ -42,7 +42,7 @@ contents list before ordering extras.
 | 3 mm steel rod, spider cross pin, cut to 27.5 mm (one per diff) | 2 | 4 | 0 | **1 rod** | common |
 | Printed diff per axle: carrier A (with ring gear) + carrier B (`diff_carrier.3mf`), pinion + 2 side + 2 spider (`diff_gears.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
 | Printed axle housing upper + lower (`axle_housing.3mf`) and spur gears + sleeves (`axle_internals.3mf`) | 2 axles | 4 axles | 0 | print | PETG |
-| M2.5×8 BHCS (axle housings: 4 each; tie rod 2; front hub caps 2; battery box to rail 3; power switch board 1; fuel tank to rail 2) | 18 | 36 | 0 | **1 pack** | common |
+| M2.5×8 BHCS (axle housings: 4 each; tie rod 2; front hub caps 2; battery box to rail 3; power switch board 1; fuel tanks to rails 4; right step box to rail 3) | 23 | 46 | 0 | **1 pack** | common |
 | M2.5×12 BHCS (axle housing tube flanges through the hangers: 4 each; bumper brackets through the rails into the front crossmember: 4) | 12 | 24 | 0 | **1 pack** | common |
 | M2.5×10 BHCS (frame: 20 for the rail splices and the rear crossmember (the front crossmember's 4 are M2.5×12 through the bumper), 12 for the hangers and motor plate, 8 for the front axle brackets and servo crossmember; wheels: 40 lug screws, 10 per rear dual; 4 for the electronics tray, 2 for the cab mount, 4 for the hood pads) | 90 | 180 | 0 | **2 packs (100)** | common |
 | M3×6 screws (motor to mount plate; VERIFY thread depth) | 6 | 12 | 0 | **1 pack** | common |
@@ -57,7 +57,7 @@ contents list before ordering extras.
 | M2×5 screw (servo horn to drag link) + servo tab screws (usually supplied with the servo; VERIFY) | 1 + 2 | 2 + 4 | VERIFY | **1 small pack** | common |
 | M2.5×6 BHCS | ~60 | ~120 | 100 | **1 pack** | Kit / common |
 | M2.5 BHCS 10 | as needed | | 0 | as needed | common |
-| 4×2 mm magnets (8 battery box cover, 8 cab/sleeper mount, 8 hood mount; more for mirrors later) | 24 | 48 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
+| 4×2 mm magnets (8 battery box cover, 8 right step box cover, 8 cab/sleeper mount, 8 hood mount; more for mirrors later) | 32 | 64 | 20 (VERIFY) | **1 pack** | Kit / CyberBrick |
 | Spring 0.5×5×20 (fifth-wheel lock bar; solid length VERIFY) | 1 | 2 | VERIFY | VERIFY | Kit |
 | Optional: 3 mm steel rod, 683ZZ bearings, M2.5 heat-set inserts | | | 0 | optional | common |
 

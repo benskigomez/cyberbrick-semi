@@ -232,13 +232,25 @@ handle the diff as a unit until it is in the housing.
 3. Drive the 4 M2.5 × 12 through the brackets and rails into the crossmember flanges. Snug, don't strip: 5 mm of thread is in the flange.
 4. **Check:** the hood still drops on and lifts off (the bumper covers its front notch); steer lock to lock: nothing touches.
 
-## Fuel tank
+## Fuel tanks
 
 **Parts:**
-- Fuel tank (left)
-- 2 × M2.5 × 8 BHCS
+- Fuel tanks, left and right
+- 4 × M2.5 × 8 BHCS (2 per tank)
 
 **Steps:**
-1. Hold the tank's plate flat on the left rail's outer face behind the step box, the pockets over the splice screw heads.
+1. Hold each tank's plate flat on its rail's outer face behind the step box (left tank on the left rail: its filler cap faces out and up), the pockets over the splice screw heads.
 2. From between the rails, drive the 2 M2.5 × 8 through the rail holes (x −214 and −240) into the plate's pilots.
 3. **Check:** finger room between the tank and the red disconnect handle; the first rear tyre clears the tank's rear end (≈ 12 mm).
+
+## Right step box
+
+**Parts:**
+- Right step box and cover
+- 3 × M2.5 × 8 BHCS
+- 8 × 4 × 2 magnets
+
+**Steps:**
+1. Glue the magnets into the box pads and the cover, polarity matched so the cover pulls on (check before gluing).
+2. Hold the box's inner wall flat on the right rail's outer face under the cab door (same place as the battery box on the left) and drive the 3 M2.5 × 8 from between the rails into its pilots.
+3. Snap the cover on. The box is empty: room for spare screws or a ballast weight.

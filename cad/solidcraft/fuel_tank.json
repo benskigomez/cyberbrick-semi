@@ -858,7 +858,7 @@
    "command": "parameters.add",
    "params": {
     "name": "BATT_BOX_REAR",
-    "expression": "-173 mm"
+    "expression": "-175.5 mm"
    }
   },
   {
@@ -1115,8 +1115,8 @@
      0
     ],
     "operation": "new",
-    "name": "FuelTankShell",
-    "body_name": "FuelTank"
+    "name": "FuelTankLShell",
+    "body_name": "FuelTankL"
    }
   },
   {
@@ -1131,9 +1131,9 @@
     "width": "4.500000 mm",
     "height": "19.600000 mm",
     "operation": "join",
-    "name": "FuelTankPlate",
+    "name": "FuelTankLPlate",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1153,9 +1153,9 @@
      0
     ],
     "operation": "join",
-    "name": "FuelTankRing0",
+    "name": "FuelTankLRing0",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1175,9 +1175,9 @@
      0
     ],
     "operation": "join",
-    "name": "FuelTankRing1",
+    "name": "FuelTankLRing1",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1197,9 +1197,9 @@
      0
     ],
     "operation": "join",
-    "name": "FuelTankRing2",
+    "name": "FuelTankLRing2",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1219,9 +1219,9 @@
      0
     ],
     "operation": "join",
-    "name": "FuelTankRing3",
+    "name": "FuelTankLRing3",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1237,9 +1237,9 @@
     "width": "7.000000 mm",
     "height": "16.600000 mm",
     "operation": "join",
-    "name": "FuelTankStrapBrk0",
+    "name": "FuelTankLStrapBrk0",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1255,9 +1255,9 @@
     "width": "7.000000 mm",
     "height": "16.600000 mm",
     "operation": "join",
-    "name": "FuelTankStrapBrk1",
+    "name": "FuelTankLStrapBrk1",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1277,9 +1277,9 @@
      0.7071067811865476
     ],
     "operation": "join",
-    "name": "FuelTankCap",
+    "name": "FuelTankLCap",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1299,9 +1299,9 @@
      1
     ],
     "operation": "join",
-    "name": "FuelTankDrain",
+    "name": "FuelTankLDrain",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1321,9 +1321,9 @@
      0
     ],
     "operation": "cut",
-    "name": "FuelTankPilot0",
+    "name": "FuelTankLPilot0",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1343,9 +1343,9 @@
      0
     ],
     "operation": "cut",
-    "name": "FuelTankPilot1",
+    "name": "FuelTankLPilot1",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1365,9 +1365,9 @@
      0
     ],
     "operation": "cut",
-    "name": "FuelTankRelief0",
+    "name": "FuelTankLRelief0",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1387,9 +1387,9 @@
      0
     ],
     "operation": "cut",
-    "name": "FuelTankRelief1",
+    "name": "FuelTankLRelief1",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1409,9 +1409,9 @@
      0
     ],
     "operation": "cut",
-    "name": "FuelTankRelief2",
+    "name": "FuelTankLRelief2",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
    }
   },
@@ -1431,17 +1431,29 @@
      0
     ],
     "operation": "cut",
-    "name": "FuelTankRelief3",
+    "name": "FuelTankLRelief3",
     "targets": [
-     "FuelTank"
+     "FuelTankL"
     ]
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "bodies": [
+     "FuelTankL"
+    ],
+    "plane": "XZ",
+    "combine": false,
+    "body_name": "FuelTankR",
+    "name": "FuelTankMirror"
    }
   },
   {
    "command": "solid.move",
    "params": {
     "bodies": [
-     "FuelTank"
+     "FuelTankL"
     ],
     "matrix": [
      0,
@@ -1457,7 +1469,30 @@
      0,
      278
     ],
-    "name": "FuelTankToBed"
+    "name": "FuelTankLToBed"
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "bodies": [
+     "FuelTankR"
+    ],
+    "matrix": [
+     0,
+     -1,
+     0,
+     -25.0,
+     0,
+     0,
+     -1,
+     162.29999999999998,
+     1,
+     0,
+     0,
+     278
+    ],
+    "name": "FuelTankRToBed"
    }
   }
  ]
