@@ -353,6 +353,15 @@
     "CAB_STEP_X0": {"value": -138, "status": "SET", "note": "cab entry step rear end (door x -146..-75)"},
     "CAB_STEP_X1": {"value": -100, "status": "SET", "note": "cab entry step front end"},
     "CAB_STEP_Z": {"value": 80, "status": "SET", "note": "cab entry step tread top (box tread at ~51, cab bottom 84.5)"},
-    "CAB_STEP_Y0": {"value": 63.5, "status": "SET", "note": "cab entry step inner edge |y| (box cover face 62.7)"}
+    "CAB_STEP_Y0": {"value": 63.5, "status": "SET", "note": "cab entry step inner edge |y| (box cover face 62.7)"},
+    "GRAB_X": {"value": -176, "status": "SET", "note": "grab handle x: sleeper front edge, behind the cab (flat side starts at -171), ahead of the baggage door"},
+    "GRAB_Z0": {"value": 150, "status": "SET", "note": "grab handle lower foot centre (above the baggage door, 140)"},
+    "GRAB_Z1": {"value": 200, "status": "SET", "note": "grab handle upper foot centre (under the roof round)"},
+    "RFENDER_CLR": {"value": 3.5, "status": "SET", "note": "tandem fender: radial clearance over the rear tyres"},
+    "RFENDER_T": {"value": 2.5, "status": "SET", "note": "tandem fender thickness"},
+    "RFENDER_Y0": {"value": 47, "status": "SET", "note": "tandem fender inner edge |y| (inner dual starts 49.5)"},
+    "RFENDER_Y1": {"value": 95, "status": "SET", "note": "tandem fender outer edge |y| (outer dual ends 92.5)"},
+    "RFENDER_FRONT_DEG": {"value": 35, "status": "SET", "note": "tandem fender front end angle above horizontal (ahead of axle 1)"},
+    "RFENDER_REAR_DEG": {"value": 50, "status": "SET", "note": "tandem fender rear end angle above horizontal (behind axle 2, clear of the mud flap arm)"}
   }
 }

@@ -299,3 +299,20 @@ handle the diff as a unit until it is in the housing.
 **Steps:**
 1. Hold each flap behind the rear axle's tyres with its mount plate flat on the rail's outer face (just ahead of the tail bar bracket) and drive 2 × M2.5 × 8 from between the rails through the rail into the plate.
 2. **Check:** the flap hangs square, about 1.5 behind the tyres, and the rear LED hub clip still fits just ahead of it on the left rail.
+
+## Grab handles
+
+**Parts:** 2 grab handles, 4 × M2.5 × 6 BHCS. No glue.
+
+**Steps:**
+1. Lift the body off. Hold each handle on the sleeper's side just behind the cab (above the baggage door, bar vertical) and drive an M2.5 × 6 per foot from inside the sleeper through the side wall.
+2. **Check:** the handle is upright and stands about 7 off the side.
+
+## Tandem fenders
+
+**Parts:** 2 tandem fenders, 4 × M2.5 × 8 BHCS. No glue.
+
+**Steps:**
+1. Slide each fender over the rear duals from the side, its web dropping between the two axles' tyres and its mount plate flat on the rail's outer face just behind the fifth wheel bracket leg.
+2. Drive 2 × M2.5 × 8 from between the rails through the rail into the plate.
+3. **Check:** turn the rear wheels by hand: about 3.5 clearance all round under the fender; the fifth wheel still rocks freely.

@@ -1780,7 +1780,7 @@
     "base": [
      -135.0,
      72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -1802,7 +1802,7 @@
     "base": [
      -103.0,
      72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -1824,7 +1824,7 @@
     "base": [
      -135.0,
      -72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -1846,7 +1846,7 @@
     "base": [
      -103.0,
      -72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -1855,6 +1855,94 @@
     ],
     "operation": "cut",
     "name": "CabBodyScrStepR1",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     72.0,
+     150
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabL0",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     72.0,
+     200
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabL1",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     -72.0,
+     150
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabR0",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     -72.0,
+     200
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabR1",
     "targets": [
      "CabBody"
     ]

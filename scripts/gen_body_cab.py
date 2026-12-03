@@ -269,9 +269,9 @@ def marker_holes():
 def wall_screws():
     """Clearance holes for the screws that hold the add-on parts to the body from inside (no glue).
     Each part generator lists (key, point on the wall's inner face, outward axis) in its cab_screws()."""
-    import gen_air_cleaner, gen_mirrors, gen_exhaust, gen_lights, gen_cab_steps
+    import gen_air_cleaner, gen_mirrors, gen_exhaust, gen_lights, gen_cab_steps, gen_grab_handles
     out = []
-    for m in (gen_air_cleaner, gen_mirrors, gen_exhaust, gen_lights, gen_cab_steps):
+    for m in (gen_air_cleaner, gen_mirrors, gen_exhaust, gen_lights, gen_cab_steps, gen_grab_handles):
         out += m.cab_screws()
     return out
 

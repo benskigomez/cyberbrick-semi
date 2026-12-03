@@ -7321,7 +7321,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLFH25",
+    "name": "RailLFH27",
     "targets": [
      "RailLF"
     ]
@@ -7343,7 +7343,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLFH26",
+    "name": "RailLFH28",
     "targets": [
      "RailLF"
     ]
@@ -7663,7 +7663,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRFH25",
+    "name": "RailRFH27",
     "targets": [
      "RailRF"
     ]
@@ -7685,7 +7685,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRFH26",
+    "name": "RailRFH28",
     "targets": [
      "RailRF"
     ]
@@ -8583,6 +8583,50 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
+     -381.0,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLRH25",
+    "targets": [
+     "RailLR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -375.0,
+     30.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailLRH26",
+    "targets": [
+     "RailLR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
      -480.0,
      30.0,
      72
@@ -8593,7 +8637,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLRH27",
+    "name": "RailLRH29",
     "targets": [
      "RailLR"
     ]
@@ -8615,7 +8659,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailLRH28",
+    "name": "RailLRH30",
     "targets": [
      "RailLR"
     ]
@@ -9145,6 +9189,50 @@
     "diameter": "2.700000 mm",
     "height": "6.000000 mm",
     "base": [
+     -381.0,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRRH25",
+    "targets": [
+     "RailRR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
+     -375.0,
+     -36.0,
+     72
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "RailRRH26",
+    "targets": [
+     "RailRR"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "6.000000 mm",
+    "base": [
      -480.0,
      -36.0,
      72
@@ -9155,7 +9243,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRRH27",
+    "name": "RailRRH29",
     "targets": [
      "RailRR"
     ]
@@ -9177,7 +9265,7 @@
      0
     ],
     "operation": "cut",
-    "name": "RailRRH28",
+    "name": "RailRRH30",
     "targets": [
      "RailRR"
     ]
@@ -12781,7 +12869,7 @@
     "base": [
      -135.0,
      72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -12803,7 +12891,7 @@
     "base": [
      -103.0,
      72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -12825,7 +12913,7 @@
     "base": [
      -135.0,
      -72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -12847,7 +12935,7 @@
     "base": [
      -103.0,
      -72.0,
-     90.0
+     88.0
     ],
     "axis": [
      0,
@@ -12856,6 +12944,94 @@
     ],
     "operation": "cut",
     "name": "CabBodyScrStepR1",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     72.0,
+     150
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabL0",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     72.0,
+     200
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabL1",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     -72.0,
+     150
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabR0",
+    "targets": [
+     "CabBody"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "2.700000 mm",
+    "height": "4.000000 mm",
+    "base": [
+     -176,
+     -72.0,
+     200
+    ],
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "operation": "cut",
+    "name": "CabBodyScrGrabR1",
     "targets": [
      "CabBody"
     ]

@@ -561,4 +561,35 @@ won't go on, lower it. Then print the plates.
 
 **Check after printing:** the 2 pilots in each mount plate are open; the flap is flat.
 
+### Grab handles
+
+| | |
+|---|---|
+| File | `export/print/grab_handles.3mf` (generator `scripts/gen_grab_handles.py`) |
+| Plate holds | Left and right grab handles (2 feet and a flat 5 x 3 bar with rounded outer edges) |
+| Quantity per truck | 1 plate |
+| Material | PETG (silver or black) |
+| Layer height | 0.2 mm |
+| Walls / infill | 4 walls, 100 % (small parts with a screw in each foot) |
+| Orientation | As exported: **lying on one side** (feet and bar are the same width, so the side is flat) |
+| Supports | None |
+
+**Check after printing:** each foot's pilot (mounting face) is open.
+
+### Tandem fenders
+
+| | |
+|---|---|
+| File | `export/print/rear_fenders.3mf` (generator `scripts/gen_rear_fenders.py`) |
+| Plate holds | Left and right full tandem fenders (sheet over both axles, centre web, rail mount plate) |
+| Quantity per truck | 1 plate |
+| Material | PETG (black or body colour) |
+| Layer height | 0.2 mm |
+| Walls / infill | 4 walls, 30 % |
+| Orientation | As exported: **on the fender's outer edge**: the side profile stands up and builds straight, the web rises with it |
+| Supports | None. The mount plate overhangs the web by 2-4 mm only |
+| Size | 158 long on the bed, 48 tall |
+
+**Check after printing:** the 2 pilots in each mount plate are open; the sheet is not warped (lay the flat section on a table).
+
 <!-- Add a card for every new part: file, quantity, material, layer, walls/infill, orientation, supports, checks. -->

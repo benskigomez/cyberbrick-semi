@@ -7,6 +7,7 @@ Values come from `params/semi_globals.json`: **VERIFY** = a guess, **TUNE** = se
 
 | Item | Current guess | Blocks |
 |---|---|---|
+| Trailer swing over the tandem fenders (top z 81, y 47-95): check the trailer's front corners and landing gear clear them at full jackknife (Phase 7) | — | trailer design |
 | Magnet pockets as a press fit (no glue anywhere on the truck): pick `MAGNET_D` from the coupon's 4.0/4.1/4.2/4.3 pockets so a magnet presses in and stays | 4.2 (TUNE) | every magnet mount |
 | Bead pocket press fit (`LED_POCKET`): a bead must press in and stay upside down | 6.2 (TUNE) | headlights, marker bar, tail bar |
 | WS2812 bead lead length (headlight beads to the front hub at x -46: about 110-150 mm routed; marker beads down the cab front: about 160 mm; tail beads to the rear hub: about 60-110 mm) | VERIFY | where the 2 hub clips go (they slide along the rails) |
